@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55594
+  name: SingStar Vasco
+  release_date: '2009-11-18'
+  exe_date: '2009-10-14'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Vasco
+  regions:
+    - Italy
+  songs:
+    - artist: Vasco Rossi
+      title: Basta Poco
+    - artist: Vasco Rossi
+      title: Buoni O Cattivi
+    - artist: Vasco Rossi
+      title: Come Stai
+    - artist: Vasco Rossi
+      title: E...
+    - artist: Vasco Rossi
+      title: Gioca Con Me
+    - artist: Vasco Rossi
+      title: Gli Spari Sopra (Celebrate)
+    - artist: Vasco Rossi
+      title: Il Mondo Che Vorrei
+    - artist: Vasco Rossi
+      title: Io No
+    - artist: Vasco Rossi
+      title: Liberi Liberi
+    - artist: Vasco Rossi
+      title: Quanti Anni Hai
+    - artist: Vasco Rossi
+      title: Rewind
+    - artist: Vasco Rossi
+      title: Señorita
+    - artist: Vasco Rossi
+      title: Senza Parole
+    - artist: Vasco Rossi
+      title: Siamo Soli
+    - artist: Vasco Rossi
+      title: Stupido Hotel
+    - artist: Vasco Rossi
+      title: Ti Prendo E Ti Porto Via
+    - artist: Vasco Rossi
+      title: Colpa Del Whisky
+    - artist: Vasco Rossi
+      title: Un Senso
+    - artist: Vasco Rossi
+      title: Vieni Qui
+    - artist: Vasco Rossi
+      title: Vivere

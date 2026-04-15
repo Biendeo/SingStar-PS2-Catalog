@@ -1,0 +1,564 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55056
+  name: SingStar Summer Party
+  release_date: '2008-04-25'
+  exe_date: '2008-02-22'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Europe
+  songs:
+    - artist: Adele
+      title: Chasing Pavements
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Blondie
+      title: The Tide Is High
+    - artist: Blur
+      title: Girls & Boys
+    - artist: Booty Luv
+      title: Shine
+    - artist: Chesney Hawkes
+      title: The One & Only
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: Diana Ross
+      title: I'm Coming Out
+    - artist: Dirty Pretty Things
+      title: Bang Bang You're Dead
+    - artist: Dodgy
+      title: Good Enough
+    - artist: Elton John
+      title: I'm Still Standing
+    - artist: Five Star
+      title: System Addict
+    - artist: Girls Aloud
+      title: Call The Shouts
+    - artist: KT Tunstall
+      title: Suddenly I See
+    - artist: Kaiser Chiefs
+      title: I Predict A Riot
+    - artist: Klaxons
+      title: It's Not Over Yet
+    - artist: Lou Bega
+      title: Mambo No. 5 (A Little Bit Of...)
+    - artist: Madness
+      title: House Of Fun
+    - artist: Mel & Kim
+      title: Respectable
+    - artist: Mika
+      title: Big Girl (You Are Beautiful)
+    - artist: Peter Andre
+      title: Mysterious Girl
+    - artist: Plain White Ts
+      title: Hey There Delilah
+    - artist: Pulp
+      title: Disco 2000
+    - artist: Razorlight
+      title: In The Morning
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Sugababes
+      title: Red Dress
+    - artist: Texas
+      title: Summer Son
+    - artist: Toto
+      title: Hold The Line
+    - artist: Wham!
+      title: Club Tropicana
+    - artist: Yazz
+      title: The Only Way Is Up
+- serial: SCES-55057
+  name: SingStar Summer Party
+  exe_date: '2008-03-04'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Germany
+  songs:
+    - artist: 2raumwohnung
+      title: Besser Geht's Nicht
+    - artist: Adele
+      title: Chasing Pavements
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Chesney Hawkes
+      title: The One & Only
+    - artist: Chumbawamba
+      title: Tubthumping
+    - artist: Culcha Candela
+      title: Hamma
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: Diana Ross
+      title: I'm Coming Out
+    - artist: Dodgy
+      title: Good Enough
+    - artist: Donna Summer
+      title: She Works Hard For The Money
+    - artist: Elton John
+      title: I'm Still Standing
+    - artist: Faith No More
+      title: Easy
+    - artist: The Flames
+      title: Everytime
+    - artist: Ich + Ich
+      title: Vom Selbem Stern
+    - artist: Jack Radics
+      title: No Matter
+    - artist: Joe Cocker
+      title: Summer In The City
+    - artist: KT Tunstall
+      title: Suddenly I See
+    - artist: Kaiser Chiefs
+      title: I Predict A Riot
+    - artist: Mika
+      title: Big Girl (You Are Beautiful)
+    - artist: Ohrbooten
+      title: Man Lebt Nur Einmal
+    - artist: Peter Andre
+      title: Mysterious Girl
+    - artist: Plain White Ts
+      title: Hey There Delilah
+    - artist: Pulp
+      title: Disco 2000
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Roger Cicero
+      title: Die Liste
+    - artist: Rooney
+      title: When Did Your Heart Go Missing
+    - artist: Texas
+      title: Summer Son
+    - artist: Tokio Hotel
+      title: An Deiner Seite (Ich Bin Da)
+    - artist: Toto
+      title: Hold The Line
+    - artist: Wham!
+      title: Club Tropicana
+- serial: SCES-55058
+  name: SingStar Summer Party
+  exe_date: '2008-03-07'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Spain
+  songs:
+    - artist: Alex Ubago
+      title: Viajar Contigo
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Andy Y Lucas
+      title: Son De Amores
+    - artist: Antonio Orozco
+      title: Dime por qué
+    - artist: Blur
+      title: Girls & Boys
+    - artist: Celtas Cortos
+      title: Cuéntame un cuento
+    - artist: Chenoa
+      title: Todo irá bien
+    - artist: Coti
+      title: Canción de adiós
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: David DeMaria
+      title: Precisamente ahora
+    - artist: Dodgy
+      title: Good Enough
+    - artist: El canto del loco
+      title: Zapatillas
+    - artist: El sueño de Morfeo
+      title: Demasiado tarde
+    - artist: Fito y Fitipaldis
+      title: Me equivocaría otra vez
+    - artist: Hombres G
+      title: Chico, tienes que cuidarte
+    - artist: Iguana Tango
+      title: Extraño
+    - artist: Jaula de grillos
+      title: Adiós
+    - artist: Juanes
+      title: Me enamora
+    - artist: Kaiser Chiefs
+      title: I Predict A Riot
+    - artist: Klaxons
+      title: It's Not Over Yet
+    - artist: Lou Bega
+      title: Mambo No. 5 (A Little Bit Of...)
+    - artist: Melendi
+      title: Con sólo una sonrisa
+    - artist: Nena Daconte
+      title: Marta
+    - artist: La Oreja de Van Gogh
+      title: En mi lado del sofá
+    - artist: Pastora Soler
+      title: Corazón congelado
+    - artist: Plain White Ts
+      title: Hey There Delilah
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Seguridad Social
+      title: Me siento bien
+    - artist: Tam Tam Go
+      title: Atrapados en la red
+    - artist: Texas
+      title: Summer Son
+- serial: SCES-55060
+  name: SingStar Summer Party
+  exe_date: '2008-03-13'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Denmark
+  songs:
+    - artist: Alphabeat
+      title: 10.000 Nights Of Thunder
+    - artist: Alphabeat
+      title: Fascination
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Aqua
+      title: Dr Jones
+    - artist: Bliglad
+      title: Dans For Satan
+    - artist: Bliglad
+      title: Kærlighed Til Folket
+    - artist: Blur
+      title: Girls & Boys
+    - artist: Burhan G
+      title: Who Is He?
+    - artist: Chesney Hawkes
+      title: The One & Only
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: Diana Ross
+      title: I'm Coming Out
+    - artist: Elton John
+      title: I'm Still Standing
+    - artist: Infernal
+      title: From Paris To Berlin
+    - artist: KT Tunstall
+      title: Suddenly I See
+    - artist: Magtens Korridorer
+      title: Nordhavn Station
+    - artist: Mel & Kim
+      title: Respectable
+    - artist: moi Caprice
+      title: To The Lighthouse
+    - artist: Natasja
+      title: Ildebrand I Byen feat. Pharfar
+    - artist: Natasja
+      title: Op Med Ho'det
+    - artist: Peter Andre
+      title: Mysterious Girl
+    - artist: Pulp
+      title: Disco 2000
+    - artist: Razorlight
+      title: In The Morning
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Rollo & King
+      title: Der Står Et Billed Af Dig På Mit Bord
+    - artist: Spleen Utd.
+      title: Spleen United
+    - artist: Sugababes
+      title: Red Dress
+    - artist: Thomas Buttenschøn
+      title: Fantastiske Mandag
+    - artist: Toto
+      title: Hold The Line
+    - artist: Troeis Gustavsen
+      title: Times (Blue Signs)
+    - artist: Yazz
+      title: The Only Way Is Up
+- serial: SCES-55061
+  name: SingStar Wakacyjna Impreza!
+  exe_date: '2008-03-27'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Poland
+  songs:
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Blondie
+      title: The Tide Is High
+    - artist: Blur
+      title: Girls & Boys
+    - artist: Boys
+      title: Szalona
+    - artist: Brathanki
+      title: Czerwone Korale
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: Diana Ross
+      title: I'm Coming Out
+    - artist: Edyta Górniak
+      title: Jestem Kobietą
+    - artist: Elton John
+      title: I'm Still Standing
+    - artist: Formacja Nieżywych Schabuff
+      title: Lato
+    - artist: Just 5
+      title: Kolorowe Sny
+    - artist: K.A.S.A.
+      title: Maczo
+    - artist: K.A.S.A.
+      title: To Właśnie Lato (feat. IFI & Rey Ceballo)
+    - artist: Kasia Cerekwicka
+      title: S.O.S
+    - artist: Kasia Kowalska
+      title: Coś Optymistycznego
+    - artist: Kombi
+      title: Pokolenie
+    - artist: Kombi
+      title: Sen Się Spełni
+    - artist: Krzysztof Krawczyk
+      title: Bo Jestes Ty
+    - artist: Lou Bega
+      title: Mambo No. 5 (A Little Bit Of...)
+    - artist: Łzy
+      title: Agnieszka Już Dawno...
+    - artist: Łzy
+      title: Narczy Się Nazywam
+    - artist: Myslovitz
+      title: Dlugosc Dzwieku Samotnosci
+    - artist: Norbi
+      title: Kobiety Są Gorące
+    - artist: Norbi feat. Krzysztof Krawczyk
+      title: Piękny Dzień
+    - artist: Peter Andre
+      title: Mysterious Girl
+    - artist: Reni Jusis
+      title: Zakręcona
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Sugababes
+      title: Red Dress
+    - artist: Varius Manx
+      title: Orła Cień
+    - artist: Wham!
+      title: Club Tropicana
+- serial: SCES-55077
+  name: SingStar Party Hits # The title is different (probably because Summer is the other time of the year) but it's just another regional dialect
+  release_date: '2008-05-29'
+  exe_date: '2008-03-27'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Australia
+  songs:
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Ash
+      title: Girl From Mars
+    - artist: Blondie
+      title: The Tide Is High
+    - artist: Blur
+      title: Girls & Boys
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: Diana Ross
+      title: I'm Coming Out
+    - artist: Elton John
+      title: I'm Still Standing
+    - artist: Evermore
+      title: Light Surrounding You (Real Life)
+    - artist: Girls Aloud
+      title: Call The Shouts
+    - artist: KT Tunstall
+      title: Suddenly I See
+    - artist: Klaxons
+      title: It's Not Over Yet
+    - artist: Lou Bega
+      title: Mambo No. 5 (A Little Bit Of...)
+    - artist: Madness
+      title: House Of Fun
+    - artist: Mel & Kim
+      title: Respectable
+    - artist: Mika
+      title: Big Girl (You Are Beautiful)
+    - artist: Operator Please
+      title: Get What You Want
+    - artist: Peter Andre
+      title: Mysterious Girl
+    - artist: Plain White Ts
+      title: Hey There Delilah
+    - artist: Pulp
+      title: Disco 2000
+    - artist: Republica
+      title: Ready To Go
+    - artist: Ricki-Lee
+      title: Can't Touch It
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Shannon Noll
+      title: Loud
+    - artist: Sugababes
+      title: Red Dress
+    - artist: Texas
+      title: Summer Son
+    - artist: Thirsty Merc
+      title: 20 Good Reasons
+    - artist: Toto
+      title: Hold The Line
+    - artist: The Veronicas
+      title: Hook Me Up
+    - artist: Wham!
+      title: Club Tropicana
+    - artist: Yazz
+      title: The Only Way Is Up
+- serial: SCES-55127
+  name: SingStar Summer Party
+  exe_date: '2008-04-04'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Netherlands
+  songs:
+    - artist: 2 Unlimited
+      title: No Limit
+    - artist: Adele
+      title: Chasing Pavements
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Blondie
+      title: The Tide Is High
+    - artist: Chesney Hawkes
+      title: The One & Only
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: Di-rect
+      title: Cool Without You
+    - artist: Diana Ross
+      title: I'm Coming Out
+    - artist: Dolly Dots
+      title: Radio
+    - artist: Elton John
+      title: I'm Still Standing
+    - artist: Frans Bauer
+      title: Heb je even voor mij
+    - artist: George Baker Selection
+      title: Little Green Bag
+    - artist: Gerard Joling
+      title: Maak Me Gek
+    - artist: Girls Aloud
+      title: Call The Shouts
+    - artist: Golden Earring
+      title: When The Lady Smiles
+    - artist: Gordon
+      title: Ik Bel Je Zomaar Even Op
+    - artist: Guus Meeuwis & Vagant
+      title: Het Is Een Nacht...(Levensecht) live version
+    - artist: Jannes
+      title: Ga Maar Weg
+    - artist: Kaiser Chiefs
+      title: I Predict A Riot
+    - artist: Lou Bega
+      title: Mambo No. 5 (A Little Bit Of...)
+    - artist: Mel & Kim
+      title: Respectable
+    - artist: Mika
+      title: Big Girl (You Are Beautiful)
+    - artist: Peter Andre
+      title: Mysterious Girl
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Sugababes
+      title: Red Dress
+    - artist: Texas
+      title: Summer Son
+    - artist: Toto
+      title: Hold The Line
+    - artist: Wham!
+      title: Club Tropicana
+    - artist: Wolter Kroes
+      title: Hele Nacht Liggen Dromen
+    - artist: Yazz
+      title: The Only Way Is Up
+- serial: SCES-55128
+  name: SingStar Summer Party
+  exe_date: '2008-04-29'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Summer Party
+  regions:
+    - Portugal
+  songs:
+    - artist: Amy Winehouse
+      title: Tears Dry On Their Own
+    - artist: Anjos
+      title: Eu Estou Aqui (Yo soy aquél)
+    - artist: Blur
+      title: Girls & Boys
+    - artist: Ciã
+      title: Tira A Teima
+    - artist: Da Weasel
+      title: Dúia
+    - artist: David Bowie
+      title: Let's Dance
+    - artist: David Fonseca
+      title: Superstars II
+    - artist: Dodgy
+      title: Good Enough
+    - artist: The Gift
+      title: Ok! Do You Want Something Simple?
+    - artist: The Gift
+      title: Question Of Love
+    - artist: Gomo
+      title: Feeling Alive
+    - artist: Humanos
+      title: Maria Albertina
+    - artist: KT Tunstall
+      title: Suddenly I See
+    - artist: Lou Bega
+      title: Mambo No. 5 (A Little Bit Of...)
+    - artist: Madness
+      title: House Of Fun
+    - artist: Mafalda Veiga & João Pedro Pais
+      title: Tatuagens
+    - artist: Mel & Kim
+      title: Respectable
+    - artist: Mika
+      title: Big Girl (You Are Beautiful)
+    - artist: Mundo Secreto
+      title: Põe Aquele Som
+    - artist: Pedro Abrunhosa e Bandemónio
+      title: Não Posso +
+    - artist: Plain White Ts
+      title: Hey There Delilah
+    - artist: Pulp
+      title: Disco 2000
+    - artist: Ricardo Azevedo
+      title: Pequeno T2
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Sugababes
+      title: Red Dress
+    - artist: T.T.
+      title: Dança Este Som
+    - artist: Texas
+      title: Summer Son
+    - artist: Tiago Bettencourt & Mantha
+      title: Canção Simples
+    - artist: Xutos e Pontapés
+      title: Circo De Feras
+    - artist: Yazz
+      title: The Only Way Is Up

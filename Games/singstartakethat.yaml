@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55554
+  name: SingStar Take That
+  release_date: '2009-11-05'
+  exe_date: '2009-09-15'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Take That
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Take That
+      title: A Million Love Songs
+    - artist: Take That
+      title: Babe
+    - artist: Take That
+      title: Back For Good
+    - artist: Take That
+      title: Beautiful World
+    - artist: Take That
+      title: Could It Be Magic
+    - artist: Take That
+      title: Do What U Like
+    - artist: Take That
+      title: Everything Changes
+    - artist: Take That
+      title: Greatest Day
+    - artist: Take That
+      title: Hold Up A Light
+    - artist: Take That
+      title: I'd Wait For Life
+    - artist: Take That
+      title: It Only Takes A Minute
+    - artist: Take That
+      title: Love Ain't Here Anymore
+    - artist: Take That
+      title: Never Forget
+    - artist: Take That
+      title: Once You've Tasted Love
+    - artist: Take That
+      title: Patience
+    - artist: Take That
+      title: Pray
+    - artist: Take That
+      title: Promises
+    - artist: Take That
+      title: Reach Out
+    - artist: Take That
+      title: Relight My Fire
+    - artist: Take That
+      title: Rule The World
+    - artist: Take That
+      title: Said It All
+    - artist: Take That
+      title: Shine
+    - artist: Take That
+      title: Sure
+    - artist: Take That
+      title: Up All Night
+    - artist: Take That
+      title: Why Can't I Wake Up With You
+- serial: SCES-55557
+  name: SingStar Take That
+  exe_date: '2009-09-21'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Take That
+  regions:
+    - Spain
+  songs:
+    - artist: Take That
+      title: A Million Love Songs
+    - artist: Take That
+      title: Babe
+    - artist: Take That
+      title: Back For Good
+    - artist: Take That
+      title: Beautiful World
+    - artist: Take That
+      title: Could It Be Magic
+    - artist: Take That
+      title: Do What U Like
+    - artist: Take That
+      title: Everything Changes
+    - artist: Take That
+      title: Greatest Day
+    - artist: Take That
+      title: Hold Up A Light
+    - artist: Take That
+      title: I'd Wait For Life
+    - artist: Take That
+      title: It Only Takes A Minute
+    - artist: Take That
+      title: Love Ain't Here Anymore
+    - artist: Take That
+      title: Never Forget
+    - artist: Take That
+      title: Once You've Tasted Love
+    - artist: Take That
+      title: Patience
+    - artist: Take That
+      title: Pray
+    - artist: Take That
+      title: Promises
+    - artist: Take That
+      title: Reach Out
+    - artist: Take That
+      title: Relight My Fire
+    - artist: Take That
+      title: Rule The World
+    - artist: Take That
+      title: Said It All
+    - artist: Take That
+      title: Shine
+    - artist: Take That
+      title: Sure
+    - artist: Take That
+      title: Up All Night
+    - artist: Take That
+      title: Why Can't I Wake Up With You

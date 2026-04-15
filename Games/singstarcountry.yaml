@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCUS-97651
+  name: SingStar Country
+  release_date: '2008-10-28'
+  exe_date: '2008-08-29'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Country
+  regions:
+    - USA
+  songs:
+    - artist: Alan Jackson
+      title: Chattahoochee
+    - artist: Alan Jackson
+      title: Good Time
+    - artist: Big And Rich
+      title: Save A Horse (Ride A Cowboy)
+    - artist: Blake Shelton
+      title: Home
+    - artist: Brad Paisley
+      title: Online
+    - artist: Brooks & Dunn
+      title: Boot Scootin' Boogie
+    - artist: Brooks & Dunn
+      title: If You See Him /If You See Her
+    - artist: Bucky Covington
+      title: It's Good To Be Us
+    - artist: Faith Hill
+      title: Red Umbrella
+    - artist: Gretchen Wilson
+      title: Redneck Woman
+    - artist: Jessica Simpson
+      title: Come On Over
+    - artist: Jewel
+      title: Stronger Woman
+    - artist: Johnny Cash
+      title: A Boy Named Sue
+    - artist: Johnny Cash
+      title: I Walk The Line
+    - artist: Josh Turner
+      title: Another Try
+    - artist: Keith Urban
+      title: Days Go By
+    - artist: Kellie Pickler
+      title: Red High Heels
+    - artist: Kenny Chesney
+      title: Big Star
+    - artist: Lady Antebellum
+      title: Love Don't Live Here
+    - artist: Martina McBride
+      title: A Broken Wing
+    - artist: Miranda Lambert
+      title: Kerosene
+    - artist: Montgomery Gentry
+      title: My Town
+    - artist: Montgomery Gentry
+      title: What Do Ya Think About That?
+    - artist: Rascal Flatts
+      title: Bless The Broken Road
+    - artist: Sara Evans
+      title: Born To Fly
+    - artist: Taylor Swift
+      title: Our Song
+    - artist: Terri Clark
+      title: Girls Lie Too
+    - artist: Trace Adkins
+      title: Honky Tonk Badonkadonk
+    - artist: Trace Adkins
+      title: You're Gonna Miss This
+    - artist: Willie Nelson
+      title: Pancho And Lefty

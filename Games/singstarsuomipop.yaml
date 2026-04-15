@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55521
+  name: SingStar SuomiPop # Curiously this uses the SingStar Pop Hits PS3 intro despite not sharing any songs.
+  exe_date: '2009-03-09'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar SuomiPop
+  regions:
+    - Finland
+  songs:
+    - artist: Aikakone
+      title: Odota
+    - artist: Anna Abreu
+      title: End Of Love
+    - artist: Anna Eriksson
+      title: Huojuva Talo
+    - artist: Cheek
+      title: Liekeissä
+    - artist: Disco
+      title: Ilkeitä Asioita
+    - artist: Don Huonot
+      title: Seireeni
+    - artist: Elastinen
+      title: Anna Soida
+    - artist: Eppu Normaali
+      title: Joka Päivä Ja Jokaikinen Yö
+    - artist: Epuu Normaali
+      title: Suolaista Sadetta
+    - artist: Fintelligens
+      title: Hoida Homma
+    - artist: Happoradio
+      title: Che Guevara
+    - artist: Happoradio
+      title: Hirsipuu
+    - artist: Irina
+      title: Pokka
+    - artist: Jonna Tervomaa
+      title: Läpikulkumatkalla
+    - artist: Jonna Tervomaa
+      title: Rakkauden Haudalla
+    - artist: Kemopetrol
+      title: Child Is My Name
+    - artist: Kim Herold
+      title: Social Butterfly
+    - artist: Kristiina Wheeler
+      title: Sunny Day
+    - artist: Movetron
+      title: Ei Kenenkään Maa
+    - artist: Negative
+      title: Won't Let Go
+    - artist: Neon 2
+      title: Tässä Talossa
+    - artist: Olavi Uusivirta
+      title: On Niin Helppoo Olla Onnellinen
+    - artist: PMMP
+      title: Joutsenet
+    - artist: PMMP
+      title: Matkalaulu
+    - artist: Retropop
+      title: Pieni Ja Ihmeellinen
+    - artist: Scandinavian Music Group
+      title: Hölmö Rakkaus
+    - artist: Scandinavian Music Group
+      title: Minne Katosi Päivät
+    - artist: The Rasmus
+      title: Livin' In A World Without You
+    - artist: Ultra Bra
+      title: Sinä Lähdit Pois
+    - artist: Uniklubi
+      title: Kaikki Mitä Mä Annoin

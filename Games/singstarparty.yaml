@@ -1,0 +1,375 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCED-52935
+  name: SingStar - Party [Demo]
+  exe_date: '2004-09-19'
+  version: '1.02'
+  is_primary_hash: false
+  is_demo: true
+  primary_release: SingStar Party
+  regions:
+    - Europe
+  songs:
+    - artist: Duran Duran
+      title: Hungry Like The Wolf
+    - artist: Elton John & Kiki Dee
+      title: Don't Go Breaking My Heart
+    - artist: The Foundations
+      title: Build Me Up Buttercup
+    - artist: Maroon 5 # Stylised as Maroon5
+      title: This Love
+    - artist: The Police
+      title: Every Breath You Take
+- serial: SCES-52826
+  name: SingStar - Party
+  release_date: '2004-11-19'
+  exe_date: '2004-09-23'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Party
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Alicia Keys
+      title: Fallin'
+    - artist: Ashford & Simpson
+      title: Solid
+    - artist: The Beautiful South
+      title: A Little Time
+    - artist: Bill Withers
+      title: Ain't No Sunshine
+    - artist: Blu Cantrell
+      title: Hit 'Em Up Style (Oops!)
+    - artist: Bob Marley
+      title: No Woman No Cry
+    - artist: Buggles
+      title: Video Killed The Radio Star
+    - artist: Busted
+      title: Year 3000
+    - artist: Cyndi Lauper
+      title: Girls Just Wanna Have Fun
+    - artist: Destiny's Child
+      title: Survivor
+    - artist: Dido
+      title: White Flag
+    - artist: Duran Duran
+      title: Hungry Like The Wolf
+    - artist: Elton John & Kiki Dee
+      title: Don't Go Breaking My Heart
+    - artist: Elvis Presley
+      title: Way Down
+    - artist: The Foundations
+      title: Build Me Up Buttercup
+    - artist: Franz Ferdinand
+      title: Take Me Out
+    - artist: George Michael
+      title: Faith
+    - artist: Jamiroquai
+      title: Cosmic Girl
+    - artist: Javine
+      title: Real Things
+    - artist: Kylie Minogue
+      title: I Should Be So Lucky
+    - artist: Little Richard
+      title: Tutti Frutti
+    - artist: Maroon 5 # Stylised as Maroon5
+      title: This Love
+    - artist: Natasha Bedingfield
+      title: Single
+    - artist: Pink
+      title: Just Like A Pill
+    - artist: The Police
+      title: Every Breath You Take
+    - artist: Scissor Sisters
+      title: Take Your Mama
+    - artist: Sonny & Cher
+      title: I Got You Babe
+    - artist: Spandau Ballet
+      title: Gold
+    - artist: Spice Girls
+      title: Who Do You Think You Are
+    - artist: Tiffany
+      title: I Think We're Alone Now
+- serial: SCES-52827
+  name: SingStar - Party
+  exe_date: '2004-10-12'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Party
+  regions:
+    - Italy
+  songs:
+    - artist: '883'
+      title: Come Mai
+    - artist: Alexia
+      title: Dimmi Come
+    - artist: Alicia Keys
+      title: Fallin'
+    - artist: Anna Oxa
+      title: Senza Pietà
+    - artist: Bill Withers
+      title: Ain't No Sunshine
+    - artist: Bluvertigo
+      title: Altre F.D.V.
+    - artist: Bob Marley
+      title: No Woman No Cry
+    - artist: Buggles
+      title: Video Killed The Radio Star
+    - artist: Cyndi Lauper
+      title: Girls Just Wanna Have Fun
+    - artist: Daniele Stefani
+      title: Un Giorno D'Amore
+    - artist: Destiny's Child
+      title: Survivor
+    - artist: Dido
+      title: White Flag
+    - artist: Duran Duran
+      title: Hungry Like The Wolf
+    - artist: Edoardo Bennato
+      title: Si Tratta Dell'Amore
+    - artist: Elton John & Kiki Dee
+      title: Don't Go Breaking My Heart
+    - artist: Fiorello
+      title: Vivere A Colori
+    - artist: The Foundations
+      title: Build Me Up Buttercup
+    - artist: Franz Ferdinand
+      title: Take Me Out
+    - artist: George Michael
+      title: Faith
+    - artist: Irene Grandi
+      title: Bambine Cattive
+    - artist: Jamiroquai
+      title: Cosmic Girl
+    - artist: Loredana Bertè
+      title: Il Mare D'Inverno
+    - artist: Maroon 5 # Stylised as Maroon5
+      title: This Love
+    - artist: Paola & Chiara
+      title: Blu
+    - artist: Pink
+      title: Just Like A Pill
+    - artist: The Police
+      title: Every Breath You Take
+    - artist: Sonny & Cher
+      title: I Got You Babe
+    - artist: Spagna
+      title: Gente Come Noi
+    - artist: Spice Girls
+      title: Who Do You Think You Are
+    - artist: Zeropositivo
+      title: Fasi
+- serial: SCES-52828
+  name: SingStar - NRJ Music Tour
+  release_date: '2004-11-19'
+  exe_date: '2004-10-20'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Party
+  regions:
+    - France
+  songs:
+    - artist: African Connection
+      title: Ami Oh
+    - artist: Alicia Keys
+      title: Fallin'
+    - artist: Aventura
+      title: Obsesion
+    - artist: Billy Crawford
+      title: Bright Lights
+    - artist: Bob Marley
+      title: No Woman No Cry
+    - artist: Buggles
+      title: Video Killed The Radio Star
+    - artist: Busted
+      title: Year 3000
+    - artist: Cyndi Lauper
+      title: Girls Just Wanna Have Fun
+    - artist: Destiny's Child
+      title: Survivor
+    - artist: Dido
+      title: White Flag
+    - artist: Dis L'Heure 2 Zouk
+      title: Laisse Parler Les Gens!!!
+    - artist: Elton John & Kiki Dee
+      title: Don't Go Breaking My Heart
+    - artist: The Foundations
+      title: Build Me Up Buttercup
+    - artist: Franz Ferdinand
+      title: Take Me Out
+    - artist: George Michael
+      title: Faith
+    - artist: Jamiroquai
+      title: Cosmic Girl
+    - artist: K-Maro
+      title: Femme Like U
+    - artist: Kylie Minogue
+      title: I Should Be So Lucky
+    - artist: Little Richard
+      title: Tutti Frutti
+    - artist: Lynnsha
+      title: S'Evader
+    - artist: Maroon 5 # Stylised as Maroon5
+      title: This Love
+    - artist: Nâdiya
+      title: Parle-Moi
+    - artist: Nâdiya feat. Smartzee
+      title: Et C'est Parti...
+    - artist: Peral
+      title: J'ai Des Choses À Te Dire
+    - artist: Pink
+      title: Just Like A Pill
+    - artist: The Police
+      title: Every Breath You Take
+    - artist: Sonny & Cher
+      title: I Got You Babe
+    - artist: Spice Girls
+      title: Who Do You Think You Are
+    - artist: Willy Denzey
+      title: L'Orphelin
+    - artist: Willy Denzey
+      title: Le Mur Du Son
+- serial: SCES-52829
+  name: SingStar - Party
+  exe_date: '2004-09-28'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Party
+  regions:
+    - Germany
+  songs:
+    - artist: Alicia Keys
+      title: Fallin'
+    - artist: Ashford & Simpson
+      title: Solid
+    - artist: Bananarama
+      title: Venus
+    - artist: Bill Withers
+      title: Ain't No Sunshine
+    - artist: Bob Marley
+      title: No Woman No Cry
+    - artist: Buggles
+      title: Video Killed The Radio Star
+    - artist: Culture Club
+      title: Do You Really Want To Hurt Me
+    - artist: Cyndi Lauper
+      title: Girls Just Wanna Have Fun
+    - artist: David Lee Roth
+      title: Just A Gigalo - I Ain't Got Nobody
+    - artist: Destiny's Child
+      title: Survivor
+    - artist: Dido
+      title: White Flag
+    - artist: Dieter Thomas Kuhn
+      title: Es War Sommer (Die Wahre Geschichte)
+    - artist: Duran Duran
+      title: Hungry Like The Wolf
+    - artist: Elton John & Kiki Dee
+      title: Don't Go Breaking My Heart
+    - artist: Elvis Presley
+      title: Way Down
+    - artist: The Foundations
+      title: Build Me Up Buttercup
+    - artist: George Michael
+      title: Faith
+    - artist: Jamiroquai
+      title: Cosmic Girl
+    - artist: Klaus Lage
+      title: 1000 Und 1 Nacht
+    - artist: Kylie Minogue
+      title: I Should Be So Lucky
+    - artist: Little Richard
+      title: Tutti Frutti
+    - artist: Maroon 5 # Stylised as Maroon5
+      title: This Love
+    - artist: New Model Army
+      title: 51st State
+    - artist: Pink
+      title: Just Like A Pill
+    - artist: The Police
+      title: Every Breath You Take
+    - artist: Rio Reiser
+      title: König Von Deutschland
+    - artist: Sonny & Cher
+      title: I Got You Babe
+    - artist: Spandau Ballet
+      title: Gold
+    - artist: Spice Girls
+      title: Who Do You Think You Are
+    - artist: Spider Murphy Gang
+      title: Skandal Im Sperrbezirk
+- serial: SCES-52830
+  name: SingStar - Party
+  exe_date: '2004-10-05'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Party
+  regions:
+    - Spain
+  songs:
+    - artist: Alejandro Sanz
+      title: No Es Lo Mismo
+    - artist: Alex Ubago
+      title: Sin Miedo A Nada
+    - artist: Buggles
+      title: Video Killed The Radio Star
+    - artist: Café Quijano
+      title: La Lola
+    - artist: Coti
+      title: Otra Vez
+    - artist: David Bisbal
+      title: Ave María
+    - artist: David Bustamante & Alex
+      title: Dos Hombres Y Un Destino
+    - artist: Duncan Dhu
+      title: En Algún Lugar
+    - artist: Elton John & Kiki Dee
+      title: Don't Go Breaking My Heart
+    - artist: Fangoria
+      title: Retorciendo Palabras
+    - artist: The Foundations
+      title: Build Me Up Buttercup
+    - artist: Fran Perea
+      title: Uno Más Uno Son Siete
+    - artist: Jarabe De Palo
+      title: Yin Yang
+    - artist: Juanes
+      title: Es Por Ti
+    - artist: Ketama
+      title: Tú Volverás
+    - artist: La Oreja de Van Gogh
+      title: Rosas
+    - artist: M-Clan
+      title: Carolina
+    - artist: Marta Sànchez
+      title: Desesperada
+    - artist: Miguel Bosé
+      title: Amante Bandido
+    - artist: Miguel Ríos
+      title: Bienvenidos
+    - artist: Mürfila
+      title: Loko
+    - artist: Nacha Pop
+      title: Chica De Ayer
+    - artist: Nino Bravo
+      title: Un Beso Y Una Flor
+    - artist: Presuntos Implicados
+      title: Cómo Hemos Cambiado
+    - artist: Pink
+      title: Just Like A Pill
+    - artist: The Police
+      title: Every Breath You Take
+    - artist: Revólver
+      title: Si Es Tan Solo Amor
+    - artist: Roser
+      title: Quiero Besarte
+    - artist: Seguridad Social
+      title: Chiquilla
+    - artist: Sonny & Cher
+      title: I Got You Babe

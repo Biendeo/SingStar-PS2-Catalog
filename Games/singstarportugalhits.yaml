@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55619
+  name: SingStar Portugal Hits
+  exe_date: '2010-08-31'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Portugal Hits
+  regions:
+    - Portugal
+  songs:
+    - artist: Adelaide Ferreira (com Dulce Pontes)
+      title: Papel Principal
+    - artist: Ágata
+      title: Perfume De Mulher
+    - artist: Ágata, Tony Carreira e Cª
+      title: Mãe Querida
+    - artist: Ala Dos Namorados
+      title: Solta-Se O Beijo (live)
+    - artist: Anjos
+      title: Ficarei
+    - artist: António Variações
+      title: O Corpo é Que Paga
+    - artist: Buraka Som Sistema
+      title: Kalemba (Wegue Wegue)
+    - artist: Carlos Paião
+      title: Playback
+    - artist: Ciã
+      title: Problema De Expressão
+    - artist: Deolinda
+      title: Um Contra o Outro
+    - artist: Doce
+      title: Amanhã De Manhã
+    - artist: Hoje
+      title: Gaivota
+    - artist: João Pedro Pais
+      title: Um Volto Já
+    - artist: José Cid
+      title: 20 Anos
+    - artist: Mafalda Veiga com Jorge Palma
+      title: Tatuagens
+    - artist: Manuela Moura Guedes
+      title: Foram Cardos, Foram Prosas
+    - artist: Marco Paulo
+      title: Maravilhoso Coração
+    - artist: Paulo Gonzo
+      title: Dei-te Quase Tudo
+    - artist: Pedro Abrunhosa
+      title: Tudo O Que Eu Te Dou
+    - artist: Romana
+      title: Já Não Sou Bebê
+    - artist: Santos e Pecadores
+      title: Não Voltarei A Ser Fiel
+    - artist: Silence 4
+      title: Borrow
+    - artist: Tiago Bettencourt
+      title: So Mais Uma Volta
+    - artist: Tony Carreira
+      title: Sonhos De Menino
+    - artist: Xutos & Pontapés
+      title: Para Ti Maria

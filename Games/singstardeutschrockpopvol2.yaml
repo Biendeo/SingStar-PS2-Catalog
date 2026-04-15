@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54741
+  name: SingStar Deutsch Rock-Pop Vol. 2
+  release_date: '2007-10-02'
+  exe_date: '2007-07-13'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Deutsch Rock-Pop Vol. 2
+  regions:
+    - Germany
+  songs:
+    - artist: 2raumwohnung
+      title: 36grad
+    - artist: Beatplanet
+      title: Dreh Dich Um Und Geh
+    - artist: Christina Stürmer
+      title: Scherbenmeer
+    - artist: Helge Schneider
+      title: Käsebrot
+    - artist: Ich + Ich
+      title: Umarme Mich
+    - artist: Jan Delay
+      title: Klar
+    - artist: Joy Denalane
+      title: Was Auch Immer
+    - artist: Juli
+      title: Wir Beide
+    - artist: Killerpilze
+      title: Ich Kann Auch Ohne Dich
+    - artist: Kim Frank
+      title: Lara
+    - artist: Luttenberger-Klug
+      title: Super Sommer
+    - artist: MIA.
+      title: Zirkus
+    - artist: Madsen
+      title: Du Schreibst Geschichte
+    - artist: Maya Saban
+      title: Hautnah
+    - artist: Mellow Mark
+      title: Was Geht Ab Mit Der Liebe
+    - artist: Die Moulinettes
+      title: Herr Rossi Sucht Das Glück
+    - artist: Ohrbooten
+      title: Bewegung
+    - artist: Oliver Pocher
+      title: Schwarz Und Weiss
+    - artist: Pohlmann.
+      title: Wenn Jetzt Sommer Wär
+    - artist: Die Prinzen
+      title: Alles Nur Geklaut
+    - artist: Pur
+      title: Ein Graues Haar
+    - artist: RZA feat. Xavier Naidoo
+      title: Ich Kenne Nichts (Das So Schön Ist Wie Du)
+    - artist: Revolverheld
+      title: Generation Rock
+    - artist: Roger Cicero
+      title: Zieh Die Schuh Aus
+    - artist: Rosenstolz
+      title: Aus Liebe Wollt Ich Alles Wissen
+    - artist: SDP
+      title: Der Anfang Anzufangen
+    - artist: Tele
+      title: Mario
+    - artist: Tokio Hotel
+      title: Schrei
+    - artist: Virginia Jetzt
+      title: Mehr Als Das
+    - artist: Wir Sind Helden
+      title: Soundso

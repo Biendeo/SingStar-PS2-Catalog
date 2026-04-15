@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55568
+  name: SingStar Svenska Stjärnor
+  exe_date: '2009-05-11'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Svenska Stjärnor
+  regions:
+    - Sweden
+  songs:
+    - artist: Adam Tensta
+      title: My Cool
+    - artist: Agnes
+      title: On And On
+    - artist: Atomic Swing
+      title: Stone Me Into The Groove
+    - artist: Björn Skifs
+      title: Hooked On A Feeling
+    - artist: Blond
+      title: Bara Hon Älskar Mej
+    - artist: BWO
+      title: Lay Your Love On Me
+    - artist: Carola
+      title: Invincible
+    - artist: Charlotte Perrelli
+      title: Hero
+    - artist: Danny Saucedo feat. Therese
+      title: If Only You
+    - artist: E.M.D.
+      title: Jennie Let Me Love You
+    - artist: Eva Dahlgren
+      title: Vem Tänder Stjärnorna?
+    - artist: Hardcore Superstar
+      title: Dreamin' In A Casket
+    - artist: Kent
+      title: Columbus
+    - artist: Kleerup feat. Robyn
+      title: With Every Heartbeat
+    - artist: Kristian Anttila
+      title: Vill Ha Dig
+    - artist: Lena och Orup
+      title: Nu När Du Gått
+    - artist: Lykke Li
+      title: I'm Good, I'm Gone
+    - artist: Martin Stenmarck
+      title: Sjumilakliv
+    - artist: Miss Li
+      title: Oh Boy
+    - artist: Neverstore
+      title: Rejected All Along
+    - artist: Patrik Isaksson
+      title: Du Får Göra Som Du Vill
+    - artist: Peter Bjorn And John
+      title: Young Folks
+    - artist: Petter
+      title: Det Går Bra Nu
+    - artist: Robyn
+      title: Be Mine
+    - artist: Säkert!
+      title: Vi Kommer Att Dö Samtidigt Du Och Jag
+    - artist: Takida
+      title: Curly Sue
+    - artist: The Cardigans
+      title: My Favourite Game
+    - artist: The Concretes
+      title: On The Radio
+    - artist: The Hellacopters
+      title: Carry Me Home
+    - artist: The Hives
+      title: Tick Tick Boom

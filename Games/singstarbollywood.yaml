@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54823
+  name: SingStar Bollywood
+  release_date: '2007-10-19'
+  exe_date: '2007-08-15'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Bollywood
+  regions:
+    - Europe
+  songs:
+    - artist: Aashiqui
+      title: Nazar Ke Samne
+    - artist: Aksar
+      title: Jhalak Dikhla Ja
+    - artist: Chalte Chalte
+      title: Chalte Chalte
+    - artist: Chalte Chalte
+      title: Suno Na Suno Na
+    - artist: Chameli
+      title: Sajna Ve Sajna
+    - artist: Dil Chahta Hai
+      title: Koi Kahe Kehta Rahe
+    - artist: Don
+      title: Khaike Pan Banaras Wala
+    - artist: Don
+      title: Ye Mera Dil
+    - artist: Guru
+      title: Barso Re
+    - artist: Guru
+      title: Tere Bina
+    - artist: Ishq Hai Tumse
+      title: O Soniya
+    - artist: Kaal
+      title: Kaal Dhamaal
+    - artist: Kaal
+      title: Tauba Tauba
+    - artist: Kabhi Alvida Na Kehna
+      title: Mitwa
+    - artist: Kabhi Alvida Na Kehna
+      title: Where's The Party Tonight
+    - artist: Kabhi Kushi Kabhie Gham
+      title: Bole Chudiyan
+    - artist: Kabhi Kushi Kabhie Gham
+      title: Shava Shava
+    - artist: Kabhi Ksuhi Kabhie Gham
+      title: Suraj Hua Maddham
+    - artist: Kal Ho Naa Ho
+      title: It's The Time To Disco
+    - artist: Kal Ho Naa Ho
+      title: Maahi Ve
+    - artist: Kal Ho Naa Ho
+      title: Pretty Woman
+    - artist: Khakee
+      title: Dil Dooba
+    - artist: Kuch Kuch Hota Hai
+      title: Koi Mil Gaya
+    - artist: Kuch Kuch Hota Hai
+      title: Kuch Kuch Hota Hai
+    - artist: Kya Love Story Hai
+      title: It's Rocking
+    - artist: Main Hoon Na
+      title: Main Hoon Na
+    - artist: Main Hoon Na
+      title: Tumse Milke Dil Ka Hai Jo Haal
+    - artist: Rang De Basanti
+      title: Rang De Basanti
+    - artist: Rang De Basanti
+      title: Rubaroo
+    - artist: Salaam-E-Ishq
+      title: Salaam-E-Ishq

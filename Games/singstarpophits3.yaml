@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55062
+  name: SingStar Pop Hits 3 # This released right in the middle of Summer Party but it's an entirely original release
+  release_date: '2008-06-11'
+  exe_date: '2008-04-18'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop Hits 3
+  regions:
+    - France
+  songs:
+    - artist: Alexandra Lucci
+      title: Le Destin De Lisa
+    - artist: Cali
+      title: Comme J'étais En Vie
+    - artist: Christophe Maé
+      title: On S'attache
+    - artist: Christophe Maé
+      title: Parce Qu'On Ne Sait Jamais
+    - artist: Clara Morgane
+      title: Sexy Girl
+    - artist: Gaëtane Abrial
+      title: 68-2008
+    - artist: Kayliah
+      title: Caractère
+    - artist: Kenza Farah
+      title: Je Me Bats
+    - artist: Lorie
+      title: Je Vais Vite
+    - artist: Melissa M
+      title: Cette Fois
+    - artist: Mokobé feat. Patson
+      title: C'est dans la joie
+    - artist: Neïman
+      title: Viens
+    - artist: Paline
+      title: Allo Le Monde
+    - artist: Plasticines
+      title: Loser
+    - artist: Priscilla
+      title: Chante
+    - artist: Sinsemilia
+      title: Tout Le Bonheur Du Monde
+    - artist: Tony Parker
+      title: Balance Toi
+    - artist: Vegastar
+      title: 5h Dans Ta Peau
+    - artist: Victoria
+      title: Le Héros D'un Autre
+    - artist: Yelle
+      title: A Cause Des Garçons

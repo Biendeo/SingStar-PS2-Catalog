@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55160
+  name: SingStar Hottest Hits
+  release_date: '2008-09-25'
+  exe_date: '2008-08-04'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Hottest Hits
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Annie
+      title: I Know Your Girlfriend Hates Me
+    - artist: Avril Lavigne
+      title: When You're Gone
+    - artist: Calvin Harris
+      title: Acceptable In The 80's
+    - artist: Colbie Caillat
+      title: Bubbly
+    - artist: Delta Goodrem
+      title: You Will Only Break My Heart
+    - artist: Fall Out Boy
+      title: Thnks Fr Th Mmrs
+    - artist: Fergie
+      title: Clumsy
+    - artist: Finger Eleven
+      title: Paralyzer
+    - artist: The Fray
+      title: How To Save A Life
+    - artist: Gabriella Cilmi
+      title: Sweet About Me
+    - artist: Lily Allen
+      title: LDN
+    - artist: Maroon 5
+      title: Makes Me Wonder
+    - artist: Mika
+      title: Grace Kelly
+    - artist: Mika
+      title: Love Today
+    - artist: My Chemical Romance
+      title: Teenagers
+    - artist: Nelly Furtado
+      title: All Good Things (Come To An End)
+    - artist: One Night Only
+      title: Just For Tonight
+    - artist: OneRepublic
+      title: Stop And Stare
+    - artist: Operator Please
+      title: Just A Song About Ping Pong
+    - artist: The Potbelleez
+      title: Don't Hold Back
+    - artist: Powderfinger
+      title: Lost And Running
+    - artist: Ricki-Lee
+      title: Can't Sing A Different Song
+    - artist: Sam Sparro
+      title: Black And Gold
+    - artist: Sean Kingston
+      title: Beautiful Girls
+    - artist: Sneaky Sound System
+      title: Pictures
+    - artist: Snow Patrol
+      title: Chasing Cars
+    - artist: The Ting Tings
+      title: Great DJ
+    - artist: The Ting Tings
+      title: That's Not My Name
+    - artist: Vanessa Amorosi
+      title: Perfect
+    - artist: will.i.am
+      title: I Got It From My Mama
+- serial: SCES-55362
+  name: SingStar Hottest Hits
+  exe_date: '2008-08-04'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Hottest Hits
+  regions:
+    - Germany
+  songs:
+    - artist: Annie
+      title: I Know Your Girlfriend Hates Me
+    - artist: Avril Lavigne
+      title: When You're Gone
+    - artist: Calvin Harris
+      title: Acceptable In The 80's
+    - artist: Colbie Caillat
+      title: Bubbly
+    - artist: Delta Goodrem
+      title: You Will Only Break My Heart
+    - artist: Fall Out Boy
+      title: Thnks Fr Th Mmrs
+    - artist: Fergie
+      title: Clumsy
+    - artist: Finger Eleven
+      title: Paralyzer
+    - artist: The Fray
+      title: How To Save A Life
+    - artist: Gabriella Cilmi
+      title: Sweet About Me
+    - artist: Lily Allen
+      title: LDN
+    - artist: Maroon 5
+      title: Makes Me Wonder
+    - artist: Mika
+      title: Grace Kelly
+    - artist: Mika
+      title: Love Today
+    - artist: Nelly Furtado
+      title: All Good Things (Come To An End)
+    - artist: One Night Only
+      title: Just For Tonight
+    - artist: OneRepublic
+      title: Stop And Stare
+    - artist: Operator Please
+      title: Just A Song About Ping Pong
+    - artist: The Potbelleez
+      title: Don't Hold Back
+    - artist: Powderfinger
+      title: Lost And Running
+    - artist: Ricki-Lee
+      title: Can't Sing A Different Song
+    - artist: Sam Sparro
+      title: Black And Gold
+    - artist: Sean Kingston
+      title: Beautiful Girls
+    - artist: Sneaky Sound System
+      title: Pictures
+    - artist: Snow Patrol
+      title: Chasing Cars
+    - artist: The Ting Tings
+      title: Great DJ
+    - artist: The Ting Tings
+      title: That's Not My Name
+    - artist: Vanessa Amorosi
+      title: Perfect
+    - artist: will.i.am
+      title: I Got It From My Mama
+    - artist: My Chemical Romance # Why this is at the end of the list I don't know
+      title: Teenagers

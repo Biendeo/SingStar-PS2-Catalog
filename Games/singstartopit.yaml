@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54077
+  name: SingStar top.it
+  release_date: '2006-09-11'
+  exe_date: '2006-05-25'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar top.it
+  regions:
+    - Italy
+  songs:
+    - artist: Alex Britti
+      title: Prendere O Lasciare
+    - artist: L'Aura
+      title: Una Favola
+    - artist: Biagio Antonacci
+      title: Pazzo Di Lei
+    - artist: Biagio Antonacci
+      title: Sappi Amore Mio
+    - artist: Elisa
+      title: Una Poesia Anche Per Te
+    - artist: Gianluca Grignani
+      title: Il Re Del Niente
+    - artist: Irene Grandi
+      title: Lasciala Andare
+    - artist: Jovanotti
+      title: Mi Fido Di Te
+    - artist: Luca Di Risio
+      title: Calma E Sangue Freddo
+    - artist: Max Pezzali
+      title: Lo Strano Percorso
+    - artist: Negramaro
+      title: Estate
+    - artist: Negramaro
+      title: Solo3min
+    - artist: Negrita
+      title: Rotolando Verso Sud
+    - artist: Negrita
+      title: L'Uomo Sogna Di Volare
+    - artist: Paolo Meneguzzi
+      title: Sara
+    - artist: Raf
+      title: In Tutti I Miei Giorni
+    - artist: Simone Cristicchi
+      title: Vorrei Cantare Come Biagio
+    - artist: Sugarfree
+      title: Cleptomania
+    - artist: Velvet
+      title: Dovevo Dirti Molte Cose
+    - artist: Le Vibrazioni
+      title: Raggio di Sole

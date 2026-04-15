@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55617
+  name: SingStar Fussballhits
+  release_date: '2010-06-11'
+  exe_date: '2010-04-23'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Fussballhits
+  regions:
+    - Germany
+  songs:
+    - artist: Almklausi
+      title: LoLoLos Geht's
+    - artist: Baddiel, Skinner & The Lightning Seeds
+      title: Three Lions '98
+    - artist: Baschi
+      title: Bring En Hei
+    - artist: Bayern-Fans United
+      title: Stern Des Südens
+    - artist: Bob Sinclar
+      title: Love Generation
+    - artist: Bruder Leichtfuß
+      title: Deutsche Nationalhymne
+    - artist: Chris Rabatz
+      title: Steht Auf
+    - artist: Chris Rabatz & The KingZ
+      title: Die Hände Zum Himmel
+    - artist: Christina Stürmer
+      title: Fieber
+    - artist: Die Original Deutschmacher
+      title: Lebenslang Grün-Weiß
+    - artist: Die Toten Hosen
+      title: Bayern
+    - artist: DJ Ötzi
+      title: Hey Baby
+    - artist: Ees powered by Mama Afrika
+      title: Salutation - The Vuvuzela Song
+    - artist: Franz Beckenbauer
+      title: Gute Freunde Kann Niemand Trennen
+    - artist: Gerry & The Pacemakers
+      title: You'll Never Walk Alone
+    - artist: Heinz
+      title: Fussballspielen
+    - artist: Helli & Die Schlachtenbummler
+      title: Einer Kickt Noch Rein
+    - artist: Höhner.
+      title: Mer Stonn Zo Dir, FC Kölle
+    - artist: Höhner.
+      title: Wenn Nicht Jetzt, Wann Dann? (Fussball Version)
+    - artist: Hot Chocolate
+      title: Everyone's A Winner
+    - artist: Jürgen & Libero5
+      title: Deutschland Ist Der Geilste Club Der Welt
+    - artist: Lotto King Karl
+      title: Hamburg, Meine Fussballperle
+    - artist: Matze Knop
+      title: Numero Uno
+    - artist: Nelly Furtado
+      title: Força
+    - artist: Peter Wackel
+      title: Ladioo (Fussball-Mix)
+    - artist: Revolverheld
+      title: Helden 2008
+    - artist: Sportfreunde Stiller
+      title: 54, '74, '90, 2010
+    - artist: Stefan Peters feat. Gotthilf Fischer
+      title: Ein Stern, Der Über Deutschland Steht
+    - artist: Tim Toupet
+      title: Aber Dich Gibt's Nur Einmal Für Mich (WM-Version)
+    - artist: Tim Toupet
+      title: Fliegerlied Fussball-Deutschland-Version

@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54078
+  name: SingStar Norsk på Norsk
+  release_date: '2007-09-13'
+  exe_date: '2006-07-03'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Norsk på Norsk
+  regions:
+    - Norway
+  songs:
+    - artist: CC Cowboys
+      title: Harry
+    - artist: CC Cowboys
+      title: Tigergutt
+    - artist: CC Cowboys
+      title: Vil Vakker og Våt
+    - artist: D.D.E.
+      title: Det Går Likar No
+    - artist: D.D.E.
+      title: E6
+    - artist: D.D.E.
+      title: Rompa Mi
+    - artist: De Lillos
+      title: Min Beibi Dro Avsted
+    - artist: De Lillos
+      title: Neste Sommer
+    - artist: De Lillos
+      title: Smak Av Honning
+    - artist: De Lillos
+      title: Ut
+    - artist: Jahn Teigen
+      title: Det Vakreste Som Fins
+    - artist: Jahn Teigen
+      title: Min Første Kjærlighet
+    - artist: Jahn Teigen
+      title: Optimist
+    - artist: Postgirobygget
+      title: 23 Tommer
+    - artist: Postgirobygget
+      title: En Solskinnsdag
+    - artist: Postgirobygget
+      title: Idyll
+    - artist: Postgirobygget
+      title: Sløv Uten Dop
+    - artist: Trang Fødsel
+      title: Drømmedame
+    - artist: Trang Fødsel
+      title: Kursiv
+    - artist: Trang Fødsel
+      title: Livet Det Er Helt Ålreit

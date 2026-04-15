@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55176
+  name: SingStar Amped
+  release_date: '2007-08-14'
+  exe_date: '2008-06-26'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Amped
+  regions:
+    - Australia
+  songs:
+    - artist: 4 Non Blondes
+      title: What's Up?
+    - artist: Blink-182
+      title: I Miss You
+    - artist: Blue Öyster Cult
+      title: (Don't Fear) The Reaper
+    - artist: Cheap Trick
+      title: I Want You To Want Me
+    - artist: Choirboys
+      title: Run To Paradise
+    - artist: The Cure
+      title: Primary
+    - artist: David Bowie
+      title: Changes
+    - artist: Divinyls
+      title: Boys In Town
+    - artist: Faith No More
+      title: Evidence
+    - artist: Faker
+      title: This Heart Attack
+    - artist: Fall Out Boy
+      title: This Ain't A Scene, It's An Arms Race
+    - artist: Free
+      title: Alright Now
+    - artist: Grinspoon
+      title: Chemical Heart
+    - artist: Iggy Pop
+      title: Real Wild Child (Wild One)
+    - artist: Judas Priest
+      title: Breaking The Law
+    - artist: Judas Priest
+      title: You've Got Another Thing Comin'
+    - artist: Kasabian
+      title: L.S.F.
+    - artist: Mighty Mighty Bosstones
+      title: The Impression That I Get
+    - artist: Quiet Riot
+      title: Cum On Feel The Noize
+    - artist: Regurgitator
+      title: Black Bugs
+    - artist: Robert Palmer
+      title: Addicted To Love
+    - artist: The Saints
+      title: I'm Stranded
+    - artist: Silverchair
+      title: The Greatest View
+    - artist: Skunk Anansie
+      title: Weak
+    - artist: Soul Asylum
+      title: Runaway Train
+    - artist: Spiderbait
+      title: Black Betty
+    - artist: The Subways
+      title: Rock & Roll Queen
+    - artist: T.Rex
+      title: 20th Century Boy
+    - artist: Tonic
+      title: If You Could Only See
+    - artist: Warrant
+      title: Cherry Pie
+- serial: SCES-55159
+  name: SingStar Amped
+  release_date: '2008-08-27'
+  exe_date: '2008-06-27'
+  version: '1.01'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Amped
+  regions:
+    - Germany
+  songs:
+    - artist: Beatsteaks
+      title: Cut Off The Top
+    - artist: Blind
+      title: Break Away
+    - artist: Blink-182
+      title: I Miss You
+    - artist: Blue Öyster Cult
+      title: (Don't Fear) The Reaper
+    - artist: Bonfire
+      title: You Make Me Feel
+    - artist: Caesars
+      title: Jerk It Out
+    - artist: Cheap Trick
+      title: I Want You To Want Me
+    - artist: David Bowie
+      title: Changes
+    - artist: Fall Out Boy
+      title: This Ain't A Scene, It's An Arms Race
+    - artist: Franz Ferdinand
+      title: Take Me Out
+    - artist: Free
+      title: Alright Now
+    - artist: Good Charlotte
+      title: Dance Floor Anthem (I Don't Want To Be In Love)
+    - artist: Gotthard
+      title: Life U Up
+    - artist: The Hives
+      title: Walk Idiot Walk
+    - artist: Iggy Pop
+      title: Real Wild Child (Wild One)
+    - artist: In Extremo
+      title: Küss Mich
+    - artist: Judas Priest
+      title: Breaking The Law
+    - artist: Judas Priest
+      title: You've Got Another Thing Comin'
+    - artist: Kasabian
+      title: L.S.F.
+    - artist: Mando Diao
+      title: Long Before Rock'n Roll
+    - artist: O.A.R.
+      title: Love and Memories
+    - artist: Quiet Riot
+      title: Cum On Feel The Noize
+    - artist: Scorpions
+      title: Rock You Like A Hurricane
+    - artist: Skunk Anansie
+      title: Weak
+    - artist: Soul Asylum
+      title: Runaway Train
+    - artist: Sublime
+      title: Santeria
+    - artist: The Subways
+      title: Rock & Roll Queen
+    - artist: Die Toten Hosen
+      title: Warum Werde Ich Nicht Satt?
+    - artist: Warrant
+      title: Cherry Pie
+    - artist: Wolfmother
+      title: Woman
+- serial: SCUS-97611 # This actually came out before the European release and has a unique intro
+  name: SingStar Amped
+  release_date: '2007-09-18'
+  exe_date: '2007-07-23'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Amped (USA)
+  regions:
+    - USA
+  songs:
+    - artist: Alice In Chains
+      title: Would?
+    - artist: Audioslave
+      title: Cochise
+    - artist: Blink-182
+      title: I Miss You
+    - artist: Blue Öyster Cult
+      title: (Don't Fear) The Reaper
+    - artist: Boston
+      title: More Than A Feeling
+    - artist: Cheap Trick
+      title: I Want You To Want Me
+    - artist: David Bowie
+      title: Changes
+    - artist: Fall Out Boy
+      title: This Ain't A Scene, It's An Arms Race
+    - artist: Foo Fighters
+      title: Best Of You
+    - artist: Free
+      title: Alright Now
+    - artist: Iggy Pop
+      title: Real Wild Child (Wild One)
+    - artist: Judas Priest
+      title: You've Got Another Thing Comin'
+    - artist: The Killers
+      title: When You Were Young
+    - artist: Motörhead
+      title: Ace Of Spades
+    - artist: Nickelback
+      title: Savin' Me
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: O.A.R.
+      title: Love and Memories
+    - artist: Pearl Jam
+      title: Alive
+    - artist: Poison
+      title: Every Rose Has Its Thorn
+    - artist: Queens of the Stone Age
+      title: Go With The Flow
+    - artist: Quiet Riot
+      title: Cum On Feel The Noize
+    - artist: Radiohead
+      title: Creep
+    - artist: Ramones
+      title: Blitzkrieg Bop
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: Stone Temple Pilots
+      title: Vasoline
+    - artist: Sublime
+      title: Santeria
+    - artist: Talking Heads
+      title: Burning Down The House
+    - artist: Yeah Yeah Yeahs
+      title: Gold Lion
+    - artist: Yes
+      title: Owner Of A Lonely Heart
+    - artist: ZZ Top
+      title: Gimme All Your Lovin'

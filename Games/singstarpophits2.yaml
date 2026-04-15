@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54764
+  name: SingStar Pop Hits 2
+  release_date: '2007-10-24'
+  exe_date: '2007-10-26'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop Hits 2
+  regions:
+    - France
+  songs:
+    - artist: Amine
+      title: J'Voulais
+    - artist: Amine
+      title: My Girl
+    - artist: Ayo
+      title: Down On My Knees
+    - artist: Bénabar
+      title: Le Dîner
+    - artist: Christophe Willem
+      title: Double Je
+    - artist: David Guetta
+      title: Love Is Gone
+    - artist: David Guetta
+      title: Baby When The Light
+    - artist: Emmanuel Moire
+      title: Le Sourire
+    - artist: Fatal Bazooka
+      title: Trankillement
+    - artist: Humphrey
+      title: Dingue
+    - artist: Leslie & Amine
+      title: Sobri 2
+    - artist: Luke
+      title: Soledad
+    - artist: Magic System
+      title: Bouger Bouger
+    - artist: Magic System
+      title: Ki Dit Mié
+    - artist: Malissa M feat. Akhenaton
+      title: Avec Tout Mon Amour
+    - artist: Myriam Abel
+      title: Donne
+    - artist: Shy'm
+      title: Oublie Moi
+    - artist: Shy'm
+      title: T'Es Parti
+    - artist: Thierry Amiel
+      title: Cœur Sacré
+    - artist: Tété
+      title: Fils de Cham

@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55650
+  name: SingStar SuomiSuosikit
+  exe_date: '2011-07-14'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar SuomiSuosikit
+  regions:
+    - Finland
+  songs:
+    - artist: Amorphis
+      title: Silent Waters
+    - artist: Anna Eriksson
+      title: Kaikista Kasvoista
+    - artist: Apocalyptica feat. Brent Smith
+      title: Not Strong Enough
+    - artist: Aste
+      title: Poikkeus Sääntöön
+    - artist: Chisu
+      title: Baden-Baden
+    - artist: Eppu Normaali
+      title: Tahdon Sut
+    - artist: Finlanders
+      title: Oikeesti
+    - artist: HIM
+      title: Join Me In Death
+    - artist: Jare And VilleGalle
+      title: Häissä feat. Märkä-Simo
+    - artist: Jenni Vartialainen
+      title: Ihmisten Edessä
+    - artist: Johanna Kurkela
+      title: Ehkä Ensi Elämässä
+    - artist: Juha Tapio
+      title: Ohikiitävää
+    - artist: Kari Tapio
+      title: Myrskyn Jälkeen
+    - artist: Kymppliinja
+      title: Minä feat. Mariska
+    - artist: Laura Närhi
+      title: Mä Annan Sut Pois
+    - artist: NRJ Aamupojat
+      title: Beibi Älä Vonkaa
+    - artist: Paleface
+      title: Helsinki - Shangri-La
+    - artist: Poju
+      title: Poika (Saunoo)
+    - artist: Popeda
+      title: Kersantti Karoliina
+    - artist: Reckless Love
+      title: Beautiful Bomb
+    - artist: Samuli Edelmann
+      title: Peggy
+    - artist: Tauski
+      title: Niin Minä Sinulle Kuulun
+    - artist: Teleks
+      title: Kotimatkalla
+    - artist: Uniklubi
+      title: Kukka
+    - artist: Vesa Matti Loiri
+      title: Hyvää Puuta

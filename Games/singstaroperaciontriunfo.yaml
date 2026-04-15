@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55173
+  name: SingStar Operación Triunfo
+  release_date: '2008-06-18'
+  exe_date: '2008-04-28'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Operación Triunfo
+  regions:
+    - Spain
+  songs:
+    - artist: Beth
+      title: Dime
+    - artist: Beth y Alejandro
+      title: En el medio del camino
+    - artist: Chenoa y Geno
+      title: Otro amor vendrá
+    - artist: Chenoa, Gisela y Verónica
+      title: Lady Marmalade
+    - artist: David Bisbal
+      title: Corazón latino
+    - artist: David Bisbal y Elena Gadel
+      title: Miénteme
+    - artist: David Bisbal y Manu Tenorio
+      title: Lucía
+    - artist: Edurne
+      title: Lo haré por ti
+    - artist: Edurne
+      title: These Boots Are Made For Walking
+    - artist: Hugo y Manuel Carrasco
+      title: Entra en mi vida
+    - artist: Idaira y Víctor
+      title: El universo sobre mí
+    - artist: Jesús de Manuel y Víctor
+      title: Sabor de amor
+    - artist: Joan Tena y Beth
+      title: Sin miedo a nada
+    - artist: Jorge y Cristina
+      title: Déjame verte
+    - artist: Leo
+      title: Besos
+    - artist: Lorena
+      title: Land of 1000 dances
+    - artist: Manu Tenorio y Nuria Fergó
+      title: Noches de bohemia
+    - artist: Mercedes y Xavier
+      title: No me crees
+    - artist: Rosa
+      title: Europe's Living A Celebration
+    - artist: Rosa
+      title: Something
+    - artist: Rosa y Chenoa
+      title: Sueña
+    - artist: Rosa y David Bisbal
+      title: Vivir lo nuestro
+    - artist: Sandra y Edurne
+      title: Nunca volverá
+    - artist: Soraya
+      title: I Am What I Am
+    - artist: Todos - OT1
+      title: Mi música es tu voz

@@ -1,0 +1,73 @@
+
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "SingStar Game Release Schema",
+    "description": "Catalogs the songs and details of a SingStar release",
+    "additionalProperties": false,
+    "type": "array",
+    "items": {
+        "type": "object",
+        "properties": {
+            "serial": {
+                "type": "string",
+                "description": "The PS2 serial for the published disc",
+                "pattern": "^(SCED|SCES|SCUS)-[0-9]{5}$"
+            },
+            "name": {
+                "type": "string",
+                "description": "The canonical name for this release"
+            },
+            "release_date": {
+                "type": "string",
+                "description": "The retail release date as documented on GameFAQs",
+                "pattern": "^[0-9]{4}(-[0-9]{2})?(-[0-9]{2})?$"
+            },
+            "exe_date": {
+                "type": "string",
+                "description": "The EXE date as listed on redump.org",
+                "pattern": "^[0-9]{4}(-[0-9]{2})?(-[0-9]{2})?$"
+            },
+            "version": {
+                "type": "string",
+                "description": "The release version as listed on redump.org",
+                "pattern": "^[0-9]+\\.[0-9]+$"
+            },
+            "is_primary_hash": {
+                "type": "boolean",
+                "description": "Whether this release represents a primary release this title. This often means that either is or shares all of its songs with an English-based release."
+            },
+            "is_demo": {
+                "type": "boolean",
+                "description": "Whether this release represents a demo"
+            },
+            "primary_release": {
+                "type": "string",
+                "description": "The canonical name of the primary release that this release is associated with"
+            },
+            "regions": {
+                "type": "array",
+                "description": "A list of all the regions this was released for (matching redump.org naming)",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "songs": {
+                "type": "array",
+                "description": "All the songs enumerated by the game in order of the Sing Solo menu",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "artist": {
+                            "type": "string",
+                            "description": "The name of the artist"
+                        },
+                        "title": {
+                            "type": "string",
+                            "description": "The title of the song"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

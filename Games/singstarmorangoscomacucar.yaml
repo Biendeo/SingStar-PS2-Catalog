@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55515
+  name: SingStar Morangos com Açúcar
+  release_date: '2008'
+  exe_date: '2009-06-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Morangos com Açúcar
+  regions:
+    - Portugal
+  songs:
+    - artist: 4TASTE
+      title: Diz-me Que Sim
+    - artist: 4TASTE
+      title: Sempre Que Te Vejo (Sinto Um Desejo) (Ao Vivo)
+    - artist: 4TASTE
+      title: Só Tu Podes Alcançar (Ao Vivo)
+    - artist: André Indiana
+      title: Electric Mind
+    - artist: Angélico
+      title: Bailarina
+    - artist: Boss AC
+      title: Princesa (Beija-me Outra Vez)
+    - artist: Diana Lucas
+      title: Desculpa Lá
+    - artist: Dogma
+      title: O Segredo
+    - artist: D'ZRT
+      title: Para Mim Tanto Faz (Ao Vivo)
+    - artist: D'ZRT
+      title: Querer Voltar
+    - artist: D'ZRT
+      title: Verão Azul
+    - artist: Fingertips
+      title: Cause To Love You
+    - artist: Hands On Approach
+      title: If You Give Up
+    - artist: Just Girls
+      title: Bye, Bye (Vou-me Divertir)
+    - artist: Just Girls
+      title: Não Te Deixes Vencer
+    - artist: Just Girls vs Gutto
+      title: O Jogo Já Começou
+    - artist: Loto
+      title: Cuckoo Plan
+    - artist: Lulla Bye
+      title: A Bigger Plan
+    - artist: Maroon 5
+      title: Won't Go Home Without You
+    - artist: Mercado Negro
+      title: Leoa Tigresa
+    - artist: Os Azeitonas
+      title: Um Tanto Ou Quanto Atarantado
+    - artist: Patrícia Candoso
+      title: Volta As Vezes Que Quiseres
+    - artist: Slimmy
+      title: You Should Never Leave Me (Before I Die)
+    - artist: Sugarleaf
+      title: Everything Is So Confusing
+    - artist: TT
+      title: Faz Acontecer

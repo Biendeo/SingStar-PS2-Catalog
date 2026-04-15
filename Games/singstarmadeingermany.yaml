@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55564
+  name: SingStar Made in Germany
+  release_date: '2009-11-06'
+  exe_date: '2009-08-25'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Made in Germany
+  regions:
+    - Germany
+  songs:
+    - artist: 2raunwohnung
+      title: Wir Werden Sehen
+    - artist: Bananafishbones & Franka Potente
+      title: Easy Day
+    - artist: BEN*JAMMIN
+      title: Spring
+    - artist: Boney M.
+      title: Ma Baker
+    - artist: Cassandra Steen
+      title: Darum Leben Wir
+    - artist: Culcha Candela
+      title: Ey DJ
+    - artist: Die Doofen
+      title: Mief! (Nimm Mich Jetzt, Auch Wenn Ich Stinke)
+    - artist: Die Fantastischen Vier
+      title: Die Da!?!
+    - artist: Die Prinzen
+      title: Millionär
+    - artist: Die Toten Hosen
+      title: Alles Was War
+    - artist: Eisblume
+      title: Eisblumen
+    - artist: Extrabreit
+      title: Flieger, Grüß Mir Die Sonne
+    - artist: Fury In The Slaughter House
+      title: When I'm Dead And Gone
+    - artist: Guano Apes
+      title: You Can't Stop Me
+    - artist: H-Blockx
+      title: Countdown To Insanity
+    - artist: Karat
+      title: Über Sieben Brücken Musst Du Gehen
+    - artist: Killerpilze
+      title: Liebmichhassmich
+    - artist: Luclectric
+      title: Mädchen
+    - artist: Max Herre mit Joy Denalane
+      title: 1ste Liebe
+    - artist: Melanie Thornton
+      title: Love How You Love Me
+    - artist: Milli Vanilli
+      title: Girl You Know It's True
+    - artist: Nena, Olli & Remmler
+      title: Ich Kann Nix Dafür
+    - artist: Pur # Stylised as PUR
+      title: Lena
+    - artist: Rosenstolz
+      title: Wie Weit Ist Vorbei
+    - artist: Sandra
+      title: Maria Magdalena
+    - artist: Sarah Connor
+      title: From Sarah With Love
+    - artist: Scorpions
+      title: Send Me An Angel
+    - artist: Selig
+      title: Schau Schau
+    - artist: Tomte
+      title: Ich Sang Die Ganze Zeit Von Dir
+    - artist: Wolfgang Petry
+      title: Bronze, Silber Und Gold (Live)

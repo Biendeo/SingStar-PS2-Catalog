@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55241
+  name: SingStar Русский Хит
+  release: '2008-12-04'
+  exe_date: '2008-10-03'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Русский Хит
+  regions:
+    - Russia
+  songs:
+    - artist: Максим
+      title: Знаешь ли ты
+    - artist: Ассорти
+      title: Красивая любовь
+    - artist: А.Панайотов, Р.Алехно, А.Чумаков
+      title: Необыкновенная
+    - artist: Панайотов, А. Чумаков
+      title: Балалайка
+    - artist: Дима Билан
+      title: На берегу неба
+    - artist: Жуки
+      title: Зуб
+    - artist: Влад Топалов
+      title: Как же так может быть
+    - artist: Лолита
+      title: Мачо
+    - artist: Yasha ft. Влад Топалов
+      title: Найду тебя
+    - artist: Yasha
+      title: Далеко, но рядом
+    - artist: Челси
+      title: Самая
+    - artist: Юлия Михальчик
+      title: Лебедь Белая
+    - artist: Джани Радари
+      title: Ты моя
+    - artist: Согдиана
+      title: Синее небо
+    - artist: Братья Гри́м
+      title: Ресницы
+    - artist: Танцы минус
+      title: Город
+    - artist: Чай Вдвоем
+      title: Желанная
+    - artist: Алла Пугачева и Кристина Орбакайте
+      title: Опять метель
+    - artist: Стас Пьеха
+      title: Где буду я
+    - artist: Тутси
+      title: Сама по себе

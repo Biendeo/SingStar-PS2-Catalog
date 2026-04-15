@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55570
+  name: SingStar Chartbreaker
+  release_date: '2009-12-04'
+  exe_date: '2009-10-07'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Chartbreaker
+  regions:
+    - Germany
+  songs:
+    - artist: Adamski
+      title: Killer
+    - artist: Ann Lee
+      title: 2 Times
+    - artist: Ashford & Simpson
+      title: Solid
+    - artist: Baltimora
+      title: Tarzan Boy
+    - artist: Black
+      title: Wonderful Life
+    - artist: Charles & Eddie
+      title: Would I Lie To You
+    - artist: China Crisis
+      title: Wishful Thinking
+    - artist: Cinema Bizarre
+      title: Lovesongs (They Kill Me)
+    - artist: Daryl Braithwaite
+      title: One Summer
+    - artist: David Dundas
+      title: Jeans On
+    - artist: Eighth Wonder
+      title: I'm Not Scared
+    - artist: Emilia
+      title: Big Big World
+    - artist: Harpo
+      title: Moviestar
+    - artist: Joshua Kadison
+      title: Jessie
+    - artist: Lisa Stansfield
+      title: All Around The World
+    - artist: Marc Almond & Gene Pitney
+      title: Something's Gotten Hold Of My Heart
+    - artist: Marshall Hain
+      title: Dancing In The City
+    - artist: Max Werner
+      title: Rain In May
+    - artist: Maxi Priest
+      title: Close To You
+    - artist: OMC
+      title: How Bizarre
+    - artist: Orange Blue
+      title: She's Got That Light (Orange Mix)
+    - artist: P. M. Sampson
+      title: We Love To Love
+    - artist: Samantha Fox
+      title: Touch Me (I Want Your Body)
+    - artist: Sniff'n the Tears
+      title: Driver's Seat
+    - artist: Talk Talk
+      title: Such A Shame
+    - artist: Tasmin Archer
+      title: Sleeping Satellite
+    - artist: Thomas Godoj
+      title: Love Is You
+    - artist: Thompson Twins
+      title: Doctor! Doctor!
+    - artist: Watershed
+      title: Indigo Girl
+    - artist: Whigfield
+      title: Saturday Night

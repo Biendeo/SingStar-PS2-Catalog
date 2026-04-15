@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55540
+  name: SingStar Mecano
+  release_date: '2009-11-19'
+  exe_date: '2009-10-13'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Mecano
+  regions:
+    - Spain
+  songs:
+    - artist: Mecano
+      title: Aire
+    - artist: Mecano
+      title: Ay qué pesado
+    - artist: Mecano
+      title: Bailando salsa
+    - artist: Mecano
+      title: Barco a Venus
+    - artist: Mecano
+      title: Cruz de navajas
+    - artist: Mecano
+      title: El 7 de septiembre
+    - artist: Mecano
+      title: El blues del esclavo
+    - artist: Mecano
+      title: El fallo positivo
+    - artist: Mecano
+      title: Hawaii-Bombay
+    - artist: Mecano
+      title: Hijo de la luna
+    - artist: Mecano
+      title: Hoy no me puedo levantar
+    - artist: Mecano
+      title: J.C.
+    - artist: Mecano
+      title: La fuerza del destino
+    - artist: Mecano
+      title: Laika
+    - artist: Mecano
+      title: Los amantes
+    - artist: Mecano
+      title: Maquillaje
+    - artist: Mecano
+      title: Me colé en una fiesta
+    - artist: Mecano
+      title: Me cuesta tanto olvidarte
+    - artist: Mecano
+      title: Mujer contra mujer
+    - artist: Mecano
+      title: Naturaleza muerta
+    - artist: Mecano
+      title: No es serio este cementerio
+    - artist: Mecano
+      title: No hay marcha en Nueva York
+    - artist: Mecano
+      title: Perdido en mi habitación
+    - artist: Mecano
+      title: Quédate en Madrid
+    - artist: Mecano
+      title: Una rosa es una rosa
+    - artist: Mecano
+      title: Ya viene el sol

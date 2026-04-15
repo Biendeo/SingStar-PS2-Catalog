@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55538 # Curiously this isn't SCED despite being a demo
+  name: SingStar # This seems like a PS2 plug for the PS3 version, but all the songs are on previous German releases.
+  exe_date: '2009-04-23'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: true
+  primary_release: SingStar 2009 Demo
+  regions:
+    - Germany
+  songs:
+    - artist: Münchener Freiheit
+      title: Ohne Dich (Schlaf' Ich Heut Nacht Nicht Ein)
+    - artist: Wir Sind Helden
+      title: Denkmal
+    - artist: Bonnie Tyler
+      title: Total Eclipse Of The Heart
+    - artist: Pink # Stylised as P!nk
+      title: Just Like A Pill
+    - artist: Elton John & Kiki Dee
+      title: Don't Go Breaking My Heart

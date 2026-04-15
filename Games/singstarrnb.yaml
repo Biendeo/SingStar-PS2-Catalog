@@ -1,0 +1,284 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54760
+  name: SingStar R&B
+  release_date: '2007-10-25'
+  exe_date: '2007-09-03'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar R&B
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: The 411
+      title: Dumb
+    - artist: Amerie
+      title: One Thing
+    - artist: Amy Winehouse
+      title: Back To Black
+    - artist: Anastacia
+      title: I'm Outta Love
+    - artist: Beverley Knight
+      title: Come As You Are
+    - artist: Black Eyed Peas
+      title: Pump It
+    - artist: Chris Brown
+      title: Yo (Excuse Me Miss)
+    - artist: Christina Milian
+      title: AM To PM
+    - artist: Corinne Bailey Rae
+      title: I'd Like To
+    - artist: DJ Jazzy Jeff & The Fresh Prince
+      title: Summertime
+    - artist: Destiny's Child
+      title: Bootylicious
+    - artist: Diana Ross & The Supremes
+      title: Baby Love
+    - artist: Edwin Starr
+      title: War
+    - artist: En Vogue
+      title: My Lovin'
+    - artist: Four Tops
+      title: I Can't Help Myself
+    - artist: Gwen Stefani
+      title: Hollaback Girl
+    - artist: Inner City
+      title: Good Life
+    - artist: Jamelia
+      title: Thank You
+    - artist: Jamiroquai
+      title: Alright
+    - artist: Luther Vandross
+      title: Never Too Much
+    - artist: Mark Ronson
+      title: Stop Me feat. Daniel Merriweather
+    - artist: Martha Reeves & The Vandellas
+      title: Dancing In The Street
+    - artist: Marvin Gaye & Tammi Tarrell
+      title: Ain't No Mountain High Enough
+    - artist: OutKast
+      title: Idlewild Blues (Don't Chu Worry 'Bout Me)
+    - artist: The Pussycat Dolls
+      title: Buttons
+    - artist: Rihanna
+      title: We Ride
+    - artist: Salt'N'Pepa
+      title: Push It
+    - artist: Sugababes
+      title: Ugly
+    - artist: Whitney Houston
+      title: My Love Is Your Love
+    - artist: Womack & Womack
+      title: Teardrops
+- serial: SCES-54761
+  name: SingStar R&B
+  exe_date: '2007-09-06'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar R&B
+  regions:
+    - Spain
+  songs:
+    - artist: The 411
+      title: Dumb
+    - artist: Amerie
+      title: One Thing
+    - artist: Amy Winehouse
+      title: Back To Black
+    - artist: Anastacia
+      title: I'm Outta Love
+    - artist: Beverley Knight
+      title: Come As You Are
+    - artist: Black Eyed Peas
+      title: Pump It
+    - artist: Chris Brown
+      title: Yo (Excuse Me Miss)
+    - artist: Christina Milian
+      title: AM To PM
+    - artist: Corinne Bailey Rae
+      title: I'd Like To
+    - artist: DJ Jazzy Jeff & The Fresh Prince
+      title: Summertime
+    - artist: Destiny's Child
+      title: Bootylicious
+    - artist: Diana Ross & The Supremes
+      title: Baby Love
+    - artist: Edwin Starr
+      title: War
+    - artist: En Vogue
+      title: My Lovin'
+    - artist: Four Tops
+      title: I Can't Help Myself
+    - artist: Gwen Stefani
+      title: Hollaback Girl
+    - artist: Inner City
+      title: Good Life
+    - artist: Jamelia
+      title: Thank You
+    - artist: Jamiroquai
+      title: Alright
+    - artist: Luther Vandross
+      title: Never Too Much
+    - artist: Mark Ronson
+      title: Stop Me feat. Daniel Merriweather
+    - artist: Martha Reeves & The Vandellas
+      title: Dancing In The Street
+    - artist: Marvin Gaye & Tammi Tarrell
+      title: Ain't No Mountain High Enough
+    - artist: OutKast
+      title: Idlewild Blues (Don't Chu Worry 'Bout Me)
+    - artist: The Pussycat Dolls
+      title: Buttons
+    - artist: Rihanna
+      title: We Ride
+    - artist: Salt'N'Pepa
+      title: Push It
+    - artist: Sugababes
+      title: Ugly
+    - artist: Whitney Houston
+      title: My Love Is Your Love
+    - artist: Womack & Womack
+      title: Teardrops
+- serial: SCES-54762
+  name: SingStar R&B
+  exe_date: '2007-09-03'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar R&B
+  regions:
+    - Germany
+  songs:
+    - artist: The 411
+      title: Dumb
+    - artist: Amerie
+      title: One Thing
+    - artist: Amy Winehouse
+      title: Back To Black
+    - artist: Anastacia
+      title: I'm Outta Love
+    - artist: Beverley Knight
+      title: Come As You Are
+    - artist: Black Eyed Peas
+      title: Pump It
+    - artist: Chris Brown
+      title: Yo (Excuse Me Miss)
+    - artist: Christina Milian
+      title: AM To PM
+    - artist: Corinne Bailey Rae
+      title: I'd Like To
+    - artist: DJ Jazzy Jeff & The Fresh Prince
+      title: Summertime
+    - artist: Destiny's Child
+      title: Bootylicious
+    - artist: Diana Ross & The Supremes
+      title: Baby Love
+    - artist: Edwin Starr
+      title: War
+    - artist: En Vogue
+      title: My Lovin'
+    - artist: Four Tops
+      title: I Can't Help Myself
+    - artist: Gwen Stefani
+      title: Hollaback Girl
+    - artist: Inner City
+      title: Good Life
+    - artist: Jamelia
+      title: Thank You
+    - artist: Jamiroquai
+      title: Alright
+    - artist: Luther Vandross
+      title: Never Too Much
+    - artist: Mark Ronson
+      title: Stop Me feat. Daniel Merriweather
+    - artist: Martha Reeves & The Vandellas
+      title: Dancing In The Street
+    - artist: Marvin Gaye & Tammi Tarrell
+      title: Ain't No Mountain High Enough
+    - artist: OutKast
+      title: Idlewild Blues (Don't Chu Worry 'Bout Me)
+    - artist: The Pussycat Dolls
+      title: Buttons
+    - artist: Rihanna
+      title: We Ride
+    - artist: Salt'N'Pepa
+      title: Push It
+    - artist: Sugababes
+      title: Ugly
+    - artist: Whitney Houston
+      title: My Love Is Your Love
+    - artist: Womack & Womack
+      title: Teardrops
+- serial: SCES-54765
+  name: SingStar R&B
+  exe_date: '2007-09-20'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar R&B
+  regions:
+    - Poland
+  songs:
+    - artist: Amerie
+      title: One Thing
+    - artist: Amy Winehouse
+      title: Back To Black
+    - artist: Anastacia
+      title: I'm Outta Love
+    - artist: Andrzej Piaseczny
+      title: ...I jeszcze
+    - artist: Ania
+      title: Tego chciałam
+    - artist: Ania Szarmach
+      title: Silna
+    - artist: Black Eyed Peas
+      title: Pump It
+    - artist: Brodka
+      title: Miałeś być
+    - artist: Chris Brown
+      title: Yo (Excuse Me Miss)
+    - artist: DJ Jazzy Jeff & The Fresh Prince
+      title: Summertime
+    - artist: Destiny's Child
+      title: Bootylicious
+    - artist: Gwen Stefani
+      title: Hollaback Girl
+    - artist: Jamiroquai
+      title: Alright
+    - artist: Justyna Steczkowska
+      title: Za karę
+    - artist: Kasia Cerekwicka
+      title: Ostatnia szansa
+    - artist: Kasia Kowalska
+      title: Prowadź mnie
+    - artist: Kayah
+      title: Supermenka
+    - artist: Luther Vandross
+      title: Never Too Much
+    - artist: Natalia Kukulska
+      title: Im więcej Ciebie tym mniej
+    - artist: Nowator
+      title: Przez chwilę
+    - artist: OutKast
+      title: Idlewild Blues (Don't Chu Worry 'Bout Me)
+    - artist: The Pussycat Dolls
+      title: Buttons
+    - artist: Rihanna
+      title: We Ride
+    - artist: Salt'N'Pepa
+      title: Push It
+    - artist: Sistars
+      title: Skąd ja Cię mam
+    - artist: Stachursky
+      title: Z każdym twym oddechem
+    - artist: Tatiana & Blue Café
+      title: You May Be In love
+    - artist: Teka feat Fame District
+      title: Chodź do mnie
+    - artist: Virgin
+      title: Szansa
+    - artist: Whitney Houston
+      title: My Love Is Your Love

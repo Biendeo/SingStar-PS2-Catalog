@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54600
+  name: SingStar Die Toten Hosen
+  release_date: '2007-08-28'
+  exe_date: '2007-07-13'
+  version: '1.01'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Die Toten Hosen
+  regions:
+    - Germany
+  songs:
+    - artist: Die Toten Hosen
+      title: Auld Lang Syne
+    - artist: Die Toten Hosen
+      title: 1000 Gute Gründe
+    - artist: Die Toten Hosen
+      title: All Die Ganzen Jahre
+    - artist: Die Toten Hosen
+      title: Alles Wird Vorübergehen
+    - artist: Die Toten Hosen
+      title: Alles Aus Liebe
+    - artist: Die Toten Hosen
+      title: Bayern
+    - artist: Die Toten Hosen
+      title: Bonnie + Clyde
+    - artist: Die Toten Hosen
+      title: Eisgekühlter Bommerlunder
+    - artist: Die Toten Hosen
+      title: Freunde
+    - artist: Die Toten Hosen
+      title: Friss Oder Stirb
+    - artist: Die Toten Hosen
+      title: Hier Kommt Alex
+    - artist: Die Toten Hosen
+      title: Hier Kommt Alex (Unplugged)
+    - artist: Die Toten Hosen
+      title: Ich Bin Die Sehnsucht In Dir
+    - artist: Die Toten Hosen
+      title: Kein Alkohol (Ist Auch Keine Lösung)!
+    - artist: Die Toten Hosen
+      title: Nur Zu Besuch
+    - artist: Die Toten Hosen
+      title: Paradies
+    - artist: Die Toten Hosen
+      title: Pushed Again
+    - artist: Die Toten Hosen
+      title: Schön Sein
+    - artist: Die Toten Hosen
+      title: Steh Auf, Wenn Du Am Boden Bist
+    - artist: Die Toten Hosen
+      title: Still, Still, Still
+    - artist: Die Toten Hosen
+      title: Walkampf
+    - artist: Die Toten Hosen
+      title: Was Zählt
+    - artist: Die Toten Hosen
+      title: Wünsch DIR Was
+    - artist: Die Toten Hosen
+      title: Zehn Kleine Jägermeister

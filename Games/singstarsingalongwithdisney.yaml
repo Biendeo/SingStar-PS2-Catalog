@@ -1,0 +1,505 @@
+# yaml-language-server: $schema=../game-schema.json
+# For note, all the different versions have the same 20 songs, but most regional releases have their own language versions of most of them.
+
+- serial: SCES-55255
+  name: SingStar Singalong with Disney
+  release_date: '2008-11-07'
+  exe_date: '2008-09-16'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: 101 Dalmatians
+      title: Cruella De Vil
+    - artist: Aladdin
+      title: A Whole New World
+    - artist: The Aristocats
+      title: Ev'rybody Wants To Be A Cat
+    - artist: Beauty And The Beast
+      title: Beauty And The Beast
+    - artist: Cinderella
+      title: Bibbidi-Bobbidi-Boo
+    - artist: Cinderella
+      title: The Work Song
+    - artist: The Jungle Book
+      title: Bare Necessities
+    - artist: The Jungle Book
+      title: I Wanna Be Like You
+    - artist: Lady And The Tramp
+      title: He's A Tramp
+    - artist: The Lion King
+      title: I Just Can't Wait To Be King
+    - artist: The Lion King
+      title: The Circle Of Life
+    - artist: The Little Mermaid
+      title: Kiss The Girl
+    - artist: The Little Mermaid
+      title: Under The Sea
+    - artist: Peter Pan
+      title: Following The Leader
+    - artist: Peter Pan
+      title: You Can Fly! You Can Fly! You Can Fly!
+    - artist: Sleeping Beauty
+      title: I Wonder
+    - artist: Sleeping Beauty
+      title: Once Upon A Dream
+    - artist: Tarzan
+      title: Son Of Man
+    - artist: Toy Story
+      title: You've Got A Friend In Me
+    - artist: Winnie The Pooh
+      title: Winnie The Pooh
+- serial: SCES-55256
+  name: SingStar Canciones Disney
+  exe_date: '2008-10-08'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Spain
+  songs:
+    - artist: 101 Dalmatians
+      title: Cruella De Vil
+    - artist: Aladdin
+      title: Un mundo ideal
+    - artist: Los Aristogatos
+      title: Todos quieren ser ya gatos Jazz
+    - artist: La Bella Durmiente
+      title: Eres tú el príncipe azul
+    - artist: La Bella Durmiente
+      title: Me pregunto
+    - artist: La Bella Y La Bestia
+      title: La Bella y la Bestia
+    - artist: La Cencienta
+      title: Bibidi-bobidi-bu
+    - artist: La Cenicienta
+      title: La canción del trabajo
+    - artist: La Dama Y El Vagabundo
+      title: Vagabundo
+    - artist: El Libro De La Selva
+      title: Busca lo más vital
+    - artist: El Libro De La Selva
+      title: Quiero ser como tú
+    - artist: El Rey León
+      title: El ciclo de la vida
+    - artist: El Rey León
+      title: Voy a ser el Rey León
+    - artist: Peter Pan
+      title: Por donde tú vayas
+    - artist: Peter Pan
+      title: Volarás, volarás, volarás
+    - artist: La Sirenita
+      title: Bajo el mar
+    - artist: La Sirenita
+      title: Bésala
+    - artist: Tarzan
+      title: Hijo de hombre
+    - artist: Toy Story
+      title: Hay un amigo en mí
+    - artist: Winnie The Pooh
+      title: Winnie The Pooh
+- serial: SCES-55257
+  name: SingStar Chansons Magiques de Disney
+  exe_date: '2008-09-30'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - France
+  songs:
+    - artist: Aladdin
+      title: Ce rêve bleu
+    - artist: La Belle Au Bois Dormant
+      title: J'en ai rêvé
+    - artist: La Belle Au Bois Dormant
+      title: Je voudrais
+    - artist: La Belle et la Bête
+      title: La Belle et la Bête
+    - artist: La Belle Et Le Clochard
+      title: Il se traîne
+    - artist: Cendrillon
+      title: C'est pas une vie
+    - artist: Cendrillon
+      title: Bibidi Bobidi Bou
+    - artist: Le Livre De La Jungle
+      title: Il en faut peu pour être heureux
+    - artist: Le Livre De La Jungle
+      title: Être un homme comme vous
+    - artist: Le Roi Lion
+      title: Je voudrais déjà être roi
+    - artist: Le Roi Lion
+      title: L'histoire de la vie
+    - artist: Les 101 Dalmatiens
+      title: Cruella D'Enfer
+    - artist: Les Aristochats
+      title: Tout le monde veut devenir un cat
+    - artist: Peter Pan
+      title: Tu t'envoles
+    - artist: Peter Pan
+      title: À la file indienne
+    - artist: La Petite Sirène
+      title: Embrasse-la
+    - artist: La Petite Sirène
+      title: Sous l'océan
+    - artist: Tarzan
+      title: Enfant de l'homme
+    - artist: Toy Story
+      title: Je suis ton ami
+    - artist: Winnie l'Ourson
+      title: L'Univers de Jean-Christophe
+- serial: SCES-55258
+  name: SingStar Best of Disney
+  exe_date: '2008-10-01'
+  version: '1.01'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Germany
+  songs:
+    - artist: 101 Dalmatiner
+      title: Cruella De Vil
+    - artist: Aladdin
+      title: Ein Traum Wird Wahr
+    - artist: Arielle Die Meerjungfrau
+      title: Nur Ein Kuss
+    - artist: Arielle Die Meerjungfrau
+      title: Unten Im Meer
+    - artist: Aristocats
+      title: Katzen Brauchen Furchtbar Viel Musik
+    - artist: Cinderella
+      title: Bibbidi Babbidi Bu
+    - artist: Cinderella
+      title: Cinderella Arbeitslied
+    - artist: Dornröschen
+      title: Traum-Walzer
+    - artist: Dornröschen
+      title: Warum Nur?
+    - artist: Das Dschungelbuch
+      title: Ich Wäre Gern Wie Du
+    - artist: Das Dschungelbuch
+      title: Probiers Mal Mit Gemütlichkeit
+    - artist: König Der Löwen
+      title: Der Ewige Kreis
+    - artist: König Der Löwen
+      title: Ich Will Jetzt Gleich König Sein
+    - artist: Peter Pan
+      title: Flieg Ins Glück
+    - artist: Peter Pan
+      title: Geh'n Wir Auf Den Kriegspfad
+    - artist: Die Schöne Und Das Biest
+      title: Die Schöne Und Das Biest
+    - artist: Susi Und Strolch
+      title: Dieser Tramp
+    - artist: Tarzan
+      title: So Ein Mann
+    - artist: Toy Story
+      title: Du Hast 'N Freund In Mir
+    - artist: Winnie Puuh
+      title: Mitten Im Hundert-Morgen-Wald
+- serial: SCES-55255
+  name: SingStar Canções Disney
+  exe_date: '2008-10-15'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Portugal
+  songs:
+    - artist: 101 Dálmatas
+      title: Cruela Cruel
+    - artist: Aladdin
+      title: Um Mundo Ideal
+    - artist: A Bela Adormedcida
+      title: Pergunto-me
+    - artist: A Bela Adormecida
+      title: És Tu O Príncipe Azul
+    - artist: A Bela E O Monstro
+      title: A Bela E O Monstro
+    - artist: Cinderela
+      title: Bífidi-Bóbidi-Bu
+    - artist: Cinderela
+      title: Canção do Trabalho
+    - artist: A Dama E O Vagabundo
+      title: Ele É Um Vagabundo
+    - artist: O Livro Da Selva
+      title: Quero Ser Como Você
+    - artist: O Livro Da Selva
+      title: Somente O Necessário
+    - artist: O Rei Leão
+      title: Ciclo Sem Fim
+    - artist: O Rei Leão
+      title: Eu Mal Posso Esperar P'Ra Ser Rei
+    - artist: Os Aristogatos
+      title: Todo Mundo Quer Ser Um Gato
+    - artist: A Pequena Sereia
+      title: Aqui No Mar
+    - artist: A Pequena Sereia
+      title: Vai Beijar
+    - artist: Peter Pan
+      title: Seguindo O Chefe
+    - artist: Peter Pan
+      title: À Voar, À Voar, À Voar
+    - artist: Tarzan
+      title: Filho D'Homem
+    - artist: Toy Story
+      title: Sou Teu Amigo, Sim
+    - artist: Winnie The Pooh
+      title: Winnie The Pooh
+- serial: SCES-55260
+  name: SingStar e la Magia Disney
+  exe_date: '2008-10-22'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Italy
+  songs:
+    - artist: Aladdin
+      title: Il Mondo È Mio
+    - artist: La Bella Addormentata Nel Bosco
+      title: Mi Domando
+    - artist: La Bella Addormentata Nel Bosco
+      title: Io Lo So
+    - artist: La Bella E La Bestia
+      title: La Bella E La Bestia
+    - artist: La Carica Dei 101
+      title: Crudelia De Mon
+    - artist: Cenerentola
+      title: Bibbidi-Bobbidi-Bu
+    - artist: Cenerentola
+      title: Lavorare Che Fatica
+    - artist: Gli Artistogatti
+      title: Alleluja, Tutti Jazzisti!
+    - artist: Il Libro Della Giungla
+      title: Lo Stretto Indispensabile
+    - artist: Il Libro Della Giungla
+      title: Voglio Essere Come Te
+    - artist: Il Re Leone
+      title: Il Cerchio Della Vita
+    - artist: Il Re Leone
+      title: Voglio Diventare Presto Un Re
+    - artist: Lilli E Il Vagabondo
+      title: È Un Briccone
+    - artist: Peter Pan
+      title: Seguendo Il Capo
+    - artist: Peter Pan
+      title: Vola E Va!
+    - artist: La Sirenetta
+      title: Baciala
+    - artist: La Sirenetta
+      title: In Fondo Al Mar
+    - artist: Tarzan
+      title: In Tuo Figlio
+    - artist: Toy Story
+      title: Un Amico In Me
+    - artist: Winnie The Pooh
+      title: Winnie The Pooh (Italian)
+- serial: SCES-55261
+  name: SingStar Sjung med Disney
+  exe_date: '2008-10-22'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Sweden
+  songs:
+    - artist: 101 Dalmatiner
+      title: Cruella De Vil
+    - artist: Aladdin
+      title: En Helt Ny Värld
+    - artist: Aristocats
+      title: Alla Snubbar Vill Ju Vara Katt
+    - artist: Askungen
+      title: Bibbidi-Bobbidi-Boo
+    - artist: Askungen
+      title: Mössens Arbetssång
+    - artist: Den Lilla Sjöjungfrun
+      title: Havet Är Djupt
+    - artist: Den Lilla Sjöjungfrun
+      title: Ta En Kyss
+    - artist: Djungelboken
+      title: Jag Vill Ju Va Som Du
+    - artist: Djungelboken
+      title: Var Nöjd Med Allt Som Livet Ger
+    - artist: Lady Och Luften
+      title: Han Är Fräck
+    - artist: Lejonkungen
+      title: En Värld Full Av Liv
+    - artist: Lejonkungen
+      title: Snart Är Det Jag Som Är Kung
+    - artist: Nalle Puh
+      title: Hey, Nalle Puh
+    - artist: Peter Pan
+      title: Flyg I Väg
+    - artist: Peter Pan
+      title: Följa John
+    - artist: Skönheten Och Odjuret
+      title: Skönheten Och Odjuret
+    - artist: Tarzan
+      title: Människa
+    - artist: Toy Story
+      title: Jag Är Din Bäste Vän
+    - artist: Törnrosa
+      title: En Gång I En Dröm
+    - artist: Törnrosa
+      title: Jag Undrar
+- serial: SCES-55262
+  name: SingStar Syng med Disney
+  exe_date: '2008-10-23'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Denmark
+  songs:
+    - artist: 101 Dalmatinere Hund Og Hund Imellem
+      title: Cruella De Vil
+    - artist: Aladdin
+      title: Et Helt Nyt Liv
+    - artist: Aristocats
+      title: Hvem Vil Ikke Gerne Være Kat
+    - artist: Askepot
+      title: Bibbidi-Bobbidi-Boo
+    - artist: Askepot
+      title: Musenes Arbejdssang
+    - artist: Den Lille Havfrue
+      title: Gi' Det Kys
+    - artist: Den Lille Havfrue
+      title: Havet Er Skønt
+    - artist: Junglebogen
+      title: Det Rent Og Skært Nødvendige
+    - artist: Junglebogen
+      title: Et Menn'ske Li'som Du
+    - artist: Lady Og Vagabonden
+      title: Jeg Ka' Li' Ham
+    - artist: Løvernes Konge
+      title: En Verden Af Liv
+    - artist: Løvernes Konge
+      title: Jeg Blir Meget Snart Majestæt
+    - artist: Peter Pan
+      title: Flyv Så Med! Flyv Så Med! Flyv Så Med!
+    - artist: Peter Pan
+      title: Så Går Vi Ud I Verden
+    - artist: Peter Plys
+      title: Hey Lille Plys
+    - artist: Skønheden Og Udyret
+      title: Det Er Ganske Vist
+    - artist: Tarzan
+      title: Menneskesøn
+    - artist: Tornerose
+      title: Fortæl Mig
+    - artist: Tornerose
+      title: Vi Mødtes I En Drøm
+    - artist: Toy Story
+      title: Du Er Min Debste Ven
+- serial: SCES-55360
+  name: SingStar Singalong with Disney # Curiously this is an English version release of the German version, so the in-game titles still call it "Best Of Disney", but all the songs are their English versions
+  exe_date: '2008-09-16'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Germany
+  songs:
+    - artist: 101 Dalmatians
+      title: Cruella De Vil
+    - artist: Aladdin
+      title: A Whole New World
+    - artist: The Aristocats
+      title: Ev'rybody Wants To Be A Cat
+    - artist: Beauty And The Beast
+      title: Beauty And The Beast
+    - artist: Cinderella
+      title: Bibbidi-Bobbidi-Boo
+    - artist: Cinderella
+      title: The Work Song
+    - artist: The Jungle Book
+      title: Bare Necessities
+    - artist: The Jungle Book
+      title: I Wanna Be Like You
+    - artist: Lady And The Tramp
+      title: He's A Tramp
+    - artist: The Lion King
+      title: I Just Can't Wait To Be King
+    - artist: The Lion King
+      title: The Circle Of Life
+    - artist: The Little Mermaid
+      title: Kiss The Girl
+    - artist: The Little Mermaid
+      title: Under The Sea
+    - artist: Peter Pan
+      title: Following The Leader
+    - artist: Peter Pan
+      title: You Can Fly! You Can Fly! You Can Fly!
+    - artist: Sleeping Beauty
+      title: I Wonder
+    - artist: Sleeping Beauty
+      title: Once Upon A Dream
+    - artist: Tarzan
+      title: Son Of Man
+    - artist: Toy Story
+      title: You've Got A Friend In Me
+    - artist: Winnie The Pooh
+      title: Winnie The Pooh
+- serial: SCES-55401
+  name: SingStar Zingt met Disney
+  exe_date: '2008-10-16'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Singalong with Disney
+  regions:
+    - Netherlands
+  songs:
+    - artist: 101 Dalmatiërs
+      title: Cruella De Vil
+    - artist: Aladdin
+      title: Een Nieuw Begin
+    - artist: De Aristokatten
+      title: Niemand Swingt Zoals Een Echte Kat
+    - artist: Assepoester
+      title: Aan Het Werk Assepoesje
+    - artist: Assepoester
+      title: Bibbidi-Bobbidi-Boe
+    - artist: Belle en het Beest
+      title: Belle En Het Beest
+    - artist: Doornroosje
+      title: Hoe Komt Het
+    - artist: Doornroosje
+      title: Ik Ken Jou
+    - artist: Het Jungle Boek
+      title: Als Je Van Beren Leren Kan
+    - artist: Het Jungle Boek
+      title: Ik Ben Net Als Jij
+    - artist: De Kleine Zeemeermin
+      title: Diep In De Zee
+    - artist: De Kleine Zeemeermin
+      title: Kus Haar Dan
+    - artist: Lady En De Vagebond
+      title: Wat Een Hond
+    - artist: De Leeuwenkoning
+      title: De Levensyclus
+    - artist: De Leeuwenkoning
+      title: Wacht Maar Tot Ik Koning Ben
+    - artist: Peter Pan
+      title: En Je Zweeft
+    - artist: Peter Pan
+      title: Wij Volgen De Leider
+    - artist: Tarzan
+      title: Mensenkind
+    - artist: Toy Story
+      title: Je Bent Een Vriend Van Mij
+    - artist: Winnie De Poeh
+      title: Winnie De Poeh

@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55183
+  name: SingStar Turkish Party
+  release_date: '2008-10-31'
+  exe_date: '2008-09-11'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Turkish Party
+  regions:
+    - Europe
+  songs:
+    - artist: Alişan
+      title: Olay Bittiştir
+    - artist: Ankaralı Namık
+      title: Hovarda
+    - artist: Burcu Güneş
+      title: Çile Bülbülüm
+    - artist: Demet Akalın
+      title: Tatil
+    - artist: Ferda Anıl Yarkın
+      title: Ayrılmayalım
+    - artist: Ferdi Tayfur
+      title: Çiçekler Açısun
+    - artist: Gülben Ergen
+      title: Sürpriz
+    - artist: Gülşen
+      title: Of Of
+    - artist: Gündoğarken
+      title: Elimde Olsaydı
+    - artist: Hande Yener
+      title: Kırmızı
+    - artist: İbrahim Tatlıses
+      title: Ağrı Dağın
+    - artist: Kargo
+      title: Ateş Ve Su
+    - artist: Kayahan
+      title: Seninle Herşeye Varım Ben
+    - artist: Kenan Doğulu
+      title: Baş Harfi Ben
+    - artist: Kutsi
+      title: Sana Ne
+    - artist: Mor Ve Ötesi
+      title: Cambaz
+    - artist: Muazzez Ersoy
+      title: Emanetim
+    - artist: Murat Boz
+      title: Püf
+    - artist: Mustafa Sandal
+      title: Aşka Yürek Gerek
+    - artist: Mustafa Sandal
+      title: İndir
+    - artist: Mustafa Sandal
+      title: İsyankar
+    - artist: Öykü & Berk
+      title: Evlerinin Önü Boyalı Direk
+    - artist: Rober Hatemo
+      title: Senden Çok Var
+    - artist: Seda Sayan
+      title: Bebeğim
+    - artist: Sezen Aksu & Teoman
+      title: Paramparça
+    - artist: Sezen Aksu
+      title: Şarkı Soylemek Lazım
+    - artist: Tarkan
+      title: Kuzu Kuzu
+    - artist: Tarkan
+      title: Şımarık (Kiss Kiss)
+    - artist: Yurtseven Kardeşler
+      title: Şimdi Halay Zamanı
+    - artist: Yıldız Tilbe
+      title: Ben Senin Var Ya

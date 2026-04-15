@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54598
+  name: SingStar Svenska Hits Schlager
+  release_date: '2007-09-12'
+  exe_date: '2007-07-11'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Scenska Hits Schlager
+  regions:
+    - Sweden
+  songs:
+    - artist: After Dark
+      title: La Dolce Vita
+    - artist: Alcazar
+      title: Not A Sinner, Nor A Saint
+    - artist: Arja Saijonmaa
+      title: Högt Över Havet
+    - artist: The Ark
+      title: The Worrying Kind
+    - artist: Barbados
+      title: Världen Utanför
+    - artist: Brandsta City Släckers
+      title: Kom Och Ta Mig
+    - artist: Carola
+      title: Främling
+    - artist: Charlotte Nilsson
+      title: Tusen Och En Natt
+    - artist: Fame
+      title: Give Me Your Love
+    - artist: Helena Paparizou
+      title: My Number One
+    - artist: Herrey's
+      title: Diggi-Loo, Diggi-Ley
+    - artist: Jan Johansen
+      title: Se På Mig
+    - artist: Jill Johnson
+      title: Crazy In Love
+    - artist: Kikki Danielsson
+      title: Bra Vibrationer
+    - artist: Kikki, Bettan & Lotta
+      title: Vem É Dé Du Vill Ha
+    - artist: Lasse Holm & Monica Törnell
+      title: È Dé Det Här Du Kallar Kärlek
+    - artist: Lena Philipsson
+      title: Dansa I Neon
+    - artist: Linda Bengtzing
+      title: Jag Ljuger Så Bra
+    - artist: Lotta Engberg
+      title: Fyra Bugg Och En Coca-Cola
+    - artist: Magnus Uggla
+      title: För Kung Och Fosterland
+    - artist: Markoolio & Linda Bengtzing
+      title: Värsta Schlagern
+    - artist: Martin Stenmarck
+      title: Las Vegas
+    - artist: Nanne
+      title: Håll Om Mig
+    - artist: Nick Borgen
+      title: We Are All The Winners
+    - artist: The Poodles
+      title: Night Of Passion
+    - artist: Roger Pontare
+      title: När Vindarna Viskar Mitt Namn
+    - artist: Sarah Dawn Finer
+      title: I Remember Love
+    - artist: Shirley Clamp
+      title: Min Kärlek
+    - artist: Sonya Aldén
+      title: För Att Du Finns
+    - artist: Tommy Nilsson
+      title: En Dag

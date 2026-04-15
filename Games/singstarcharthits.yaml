@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55611
+  name: SingStar Chart Hits
+  release_date: '2010-06-30'
+  exe_date: '2010-05-26'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Chart Hits
+  regions:
+    - Australia
+  songs:
+    - artist: 3OH!3
+      title: Don't Trust Me
+    - artist: A.R. Rahman feat. The Pussycat Dolls
+      title: Jai Ho! (You Are My Destiny)
+    - artist: Alex Lloyd
+      title: Amazing
+    - artist: Ben Lee
+      title: Catch My Disease
+    - artist: Colbie Caillat
+      title: Fallin' For You
+    - artist: Empire Of The Sun
+      title: Walking On A Dream
+    - artist: George Michael
+      title: Outside
+    - artist: Guy Sebastian feat. Jordin Sparks
+      title: Art Of Love
+    - artist: Kate Miller Heidke
+      title: The Last Day On Earth
+    - artist: La Roux
+      title: Bulletproof
+    - artist: Lady Gaga
+      title: Poker Face
+    - artist: The Last Goodnight
+      title: Pictures Of You
+    - artist: The Living End
+      title: White Noise
+    - artist: Michael Bublé
+      title: Haven't Met You Yet
+    - artist: Mika
+      title: We Are Golden
+    - artist: Milli Vanilli
+      title: Balem It On The Rain
+    - artist: Natalie Bassingthwaighte
+      title: Alive
+    - artist: Nelly Furtado
+      title: Turn Off The Light
+    - artist: Pixie Lott
+      title: Boys & Girls
+    - artist: The Presets
+      title: This Boy's In Love
+    - artist: The Pussycat Dolls
+      title: Hush Hush; Hush Hush
+    - artist: Vanessa Amorosi
+      title: This Is Who I Am
+    - artist: Vitamic C
+      title: Graduation (Friends Forever)
+    - artist: Wes Carr
+      title: Feels Like Woah
+    - artist: Wolfmother
+      title: New Moon Rising

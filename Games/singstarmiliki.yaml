@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55566
+  name: SingStar Miliki
+  release_date: '2009-11-26'
+  exe_date: '2009-11-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Miliki
+  regions:
+    - Spain
+  songs:
+    - artist: Miliki
+      title: Chinito de amor
+    - artist: Miliki
+      title: ¿Cómo están ustedes?
+    - artist: Miliki
+      title: Dale Ramón
+    - artist: Miliki
+      title: El barquito de cáscara de nuez
+    - artist: Miliki
+      title: Feliz en tu día
+    - artist: Miliki
+      title: Había una vez un circo
+    - artist: Miliki
+      title: Hola don Pepito
+    - artist: Miliki
+      title: La gallina Turuleca
+    - artist: Miliki
+      title: La tabla del uno
+    - artist: Miliki
+      title: La tabla del dos
+    - artist: Miliki
+      title: La tabla del tres
+    - artist: Miliki
+      title: La tabla del cuatro
+    - artist: Miliki
+      title: La fabulosa tabla del cinco (la tabla del cinco)
+    - artist: Miliki
+      title: Rocktiplica el 6 (la tabla del seis)
+    - artist: Miliki
+      title: Siete (la tabla del siete)
+    - artist: Miliki
+      title: El vals del ocho (la tabla del ocho)
+    - artist: Miliki
+      title: La rumba del nueve (la tabla del nueve)
+    - artist: Miliki
+      title: Diez raperos (la tabla del diez)
+    - artist: Miliki
+      title: Los días de la semana
+    - artist: Miliki
+      title: Mi familia
+    - artist: Miliki
+      title: Navidad con paz
+    - artist: Miliki
+      title: Pepe trae la escoba
+    - artist: Miliki
+      title: Pinocho
+    - artist: Miliki
+      title: Porompompóm Manuela
+    - artist: Miliki
+      title: Susanita

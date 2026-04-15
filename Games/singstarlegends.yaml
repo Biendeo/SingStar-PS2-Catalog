@@ -1,0 +1,635 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54191
+  name: SingStar Legends
+  release_date: '2006-10-27'
+  exe_date: '2006-08-11'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - Europe
+  songs:
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: Barry White
+      title: You're The First, The Last, My Everything
+    - artist: Black Sabbath
+      title: Paranoid
+    - artist: Blur
+      title: Parklife
+    - artist: David Bowie
+      title: Life On Mars?
+    - artist: Depeche Mode
+      title: Enjoy The Silence
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Ella Fitzgerald and Louis Armstrong
+      title: Let's Call The Whole Thing Off
+    - artist: Elton John
+      title: Rocket Man
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: Jackie Wilson
+      title: Reet Petite
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: John Lennon
+      title: Imagine
+    - artist: Johnny Cash
+      title: Ring Of Fire
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: The Monkees
+      title: Daydream Believer
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Patsy Cline
+      title: Crazy
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: The Righteous Brothers
+      title: Unchained Melody
+    - artist: The Rolling Stones
+      title: Sympathy For The Devil
+    - artist: Roxy Music
+      title: Love Is The Drug
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: The Smiths
+      title: This Charming Man
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: U2
+      title: Vertigo
+    - artist: Whitney Houston
+      title: Greatest Love Of All
+- serial: SCES-54197
+  name: SingStar Legends
+  exe_date: '2006-10-12'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - France
+  songs:
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: Barry White
+      title: You're The First, The Last, My Everything
+    - artist: Black Sabbath
+      title: Paranoid
+    - artist: Blur
+      title: Parklife
+    - artist: David Bowie
+      title: Life On Mars?
+    - artist: Depeche Mode
+      title: Enjoy The Silence
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Ella Fitzgerald and Louis Armstrong
+      title: Let's Call The Whole Thing Off
+    - artist: Elton John
+      title: Rocket Man
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: Hélène Ségara
+      title: Il y a trop de gens qui t'aiment
+    - artist: Jackie Wilson
+      title: Reet Petite
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: John Lennon
+      title: Imagine
+    - artist: Johnny Cash
+      title: Ring Of Fire
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: The Monkees
+      title: Daydream Believer
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Patsy Cline
+      title: Crazy
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: The Rolling Stones
+      title: Sympathy For The Devil
+    - artist: Roxy Music
+      title: Love Is The Drug
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: The Smiths
+      title: This Charming Man
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: U2
+      title: Vertigo
+    - artist: Whitney Houston
+      title: Greatest Love Of All
+- serial: SCES-54198
+  name: SingStar Legends
+  exe_date: '2006-08-17'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - Germany
+  songs:
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: Barry White
+      title: You're The First, The Last, My Everything
+    - artist: Black Sabbath
+      title: Paranoid
+    - artist: David Bowie
+      title: Life On Mars?
+    - artist: Depeche Mode
+      title: Enjoy The Silence
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Ella Fitzgerald and Louis Armstrong
+      title: Let's Call The Whole Thing Off
+    - artist: Elton John
+      title: Rocket Man
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: Jackie Wilson
+      title: Reet Petite
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: John Lennon
+      title: Imagine
+    - artist: Johnny Cash
+      title: Ring Of Fire
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: The Monkees
+      title: Daydream Believer
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: The Righteous Brothers
+      title: Unchained Melody
+    - artist: The Rolling Stones
+      title: Sympathy For The Devil
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: Söhne Mannheims
+      title: Geh Davon Aus
+    - artist: Take That
+      title: Back For Good
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: Die Toten Hosen
+      title: 1000 Gute Gründe
+    - artist: U2
+      title: Vertigo
+    - artist: Whitney Houston
+      title: Greatest Love Of All
+    - artist: Xavier Naidoo
+      title: Wo Willst Du Hin
+- serial: SCES-54257
+  name: SingStar Legends
+  exe_date: '2006-08-11'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - Spain
+  songs:
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: The Beach Boys
+      title: Surfin' USA
+    - artist: Black Sabbath
+      title: Paranoid
+    - artist: Blur
+      title: Parklife
+    - artist: David Bowie
+      title: Life On Mars?
+    - artist: Depeche Mode
+      title: Enjoy The Silence
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Ella Fitzgerald and Louis Armstrong
+      title: Let's Call The Whole Thing Off
+    - artist: Elton John
+      title: Rocket Man
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: Jackie Wilson
+      title: Reet Petite
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: John Lennon
+      title: Imagine
+    - artist: Johnny Cash
+      title: Ring Of Fire
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: The Monkees
+      title: Daydream Believer
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Patsy Cline
+      title: Crazy
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: The Righteous Brothers
+      title: Unchained Melody
+    - artist: The Rolling Stones
+      title: Sympathy For The Devil
+    - artist: Roxy Music
+      title: Love Is The Drug
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: The Smiths
+      title: This Charming Man
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: U2
+      title: Vertigo
+    - artist: Whitney Houston
+      title: Greatest Love Of All
+- serial: SCES-54191
+  name: SingStar Legendat # This doesn't really reflect in the title
+  exe_date: '2006-10-05'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - Finland
+  songs:
+    - artist: Aki Sirkesalo
+      title: Naispaholainen
+    - artist: Anssi Kela
+      title: Milla
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: Black Sabbath
+      title: Paranoid
+    - artist: Depeche Mode
+      title: Enjoy The Silence
+    - artist: Don Huonot
+      title: Riidankylväjä
+    - artist: Eppu Normaali
+      title: Tahroja Paperilla
+    - artist: HIM
+      title: Right Here In My Arms
+    - artist: Indica
+      title: Ikuinen Virta
+    - artist: J Karjalainen Ja Mustat Lasit
+      title: Doris
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: John Lennon
+      title: Imagine
+    - artist: Lordi
+      title: Hard Rock Hallelujah
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Neljä Ruusua
+      title: Juppihippipunkkari
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: PMMP
+      title: Pikkuveli
+    - artist: Pelle Miljoona Oy
+      title: Moottoritie On Kuuma
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: Popeda
+      title: Kuuma Kesä
+    - artist: The Rasmus
+      title: In The Shadows
+    - artist: The Righteous Brothers
+      title: Unchained Melody
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: Samuli Edelmann + Sani
+      title: Tuhat Yötä
+    - artist: Suurlähettiläät
+      title: Elokuun 11.
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: Whitney Houston
+      title: Greatest Love Of All
+    - artist: Yö
+      title: Joutsenlaulu
+- serial: SCES-54329
+  name: SingStar Legends
+  exe_date: '2006-09-21'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - Italy
+  songs:
+    - artist: '883'
+      title: Una Canzone D'Amore
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: Barry White
+      title: You're The First, The Last, My Everything
+    - artist: Carmen Consoli
+      title: Confusa E Felice
+    - artist: Carmen Consoli
+      title: Parole Di Burro
+    - artist: David Bowie
+      title: Life On Mars?
+    - artist: Depeche Mode
+      title: Enjoy The Silence
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Elton John
+      title: Rocket Man
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: Jackie Wilson
+      title: Reet Petite
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: John Lennon
+      title: Imagine
+    - artist: Jovanotti
+      title: Bella
+    - artist: Jovanotti
+      title: Ragazzo Fortunato
+    - artist: Ligabue
+      title: A Che Ora È La Fine Del Mondo
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: Pooh
+      title: Uomini Soli
+    - artist: The Rolling Stones
+      title: Sympathy For The Devil
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: U2
+      title: Vertigo
+    - artist: Whitney Houston
+      title: Greatest Love Of All
+    - artist: Zucchero
+      title: Con Le Mani
+    - artist: Zucchero
+      title: Diamante
+- serial: SCES-54330
+  name: SingStar Legends
+  release_date: '2006-11-02'
+  exe_date: '2006-08-24'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - Australia
+  songs:
+    - artist: The Angels
+      title: No Secrets
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: Black Sabbath
+      title: Paranoid
+    - artist: David Bowie
+      title: Life On Mars?
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: The Easybeats
+      title: Friday On My Mind
+    - artist: Elton John
+      title: Rocket Man
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: Jackie Wilson
+      title: Reet Petite
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: Jimmy Barnes
+      title: No Second Prize
+    - artist: Jimmy Barnes
+      title: Working Class Man
+    - artist: John Farnham
+      title: You're The Voice
+    - artist: John Lennon
+      title: Imagine
+    - artist: John Paul Young
+      title: Love Is In The Air
+    - artist: Johnny Cash
+      title: Ring Of Fire
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: Midnight Oil
+      title: Beds Are Burning
+    - artist: The Monkees
+      title: Daydream Believer
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: The Righteous Brothers
+      title: Unchained Melody
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: silverchair
+      title: Tomorrow
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: U2
+      title: Vertigo
+    - artist: Whitney Houston
+      title: Greatest Love Of All
+- serial: SCES-54353
+  name: SingStar Legends
+  exe_date: '2006-10-19'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends
+  regions:
+    - Denmark
+  songs:
+    - artist: Aretha Franklin
+      title: Respect
+    - artist: Barry White
+      title: You're The First, The Last, My Everything
+    - artist: Blå Øjne
+      title: Fiskene I Havet
+    - artist: Brødrene Olsen
+      title: Smuk Som Et Stjerneskud
+    - artist: Danser Med Drenge
+      title: Hvor Længe Vil Du Ydmyge Dig
+    - artist: Det Brune Punktum
+      title: Jeg Vil I Seng Med De Fleste
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: John Lennon
+      title: Imagine
+    - artist: John Mogensen
+      title: Der Er Noget Galt I Danmark
+    - artist: Johnny Cash
+      title: Ring Of Fire
+    - artist: Johnny Deluxe Feat. Anna Nordell
+      title: Drømmer Jeg?
+    - artist: Karen Busck Og Erann DD
+      title: Hjertet Ser
+    - artist: Lars Lilholt Band
+      title: Kald Det Kærlighed
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Pet Shop Boys
+      title: Always On My Mind
+    - artist: The Police
+      title: Roxanne
+    - artist: Rasmus Nøhr
+      title: Sommer I Europa
+    - artist: The Righteous Brothers
+      title: Unchained Melody
+    - artist: The Rolling Stones
+      title: Sympathy For The Devil
+    - artist: Sanne Salomonsen
+      title: Everybody's Eyes On You
+    - artist: Swan Lee
+      title: I Don't Mind
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: Tue West
+      title: Hun Er Fri (Kvinden Og Lottokuglerne)
+    - artist: TV-2
+      title: De Første Kærester På Månen
+    - artist: Tøsedrengene
+      title: Sig Du Ka' Li' Mig
+- serial: SCUS-97640
+  name: SingStar Legends
+  release_date: '2008-11-04'
+  exe_date: '2008-07-31' # Another example of being released so far after the European versions
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Legends (USA)
+  regions:
+    - USA
+  songs:
+    - artist: Barry White
+      title: You're The First, The Last, My Everything
+    - artist: Biz Markie
+      title: Just A Friend
+    - artist: Black Sabbath
+      title: Paranoid
+    - artist: Bonnie Tyler
+      title: Total Eclipse Of The Heart
+    - artist: David Bowie
+      title: Life On Mars?
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Ella Fitzgerald and Louis Armstrong
+      title: Let's Call The Whole Thing Off
+    - artist: Elton John
+      title: I'm Still Standing
+    - artist: Elvis Presley
+      title: Blue Suede Shoes
+    - artist: Grateful Dead
+      title: Touch Of Grey
+    - artist: The Jackson 5
+      title: I Want You Back
+    - artist: James Brown
+      title: I Got You (I Feel Good)
+    - artist: John Lennon
+      title: Imagine
+    - artist: Johnny Cash
+      title: Ring Of Fire
+    - artist: Joy Division
+      title: Love Will Tear Us Apart
+    - artist: Madonna
+      title: Papa Don't Preach
+    - artist: Marvin Gaye
+      title: What's Goin On?
+    - artist: Michael McDonald
+      title: I Keep Forgettin' (Every Time You're Near)
+    - artist: The Monkees
+      title: Daydream Believer
+    - artist: Nirvana
+      title: Smells Like Teen Spririt
+    - artist: Patsy Cline
+      title: Crazy
+    - artist: The Police
+      title: Roxanne
+    - artist: Ray Charles
+      title: Hit The Road Jack
+    - artist: The Righteous Brothers
+      title: Unchained Melody
+    - artist: The Rolling Stones
+      title: Sympathy For The Devil
+    - artist: Sam Cooke
+      title: Wonderful World
+    - artist: The Smiths
+      title: This Charming Man
+    - artist: Tina Turner
+      title: What's Love Got To Do With It?
+    - artist: Tom Jones
+      title: What's New Pussycat
+    - artist: Whitney Houston
+      title: I'm Your Baby Tonight

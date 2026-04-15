@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55640
+  name: SingStar Cantautori Italiani
+  exe_date: '2010-10-19'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Cantautori Italiani
+  regions:
+    - Italy
+  songs:
+    - artist: Biagio Antonacci
+      title: Il Cielo Ha Una Porta Sola
+    - artist: Biagio Antonacci
+      title: Se Fosse Per Sempre
+    - artist: Claudio Baglioni
+      title: Bolero
+    - artist: Claudio Baglioni
+      title: Dagli Il Via
+    - artist: Claudio Baglioni
+      title: Io Sono Qui
+    - artist: Claudio Baglioni
+      title: Questo Piccolo Grande Amore
+    - artist: Edoardo Bennato
+      title: Sono Solo Canzonette
+    - artist: Eros Ramazzotti
+      title: Adesso Tu
+    - artist: Eros Ramazzotti
+      title: Controvento
+    - artist: Eros Ramazzotti
+      title: Parla Con Me
+    - artist: Eros Ramazzotti
+      title: Se Bastasse Una Canzone
+    - artist: Eros Ramazzotti
+      title: Un' Altra Te
+    - artist: Eros Ramazzotti
+      title: Un' Emozione Per Sempre
+    - artist: Gianna Nannini
+      title: Attimo
+    - artist: Gianna Nannini
+      title: I Maschi
+    - artist: Gianna Nannini
+      title: Io
+    - artist: Gianna Nannini
+      title: Maledetto Ciao
+    - artist: Gianna Nannini
+      title: Meravigliosa Creatura
+    - artist: Gianna Nannini
+      title: Sogno
+    - artist: Gigi D'Alessio
+      title: Como Suena Il Corazon
+    - artist: Gigi D'Alessio
+      title: Il Cammino Dell'Età
+    - artist: Gigi D'Alessio
+      title: Un Nuovo Bacio
+    - artist: Antonello Venditti
+      title: Ci Vorrebbe Un Amico
+    - artist: Antonello Venditti
+      title: In Questo Mondo Di Ladri
+    - artist: Antonello Venditti
+      title: Lacrime Di Pioggia

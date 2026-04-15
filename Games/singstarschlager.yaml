@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55179
+  name: SingStar Schlager
+  release_date: '2008-12-03'
+  exe_date: '2008-10-20'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Schlager
+  regions:
+    - Germany
+  songs:
+    - artist: Bernd Clüver
+      title: Der Junge Mit Der Mundharmonika
+    - artist: Bino
+      title: Mama Leone
+    - artist: Chris Roberts
+      title: Du Kannst Nicht Immer 17 Sein
+    - artist: Cindy & Bert
+      title: Immer Wieder Sonntags
+    - artist: Costa Cordalis
+      title: Anita
+    - artist: Dschingis Khan
+      title: Dschingis Khan
+    - artist: Gebrüder Blattschuss
+      title: Kreuzberger Nächte
+    - artist: Gitte
+      title: So Schön Kann Doch Kein Mann Sein
+    - artist: Gus Backus
+      title: Da Sprach Der Alte Häuptling Der Indianer
+    - artist: Henry Valentino & Uschi
+      title: Im Wagen Vor Mir
+    - artist: Howard Carpendale
+      title: Hello Again
+    - artist: Howard Carpendale
+      title: Tür An Tür Mit Alice
+    - artist: Juliane Werding
+      title: Am Tag Als Conny Kramer Starb
+    - artist: Jürgen Marcus
+      title: Eine Neue Liebe Ist Wie Ein Neues Leben
+    - artist: Klaus & Klaus
+      title: An Der Nordseeküste
+    - artist: Marianne Rosenberg
+      title: Er Gehört Zu Mir
+    - artist: Michael Holm
+      title: Mendocino
+    - artist: Michael Holm
+      title: Tränen Lügen Nicht
+    - artist: Nicole
+      title: Ein Bisschen Frieden
+    - artist: Peter Alexander
+      title: Die Kleine Kneipe
+    - artist: Peter Maffay
+      title: Und Es War Sommer
+    - artist: Rainhard Fendrich
+      title: Macho Macho
+    - artist: Rex Gildo
+      title: Fiesta Mwexicana
+    - artist: Roberto Blanco
+      title: Ein Bisschen Spaß Muss Sein!
+    - artist: Roland Kaiser
+      title: Dich Zu Lieben
+    - artist: Roy Black & Anita
+      title: Schön Ist Es Auf Der Welt Zu Sein
+    - artist: Siw Malmkvist
+      title: Liebeskummer Lohnt Sich Nicht
+    - artist: Tony Marshall
+      title: Schöne Maid
+    - artist: Wencke Myhre
+      title: Er Hat Ein Knallrotes Gummiboot
+    - artist: Wolfgang Petry
+      title: Verlieben, Verloren, Vergessen, Verzeih'n

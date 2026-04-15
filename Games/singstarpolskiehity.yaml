@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55513
+  name: SingStar Polskie Hity
+  release_date: '2009-06-10'
+  exe_date: '2009-06-01'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Polskie Hity
+  regions:
+    - Poland
+  songs:
+    - artist: Ania Dabrowska
+      title: Nigdy Więcej Nie Tańcz Ze Mną
+    - artist: Ania Dabrowska
+      title: W Spodniach Czy W Sukience
+    - artist: Ania Wyszkoni i Video
+      title: Soft
+    - artist: BLOG 27
+      title: Wid Out Ya
+    - artist: Ewelina Flinta
+      title: Żałuję
+    - artist: Feel
+      title: No Pokaż Na Co Cię Stać
+    - artist: Formacja Nieżywych Schabuff
+      title: Ławka
+    - artist: Gadowski & Kościkiewicz
+      title: Szczęśliwego Nowego Jorku
+    - artist: Kombii
+      title: Ślad
+    - artist: Mandaryna
+      title: Ev'ry Night
+    - artist: Marcin Rozynek
+      title: Siłacz
+    - artist: Mezo & Kasia Wilk
+      title: Ważne
+    - artist: Papa D
+      title: Bezimienni
+    - artist: Patrycja Markowska
+      title: Jeszcze Raz
+    - artist: Patrycja Markowska
+      title: Świat Się Pomylił
+    - artist: Stachursky
+      title: Jedwab
+    - artist: Strachy na Lachy
+      title: Dzień Dobry, Kocham Cię
+    - artist: Sylwia Grzeszczak & Liber
+      title: Co Z Nami Będzie
+    - artist: Szymon Wydra & Carpe diem
+      title: Życie Jak Poemat
+    - artist: Verba
+      title: Pokaż Mi
+    - artist: Verba
+      title: Widziałem Twoje Oczy
+    - artist: Video
+      title: Bella
+    - artist: Łukasz Zagrobelny & Ewelina Flinta
+      title: Nie Kłam, Że Kochasz Mnie
+    - artist: Łukasz Zagrobelny
+      title: Nieprawda
+    - artist: Szymon Wydra & Carpe diem
+      title: Całe Życie Grasz

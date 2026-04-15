@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55618
+  name: SingStar Kent
+  exe_date: '2010-03-22'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Kent
+  regions:
+    - Sweden
+  songs:
+    - artist: Kent
+      title: '747'
+    - artist: Kent
+      title: Chans
+    - artist: Kent
+      title: Columbus
+    - artist: Kent
+      title: Den Döda Vinkeln
+    - artist: Kent
+      title: Dom Andra
+    - artist: Kent
+      title: Dom Som Försvann
+    - artist: Kent
+      title: Frank
+    - artist: Kent
+      title: Generation Ex
+    - artist: Kent
+      title: Hjärta
+    - artist: Kent
+      title: Ingenting
+    - artist: Kent
+      title: Kräm (så nära får ingen gå)
+    - artist: Kent
+      title: Kärleken Väntar
+    - artist: Kent
+      title: Max 500
+    - artist: Kent
+      title: Musik Non Stop
+    - artist: Kent
+      title: När Det Blåser På Månen
+    - artist: Kent
+      title: Om Du Var Här
+    - artist: Kent
+      title: Palace & Main
+    - artist: Kent
+      title: Töntarna
+    - artist: Kent
+      title: VinterNoll2
+    - artist: Kent
+      title: Vy från ett luftslott (Punks Jump Up Remix)

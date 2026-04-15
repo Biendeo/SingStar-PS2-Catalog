@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54869
+  name: SingStar Italian Party
+  release_date: '2007-11-28'
+  exe_date: '2007-10-05'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Italian Party
+  regions:
+    - Italy
+  songs:
+    - artist: '883'
+      title: Sei Un Mito
+    - artist: Adriano Pappalardo
+      title: Ricominciamo
+    - artist: Alex Baroni
+      title: Onde
+    - artist: Daniele Silvestri
+      title: Gino e l'Alfetta
+    - artist: Eros Ramazzotti
+      title: Adesso tu
+    - artist: Franco Califano
+      title: Tutto il resto è noia
+    - artist: Gianluca Grignani
+      title: Destinazione Paradiso
+    - artist: Gigi D'Alessio
+      title: L'Amore Che Non C'è
+    - artist: Laura Pausini
+      title: Resta In Ascolto
+    - artist: Luca Barbarossa
+      title: Al Di Là Del Muro
+    - artist: Lucio Dalla
+      title: Attenti Al Lupo
+    - artist: Mango
+      title: Ti Amo Così
+    - artist: Peppino di Capri
+      title: St Tropez Twist
+    - artist: RAF
+      title: Sei La Più Bella Del Mondo
+    - artist: Tiromancino
+      title: Amore Impossibile
+    - artist: Valeria Rossi
+      title: Tre Parole
+    - artist: Vasco Rossi
+      title: Albachiara
+    - artist: Vasco Rossi
+      title: C'è Chi Dice No
+    - artist: Zucchero
+      title: Diavolo In Me
+    - artist: Zucchero
+      title: Un Kilo

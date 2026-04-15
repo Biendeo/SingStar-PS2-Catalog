@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55612
+  name: SingStar SuomiHitit
+  exe_date: '2010-06-29'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar SuomoHitit
+  regions:
+    - Finland
+  songs:
+    - artist: Anna Puu
+      title: C'est La Vie
+    - artist: Antti Tuisku
+      title: Juuret
+    - artist: Armi & Danny
+      title: Tahdon Olla Sulle Hellä
+    - artist: Cheek
+      title: Jos Mä Oisin Sä
+    - artist: Denigrate
+      title: Mombasa
+    - artist: Dingo
+      title: Levoton Tuhkimo
+    - artist: Eppu Normaali
+      title: Murheellisten Laulujen Maa
+    - artist: Fintelligens
+      title: Mikå Boogie
+    - artist: The Giant Leap
+      title: Somebody Else
+    - artist: Irina
+      title: Vahva
+    - artist: J. Karjalainen
+      title: Missä Se Väinö On?
+    - artist: Jenni Vartiainen
+      title: En Haluu Kuolla Tänä Yönä
+    - artist: Juha Tapio
+      title: Kaksi Puuta
+    - artist: Katri Ylander
+      title: Mansikkamäki
+    - artist: Kolmas Nainen
+      title: Tästä Asti Aikaa
+    - artist: Maarit
+      title: Jäätelökesä
+    - artist: Mamba
+      title: Vielä On Kesää Jäljellä
+    - artist: PMMP
+      title: Päiväkoti
+    - artist: Ressu Redford & Jussi Rainio
+      title: Prinsessa
+    - artist: Sara
+      title: Rauhan Aika
+    - artist: Tauski
+      title: Sinä Vain
+    - artist: Tehosekoitin
+      title: Asfaltti Polttaa
+    - artist: Tiktak
+      title: Minne Vaan
+    - artist: Ultra Bra
+      title: Tyttöjen Välisestä Ystävyydestä
+    - artist: Yö
+      title: Särkyvää

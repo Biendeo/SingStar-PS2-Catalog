@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55178
+  name: SingStar Boy Bands vs Girl Bands
+  release_date: '2008-10-17'
+  exe_date: '2008-09-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Boy Bands vs Girl Bands
+  regions:
+    - Europe # There does exist an Australian release but it's not catalogued on Redump, potentially it's a re-release of this one but it came out in 2009
+  songs:
+    - artist: Bananarama
+      title: Cruel Summer
+    - artist: Bananarama
+      title: Love In The First Degree
+    - artist: The Bangles
+      title: Eternal Flame
+    - artist: Boyz II Men
+      title: I'll Make Love To You
+    - artist: Boyzone
+      title: Love Me For A Reason
+    - artist: Bros
+      title: I Owe You Nothing
+    - artist: Busted
+      title: Air Hostess
+    - artist: Busted
+      title: What I Go To School For
+    - artist: East 17
+      title: Let It Rain
+    - artist: East 17
+      title: Stay Another Day
+    - artist: En Vogue
+      title: Free Your Mind
+    - artist: Five
+      title: Everybody Get Up
+    - artist: Five
+      title: Keep On Movin'
+    - artist: Girls Aloud
+      title: The Show
+    - artist: Hanson
+      title: MmmBop
+    - artist: Jade
+      title: Don't Walk Away
+    - artist: McFly
+      title: All About You
+    - artist: McFly
+      title: Five Colours In Her Hair
+    - artist: Mel & Kim
+      title: Showing Out (Get Fresh At The Weekend)
+    - artist: Mis-Teeq
+      title: One Night Stand
+    - artist: New Edition
+      title: Candy Girl
+    - artist: The Pussycat Dolls
+      title: Stickwitu
+    - artist: The Shangri Las
+      title: Leader Of The Pack
+    - artist: Sister Sledge
+      title: He's The Greatest Dancer
+    - artist: Spice Girls
+      title: Say You'll Be There
+    - artist: Sugababes
+      title: About You Now
+    - artist: The Supremes
+      title: Stop In The Name Of Love
+    - artist: Westlife
+      title: Flying Without Wings
+    - artist: Westlife
+      title: Swear It Again
+    - artist: Wilson Phillips
+      title: Hold On
+- serial: SCES-55361
+  name: SingStar Boy Bands vs Girl Bands
+  exe_date: '2008-09-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Boy Bands vs Girl Bands
+  regions:
+    - Germany
+  songs:
+    - artist: Bananarama
+      title: Cruel Summer
+    - artist: Bananarama
+      title: Love In The First Degree
+    - artist: The Bangles
+      title: Eternal Flame
+    - artist: Boyz II Men
+      title: I'll Make Love To You
+    - artist: Boyzone
+      title: Love Me For A Reason
+    - artist: Bros
+      title: I Owe You Nothing
+    - artist: Busted
+      title: Air Hostess
+    - artist: Busted
+      title: What I Go To School For
+    - artist: East 17
+      title: Let It Rain
+    - artist: East 17
+      title: Stay Another Day
+    - artist: En Vogue
+      title: Free Your Mind
+    - artist: Five
+      title: Everybody Get Up
+    - artist: Five
+      title: Keep On Movin'
+    - artist: Girls Aloud
+      title: The Show
+    - artist: Hanson
+      title: MmmBop
+    - artist: Jade
+      title: Don't Walk Away
+    - artist: McFly
+      title: All About You
+    - artist: McFly
+      title: Five Colours In Her Hair
+    - artist: Mel & Kim
+      title: Showing Out (Get Fresh At The Weekend)
+    - artist: Mis-Teeq
+      title: One Night Stand
+    - artist: New Edition
+      title: Candy Girl
+    - artist: The Pussycat Dolls
+      title: Stickwitu
+    - artist: The Shangri Las
+      title: Leader Of The Pack
+    - artist: Sister Sledge
+      title: He's The Greatest Dancer
+    - artist: Spice Girls
+      title: Say You'll Be There
+    - artist: Sugababes
+      title: About You Now
+    - artist: The Supremes
+      title: Stop In The Name Of Love
+    - artist: Westlife
+      title: Flying Without Wings
+    - artist: Westlife
+      title: Swear It Again
+    - artist: Wilson Phillips
+      title: Hold On

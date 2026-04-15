@@ -1,0 +1,384 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCED-52461
+  name: 'SingStar [Press Kit]'
+  exe_date: '2004-02-22'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: true
+  primary_release: SingStar
+  regions:
+    - Europe
+  songs:
+    - artist: Dido
+      title: Thank You
+    - artist: Blue
+      title: One Love
+    - artist: Jamelia
+      title: Superstar
+    - artist: Ricky Martin
+      title: Livin' La Vida Loca
+    - artist: Busted
+      title: Crashed The Wedding
+    - artist: George Michael
+      title: Careless Whisper
+    - artist: A-ha
+      title: Take On Me
+    - artist: Roy Orbison
+      title: Oh Pretty Woman # Titled as "Pretty Woman"
+    - artist: Madonna
+      title: Like A Virgin
+    - artist: Mis-Teeq
+      title: Scandalous
+- serial: SCES-52268
+  name: SingStar
+  release_date: '2004-05-21'
+  exe_date: '2004-03-21'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Westlife
+      title: World Of Our Own
+    - artist: Lemar
+      title: 50/50
+    - artist: Atomic Kitten
+      title: Eternal Flame
+    - artist: Blue
+      title: One Love
+    - artist: Good Charlotte
+      title: Girls & Boys
+    - artist: The Darkness
+      title: I Believe In A Thing Called Love
+    - artist: Jamelia
+      title: Superstar
+    - artist: S Club
+      title: Don't Stop Movin'
+    - artist: Ricky Martin
+      title: Livin' La Vida Loca
+    - artist: Avril Lavigne
+      title: Complicated
+    - artist: Busted
+      title: Crashed The Wedding
+    - artist: Village People
+      title: Y.M.C.A.
+    - artist: Sugababes
+      title: Round Round
+    - artist: George Michael
+      title: Careless Whisper
+    - artist: Blondie
+      title: Heart Of Glass
+    - artist: Elvis Presley
+      title: Suspicious Minds
+    - artist: Daniel Bedingfield
+      title: If You're Not The One
+    - artist: Carl Douglas
+      title: Kung Fu Fighting
+    - artist: A-ha
+      title: Take On Me
+    - artist: Liberty X
+      title: Just A Little
+    - artist: Deee-Lite
+      title: Groove Is In The Heart
+    - artist: Roy Orbison
+      title: Oh Pretty Woman
+    - artist: Rick Astley
+      title: Never Gonna Give You Up
+    - artist: Madonna
+      title: Like A Virgin
+    - artist: Petula Clark
+      title: Downtown
+    - artist: Motörhead
+      title: Ace Of Spades
+    - artist: Mis-Teeq
+      title: Scandalous
+    - artist: Pink
+      title: Get The Party Started
+    - artist: Dido
+      title: Thank You
+    - artist: Sophie Ellis Bextor
+      title: Murder On The Dancefloor
+- serial: SCES-52299
+  name: SingStar
+  exe_date: '2004-04-14'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar
+  regions:
+    - Spain
+  songs:
+    - artist: Hombres G
+      title: No Te Escaparás
+    - artist: Hombres G
+      title: Lo Noto
+    - artist: Guaraná
+      title: Noche En Vela
+    - artist: Gloria Estefan
+      title: Hoy
+    - artist: David Civera
+      title: Bye Bye
+    - artist: Beth
+      title: Dime
+    - artist: Azúcar Moreno
+      title: Sólo Se Vive Una Vez
+    - artist: Atomic Kitten
+      title: Eternal Flame
+    - artist: Good Charlotte
+      title: Girls & Boys
+    - artist: The Darkness
+      title: I Believe In A Thing Called Love
+    - artist: Jamelia
+      title: Superstar
+    - artist: Avril Lavigne
+      title: Complicated
+    - artist: Busted
+      title: Crashed The Wedding
+    - artist: Village People
+      title: Y.M.C.A.
+    - artist: Sugababes
+      title: Round Round
+    - artist: George Michael
+      title: Careless Whisper
+    - artist: Elvis Presley
+      title: Suspicious Minds
+    - artist: A-ha
+      title: Take On Me
+    - artist: Roy Orbison
+      title: Oh Pretty Woman
+    - artist: Madonna
+      title: Like A Virgin
+    - artist: Pink
+      title: Get The Party Started
+    - artist: Dido
+      title: Thank You
+    - artist: Junior
+      title: Down
+    - artist: Rosario
+      title: Mi Gato
+    - artist: Ricky Martin
+      title: Livin' La Vida Local (Spanish)
+    - artist: Natalia Lafourcade
+      title: En El 2000
+    - artist: Los Rodríguez
+      title: Sin Documentos
+    - artist: La Oreja de Van Gogh
+      title: 20 De Enero
+    - artist: La Oreja de Van Gogh
+      title: Puedes Contar Conmigo
+    - artist: Juanes
+      title: A Dios Le Pido
+- serial: SCES-52564
+  name: SingStar
+  exe_date: '2004-04-30'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar
+  regions:
+    - France
+  songs:
+    - artist: Sinclair
+      title: Si C'est Bon Comme Ça
+    - artist: Emma Daumas
+      title: Tu Seras
+    - artist: Tragedie
+      title: Hey Oh
+    - artist: Sinclair
+      title: Ensemble
+    - artist: Atomic Kitten
+      title: Eternal Flame
+    - artist: Blue
+      title: One Love
+    - artist: The Darkness
+      title: I Believe In A Thing Called Love
+    - artist: Jamelia
+      title: Superstar
+    - artist: S Club
+      title: Don't Stop Movin'
+    - artist: Ricky Martin
+      title: Livin' La Vida Loca
+    - artist: Avril Lavigne
+      title: Complicated
+    - artist: Village People
+      title: Y.M.C.A.
+    - artist: George Michael
+      title: Careless Whisper
+    - artist: Blondie
+      title: Heart Of Glass
+    - artist: Elvis Presley
+      title: Suspicious Minds
+    - artist: Carl Douglas
+      title: Kung Fu Fighting
+    - artist: A-ha
+      title: Take On Me
+    - artist: Liberty X
+      title: Just A Little
+    - artist: Deee-Lite
+      title: Groove Is In The Heart
+    - artist: Roy Orbison
+      title: Oh Pretty Woman
+    - artist: Rick Astley
+      title: Never Gonna Give You Up
+    - artist: Madonna
+      title: Like A Virgin
+    - artist: Mis-Teeq
+      title: Scandalous
+    - artist: Pink
+      title: Get The Party Started
+    - artist: Dido
+      title: Thank You
+    - artist: Sophie Ellis Bextor
+      title: Murder On The Dancefloor
+    - artist: Westlife
+      title: World Of Our Own
+    - artist: Sinclair
+      title: Votre Image
+    - artist: Cali
+      title: C'est Quand Le Bonheur
+    - artist: Jessica Marquez
+      title: Magdalena
+- serial: SCES-52565
+  name: SingStar
+  exe_date: '2004-04-28'
+  version: '1.01'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar
+  regions:
+    - Germany
+  songs:
+    - artist: Jamelia
+      title: Superstar
+    - artist: S Club
+      title: Don't Stop Movin'
+    - artist: Ricky Martin
+      title: Livin' La Vida Loca
+    - artist: Avril Lavigne
+      title: Complicated
+    - artist: Village People
+      title: Y.M.C.A.
+    - artist: Sugababes
+      title: Round Round
+    - artist: George Michael
+      title: Careless Whisper
+    - artist: Elvis Presley
+      title: Suspicious Minds
+    - artist: Carl Douglas
+      title: Kung Fu Fighting
+    - artist: A-ha
+      title: Take On Me
+    - artist: Roy Orbison
+      title: Oh Pretty Woman
+    - artist: Rick Astley
+      title: Never Gonna Give You Up
+    - artist: Madonna
+      title: Like A Virgin
+    - artist: Petula Clark
+      title: Downtown
+    - artist: Motörhead
+      title: Ace Of Spades
+    - artist: Pink
+      title: Get The Party Started
+    - artist: Dido
+      title: Thank You
+    - artist: Sophie Ellis Bextor
+      title: Murder On The Dancefloor
+    - artist: Laith Al-Deem
+      title: Bilder Von Dir
+    - artist: Die Toten Hosen
+      title: 'Steh Auf, Wenn Du Am Boden Bist'
+    - artist: No Angels
+      title: Someday
+    - artist: Bro'sis
+      title: Do You
+    - artist: Lightning Seeds
+      title: Three Lions
+    - artist: Patrick Nuo
+      title: 5 Days
+    - artist: Jamiroquai
+      title: Deeper Underground
+    - artist: Peter Schilling
+      title: Major Tom
+    - artist: Falco
+      title: Rock Me Amadeus
+    - artist: Fantastischen Vier
+      title: Sie Ist Weg
+    - artist: Atomic Kitten
+      title: Eternal Flame
+    - artist: Blue
+      title: One Love
+- serial: SCES-52566
+  name: SingStar
+  exe_date: '2004-04-06'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar
+  regions:
+    - Italy
+  songs:
+    - artist: La Differenze
+      title: In Un Istante
+    - artist: Subsonica
+      title: Nuova Ossessione
+    - artist: Paola & Chiara
+      title: Vamos A Bailar
+    - artist: Atomic Kitten
+      title: Eternal Flame
+    - artist: Blue
+      title: One Love
+    - artist: The Darkness
+      title: I Believe In A Thing Called Love
+    - artist: Jamelia
+      title: Superstar
+    - artist: S Club
+      title: Don't Stop Movin'
+    - artist: Ricky Martin
+      title: Livin' La Vida Loca
+    - artist: Avril Lavigne
+      title: Complicated
+    - artist: Busted
+      title: Crashed The Wedding
+    - artist: Village People
+      title: Y.M.C.A.
+    - artist: Sugababes
+      title: Round Round
+    - artist: George Michael
+      title: Careless Whisper
+    - artist: Blondie
+      title: Heart Of Glass
+    - artist: Elvis Presley
+      title: Suspicious Minds
+    - artist: A-ha
+      title: Take On Me
+    - artist: Liberty X
+      title: Just A Little
+    - artist: Deee-Lite
+      title: Groove Is In The Heart
+    - artist: Roy Orbison
+      title: Oh Pretty Woman
+    - artist: Rick Astley
+      title: Never Gonna Give You Up
+    - artist: Madonna
+      title: Like A Virgin
+    - artist: Motörhead
+      title: Ace Of Spades
+    - artist: Mis-Teeq
+      title: Scandalous
+    - artist: Pink
+      title: Get The Party Started
+    - artist: Dido
+      title: Thank You
+    - artist: Sophie Ellis Bextor
+      title: Murder On The Dancefloor
+    - artist: Westlife
+      title: World Of Our Own
+    - artist: Alexia
+      title: Egoista
+    - artist: Daniele Silvestri
+      title: Salirò

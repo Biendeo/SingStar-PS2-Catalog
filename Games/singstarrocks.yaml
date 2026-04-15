@@ -1,0 +1,706 @@
+# yaml-language-server: $schema=../game-schema.json
+# There is a known Europe demo of this game but I don't have access to it
+
+- serial: SCES-53889
+  name: SingStar Rocks!
+  release_date: '2006-04-13'
+  exe_date: '2006-02-17'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Europe
+  songs:
+    - artist: Bloc Party
+      title: Banquet
+    - artist: Blur
+      title: Song 2
+    - artist: Bowling For Soup
+      title: '1985'
+    - artist: The Bravery
+      title: An Honest Mistake
+    - artist: The Cardigans
+      title: My Favourite Game
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Deep Purple
+      title: Smoke On The Water
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: Hard-Fi
+      title: Hard To Beat
+    - artist: The Hives
+      title: Hate To Say I Told You So
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: Kasabian
+      title: Club Foot
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: Kings Of Leon
+      title: The Bucket
+    - artist: KT Tunstall
+      title: Black Horse And The Cherry Tree
+    - artist: Maxïmo Park
+      title: Apply Some Pressure
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queens of the Stone Age
+      title: Go With The Flow
+    - artist: Razorlight
+      title: Somewhere Else
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: Snow Patrol
+      title: Run
+    - artist: Stereophonics
+      title: Dakota
+    - artist: Thin Lizzy
+      title: The Boys Are Back In Town
+    - artist: The Undertones
+      title: Teenage Kicks
+- serial: SCES-53890
+  name: SingStar Rocks!
+  release_date: '2006-04-20'
+  exe_date: '2006-02-27'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Australia
+  songs:
+    - artist: Blur
+      title: Song 2
+    - artist: Bowling For Soup
+      title: '1985'
+    - artist: The Cardigans
+      title: My Favourite Game
+    - artist: The Church
+      title: The Unguarded Moment
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Deep Purple
+      title: Smoke On The Water
+    - artist: Dragon
+      title: April Sun In Cuba
+    - artist: End Of Fashion
+      title: O Yeah!
+    - artist: The Exponents
+      title: Why Does Love Do This To Me
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: GANGgajang
+      title: Sounds Of Then (This Is Australia)
+    - artist: Grinspoon
+      title: Hard Act To Follow
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: INXS
+      title: Never Tear Us Apart
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: Killing Heidi
+      title: I Am
+    - artist: Men At Work
+      title: Down Under
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Powderfinger
+      title: (Baby I've Got You) On My Mind
+    - artist: Powderfinger
+      title: These Days
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: The Screaming Jets
+      title: Better
+    - artist: Stereophonics
+      title: Dakota
+    - artist: The Swingers
+      title: Counting The Beat
+    - artist: Thin Lizzy
+      title: The Boys Are Back In Town
+    - artist: The Veronicas
+      title: 4ever
+- serial: SCES-53891
+  name: SingStar Rocks!
+  exe_date: '2006-02-20'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Germany
+  songs:
+    - artist: Blur
+      title: Song 2
+    - artist: Bowling For Soup
+      title: '1985'
+    - artist: Christina Stürmer
+      title: Ich Lebe 2005
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Deep Purple
+      title: Smoke On The Water
+    - artist: Echt
+      title: Du Trägst Keine Liebe In Dir
+    - artist: Extreme
+      title: More Than Words
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: Juli
+      title: Perfekte Welle
+    - artist: Kasabian
+      title: Club Foot
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: KT Tunstall
+      title: Black Horse And The Cherry Tree
+    - artist: Matthias Reim
+      title: Verdammt Ich Lieb Dich
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Razorlight
+      title: Somewhere Else
+    - artist: Revolverheld
+      title: Die Welt Steht Still
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Rosenstoiz
+      title: Es Könnt' Ein Anfang Sein
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: Selig
+      title: Ist Es Wichtig?
+    - artist: Thin Lizzy
+      title: The Boys Are Back In Town
+    - artist: Tocotronic
+      title: This Boy Is Tocotronic
+    - artist: The Undertones
+      title: Teenage Kicks
+    - artist: Wir Sind Helden
+      title: Denkmal
+- serial: SCES-53893
+  name: SingStar Rocks! TMF
+  exe_date: '2006-06-13'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Netherlands
+  songs:
+    - artist: Anouk
+      title: Girl
+    - artist: Anouk
+      title: Nobody's Wife
+    - artist: Bloc Party
+      title: Banquet
+    - artist: Blur
+      title: Song 2
+    - artist: The Cardigans
+      title: My Favourite Game
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Deep Purple
+      title: Smoke On The Water
+    - artist: Di-Rect
+      title: Adrenaline
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: Golden Earring
+      title: Radar Love
+    - artist: Golden Earring
+      title: Twilight Zone
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: Heideroosjes
+      title: Iedereen Is Gek
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: De Krueners 
+      title: Ik Wil Je
+    - artist: KT Tunstall
+      title: Black Horse And The Cherry Tree
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Peter Koelewijn
+      title: Kom Van Dat Dak Af
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queens of the Stone Age
+      title: Go With The Flow
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: Shocking Blue
+      title: Venus
+    - artist: Soulwax
+      title: Caramel
+    - artist: Stash
+      title: Sadness
+    - artist: Thin Lizzy
+      title: The Boys Are Back In Town
+- serial: SCES-53894
+  name: SingStar Rocks!
+  exe_date: '2006-04-20'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Croatia
+  songs:
+    - artist: Azra
+      title: A šta da radim (live)
+    - artist: Bare I Plaćenici
+      title: Put ka sreći
+    - artist: Blur
+      title: Song 2
+    - artist: The Bravery
+      title: An Honest Mistake
+    - artist: The Cardigans
+      title: My Favourite Game
+    - artist: Đavoli
+      title: Stojim na kantunu
+    - artist: Deep Purple
+      title: Smoke On The Water
+    - artist: En Face and Urban
+      title: S dlana boga pala si
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: Gibonni
+      title: Nek se dijete zove kao ja
+    - artist: Gustafi
+      title: Sedan dan
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: The Hives
+      title: Hate To Say I Told You So
+    - artist: Hiadno Pivo
+      title: Samo za taj osjećaj
+    - artist: Hiadno Pivo
+      title: Zimmer frei
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: Laufer
+      title: Svijet za nas
+    - artist: Let 3
+      title: Kontinentio
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: Parni Valjak
+      title: Lutka za bal (live)
+    - artist: Prljavo kazalište
+      title: Heroj ulice
+    - artist: Psihomodo Pop
+      title: Ja volim samo sebe
+    - artist: Queens of the Stone Age
+      title: Go With The Flow
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: Snow Patrol
+      title: Run
+    - artist: Vještice
+      title: Totalno drukčiji od drugih
+    - artist: Zadruga
+      title: Mala ČiČi
+- serial: SCES-53895
+  name: SingStar Rocks!
+  exe_date: '2006-04-04'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Spain
+  songs:
+    - artist: Amarai
+      title: Revolución
+    - artist: Barricada
+      title: No Hay Tregua
+    - artist: Blur
+      title: Song 2
+    - artist: El Canto Del Loco
+      title: Besos
+    - artist: Christina Y Los Subterráneos
+      title: Voy En Un Coche
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Dover
+      title: Serenade
+    - artist: Extremoduro
+      title: So Payaso
+    - artist: Fito Y Fitipaldis
+      title: La Casa Por El Tejado
+    - artist: Hamlet
+      title: Antes Y Después
+    - artist: Héroes Del Silencio
+      title: Maldito Duende
+    - artist: Joaquín Sabina
+      title: El Blues De Lo Que Pasa En Mi Escalera
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: Loquillo Y Trogloditas
+      title: Ritmo De Garaje
+    - artist: M Clan
+      title: Sopa Fría
+    - artist: Mago De Oz
+      title: La Costa Del Silencio
+    - artist: Marea
+      title: Ciudad De Los Gitanos
+    - artist: Medina Azahara
+      title: Necesito Respirar
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Pereza
+      title: Pienso En Aquella Tarde
+    - artist: Los Piratas
+      title: Promesas Que No Valen Nada
+    - artist: Platero Y Tú
+      title: Juliette
+    - artist: Porretas
+      title: Pongamos Que Hablo De Madrid
+    - artist: Los Rodríguez
+      title: Palabras Más, Palabras Menos
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Rosendo
+      title: Vaya Ejemplar De Primavera
+    - artist: Seguridad Social
+      title: Quiero Tener Tu Presencia
+    - artist: Siniestro Total
+      title: ¿Quiénes Somos? ¿De Dónde Venimos? ...
+    - artist: Sôber
+      title: Arrepentido
+- serial: SCES-53897
+  name: SingStar Rocks!
+  exe_date: '2006-03-03'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - France
+  songs:
+    - artist: Arkol
+      title: Vingt ans
+    - artist: Bénabar
+      title: Y'a une fille  qu'habite chez moi
+    - artist: Bloc Party
+      title: Banquet
+    - artist: Blur
+      title: Song 2
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Dionysos
+      title: Tes lacets sont des fées
+    - artist: Dolly
+      title: C'est pour toi
+    - artist: Elista
+      title: Debout
+    - artist: Eskobar Avec Emma Daumas
+      title: You Got Me
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: Kinito
+      title: La maison de disque
+    - artist: Kyo
+      title: Dernière danse
+    - artist: Kyo featuring Sita
+      title: Le chemin
+    - artist: M
+      title: Je dis aime
+    - artist: Mass Hysteria
+      title: Remède
+    - artist: Miossec
+      title: Je m'en vais
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Raphaël
+      title: Caravane
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Silmarils
+      title: Vas y avoir du sport
+    - artist: Sinclair
+      title: Ca m'fait plus mal
+    - artist: Sinclair
+      title: Supernova Superstar
+    - artist: Superbus
+      title: Radio Song
+    - artist: Têtes Raides
+      title: Fragile
+- serial: SCES-53898
+  name: SingStar Rocks!
+  exe_date: '2006-03-15'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Italy
+  songs:
+    - artist: Bloc Party
+      title: Banquet
+    - artist: Blur
+      title: Song 2
+    - artist: Bowling For Soup
+      title: '1985'
+    - artist: The Bravery
+      title: An Honest Mistake
+    - artist: The Cardigans
+      title: My Favourite Game
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Deep Purple
+      title: Smoke On The Water
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: Hard-Fi
+      title: Hard To Beat
+    - artist: The Hives
+      title: Hate To Say I Told You So
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: Kasabian
+      title: Club Foot
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: Kings Of Leon
+      title: The Bucket
+    - artist: KT Tunstall
+      title: Black Horse And The Cherry Tree
+    - artist: Maxïmo Park
+      title: Apply Some Pressure
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queens of the Stone Age
+      title: Go With The Flow
+    - artist: Razorlight
+      title: Somewhere Else
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: Snow Patrol
+      title: Run
+    - artist: Stereophonics
+      title: Dakota
+    - artist: Thin Lizzy
+      title: The Boys Are Back In Town
+    - artist: The Undertones
+      title: Teenage Kicks
+- serial: SCES-54025
+  name: SingStar Rocks! with RTÉ 2fm
+  exe_date: '2006-02-22'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Rocks
+  regions:
+    - Ireland # A weird release with two radio personalties introducing it but otherwise it's the same
+  songs:
+    - artist: Bloc Party
+      title: Banquet
+    - artist: Blur
+      title: Song 2
+    - artist: Bowling For Soup
+      title: '1985'
+    - artist: The Bravery
+      title: An Honest Mistake
+    - artist: The Cardigans
+      title: My Favourite Game
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: Deep Purple
+      title: Smoke On The Water
+    - artist: Franz Ferdinand
+      title: Do You Want To
+    - artist: Gwen Stefani
+      title: What You Waiting For?
+    - artist: Hard-Fi
+      title: Hard To Beat
+    - artist: The Hives
+      title: Hate To Say I Told You So
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: Kasabian
+      title: Club Foot
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: Kings Of Leon
+      title: The Bucket
+    - artist: KT Tunstall
+      title: Black Horse And The Cherry Tree
+    - artist: Maxïmo Park
+      title: Apply Some Pressure
+    - artist: Nirvana
+      title: Come As You Are
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queens of the Stone Age
+      title: Go With The Flow
+    - artist: Razorlight
+      title: Somewhere Else
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: Snow Patrol
+      title: Run
+    - artist: Stereophonics
+      title: Dakota
+    - artist: Thin Lizzy
+      title: The Boys Are Back In Town
+    - artist: The Undertones
+      title: Teenage Kicks
+- serial: SCUS-97571
+  name: SingStar Rocks!
+  release_date: '2006-11-14'
+  exe_date: '2009-09-05' # It has a 2006 copyright but it's a really late release
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Rocks (USA)
+  regions:
+    - USA
+  songs:
+    - artist: Arethra Franklin
+      title: Respect
+    - artist: B-52's
+      title: Love Shack
+    - artist: Bloc Party
+      title: Banquet
+    - artist: Blur
+      title: Song 2
+    - artist: Coldplay
+      title: Speed Of Sound
+    - artist: The Cure
+      title: Friday I'm In Love
+    - artist: D.J. Jazzy Jeff and The Fresh Prince
+      title: Summertime
+    - artist: Dusty Springfield
+      title: Son Of A Preacher Man
+    - artist: Elton John
+      title: Rocket Man
+    - artist: Fall Out Boy
+      title: Dance. Dance
+    - artist: Gloria Gaynor
+      title: I Will Survive
+    - artist: Good Charlotte
+      title: Girls & Boys
+    - artist: Gwen Stefani
+      title: Cool
+    - artist: The Hives
+      title: Hate To Say I Told You So
+    - artist: Hole
+      title: Celebrity Skin
+    - artist: Jet
+      title: Are You Gonna Be My Girl
+    - artist: Joss Stone
+      title: Super Duper Love (Are You Diggin' On Me?) Pt. 1
+    - artist: KT Tunstall
+      title: Black Horse And The Cherry Tree
+    - artist: Keane
+      title: Everybody's Changing
+    - artist: The Killers
+      title: Somebody Told Me
+    - artist: Lynyrd Skynyrd
+      title: Sweet Home Alabama
+    - artist: Marvin Gaye
+      title: I Heard It Through The Grapevine
+    - artist: Naked Eyes
+      title: (There's) Always Something There To Remind Me
+    - artist: The Offspring
+      title: Self Esteem
+    - artist: The Police
+      title: Every Breath You Take
+    - artist: The Rolling Stones
+      title: Paint It, Black
+    - artist: Scissor Sisters
+      title: Take Your Mama
+    - artist: Scorpions
+      title: Wind Of Change
+    - artist: Thin Lizzy
+      title: The Boys Are Back In Town
+    - artist: The White Stripes
+      title: Blue Orchid

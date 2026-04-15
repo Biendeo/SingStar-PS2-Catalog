@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55621
+  name: SingStar Patito Feo
+  release_date: '2009'
+  exe_date: '2010-11-04'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Patito Feo
+  regions:
+    - Spain
+  songs:
+    - artist: Patito
+      title: A Volar
+    - artist: Patito y Leandro
+      title: Algo Tuyo En Mi
+    - artist: Patito
+      title: Amigos Del Corazón
+    - artist: Patito
+      title: Cuando Pienso En Ti
+    - artist: Antonella
+      title: Diosá Única
+    - artist: Patito
+      title: Fiesta
+    - artist: Carmen
+      title: Fruta Preferida
+    - artist: Antonella
+      title: Las Divinas
+    - artist: Matías
+      title: Nadie más
+    - artist: Antonella y Matías
+      title: Nene Bailemos
+    - artist: Antonella
+      title: Quiero, Quiero
+    - artist: Antonella
+      title: Respeto
+    - artist: Antonella
+      title: Somos Las Divinas
+    - artist: Patito
+      title: Sueño De Amor
+    - artist: Antonella
+      title: Tango Llorón
+    - artist: Carmen
+      title: Tarde De Otoño
+    - artist: Patito
+      title: Un Beso Para Mí
+    - artist: Skracht
+      title: Un Poco Más
+    - artist: Patito
+      title: Un Rincón Del Corazón
+    - artist: Patito
+      title: Y Ahora Qué

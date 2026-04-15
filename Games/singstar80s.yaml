@@ -1,0 +1,936 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCED-53684
+  name: SingStar '80s [Demo]
+  exe_date: '2005-07-28'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: true
+  primary_release: SingStar '80s
+  regions:
+    - Europe
+  songs:
+    - artist: Blondie
+      title: Atomic
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: Europe
+      title: Final Countdown
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53602
+  name: SingStar '80s
+  release_date: '2005-11-04'
+  exe_date: '2005-09-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Alice Cooper
+      title: Poison
+    - artist: Belinda Carlisle
+      title: Heaven Is A Place On Earth
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: The Cure
+      title: Just Like Heaven
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Dolly Parton
+      title: 9 To 5
+    - artist: Duran Duran
+      title: Rio
+    - artist: Erasure
+      title: A Little Respect
+    - artist: Europe
+      title: Final Countdown
+    - artist: Fairground Attraction
+      title: Perfect
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Kate Bush
+      title: Running Up That Hill
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Madness
+      title: Our House
+    - artist: Madonna
+      title: Material Girl
+    - artist: Marillion
+      title: Kayleigh
+    - artist: Nena
+      title: 99 Red Balloons
+    - artist: Pretenders
+      title: Brass In Pocket
+    - artist: Run DMC
+      title: It's Tricky
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Vanilla Ice
+      title: Ice Ice Baby
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53602
+  name: SingStar '80s
+  exe_date: '2005-09-26'
+  version: '2.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Alice Cooper
+      title: Poison
+    - artist: Belinda Carlisle
+      title: Heaven Is A Place On Earth
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: The Cure
+      title: Just Like Heaven
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Dolly Parton
+      title: 9 To 5
+    - artist: Duran Duran
+      title: Rio
+    - artist: Erasure
+      title: A Little Respect
+    - artist: Europe
+      title: Final Countdown
+    - artist: Fairground Attraction
+      title: Perfect
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Kate Bush
+      title: Running Up That Hill
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Madness
+      title: Our House
+    - artist: Madonna
+      title: Material Girl
+    - artist: Marillion
+      title: Kayleigh
+    - artist: Nena
+      title: 99 Red Balloons
+    - artist: Pretenders
+      title: Brass In Pocket
+    - artist: Run DMC
+      title: It's Tricky
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Vanilla Ice
+      title: Ice Ice Baby
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53603
+  name: SingStar '80s
+  exe_date: '2005-09-26'
+  version: '1.01'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - France
+  songs:
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Caroline Loeb
+      title: C'est la ouate
+    - artist: La Compagnie Créole
+      title: Le bal masqué
+    - artist: Corynne Charby
+      title: Boule de flipper
+    - artist: David Et Jonathan
+      title: Est-ce que tu viens pour les vacances
+    - artist: Else
+      title: T'en va pas
+    - artist: Europe
+      title: Final Countdown
+    - artist: F. R. David
+      title: Words
+    - artist: Gold
+      title: Plus près des étoiles
+    - artist: IMAGINATION
+      title: Just An Illusion
+    - artist: INXS
+      title: Need You Tonight
+    - artist: Julie Pietri
+      title: Eve leve-toi
+    - artist: Kate Bush
+      title: Running Up That Hill
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Laroche Valmont
+      title: T'as le look coco
+    - artist: Lio
+      title: Les brunes
+    - artist: Madness
+      title: Our House
+    - artist: Madonna
+      title: Material Girl
+    - artist: Nena
+      title: 99 Red Balloons
+    - artist: Opus
+      title: Live Is Life
+    - artist: Ottawan
+      title: T'es OK
+    - artist: Philippe Lavil
+      title: Il tape sur des bambous
+    - artist: Ricchi E Poveri
+      title: Sarà Perché Ti Amo
+    - artist: Sabine Paturel
+      title: Les bêtises
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Stéphanie
+      title: Ouragan
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53604
+  name: SingStar '80s
+  exe_date: '2005-09-07'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Germany
+  songs:
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: Cyndi Lauper
+      title: She Bop
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Europe
+      title: Final Countdown
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Geier Sturzflug
+      title: Bruttosozialprodukt
+    - artist: Hubert Kah
+      title: Sternenhimmel
+    - artist: IXI
+      title: Der Knutschfleck
+    - artist: Joachim Witt
+      title: Goldener Reiter
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Limahl
+      title: The NeverEnding Story
+    - artist: Marietta
+      title: Fire and Ice
+    - artist: Marillion
+      title: Kayleigh
+    - artist: Modern Talking
+      title: Cheri Cheri Lady
+    - artist: Münchener Freiheit
+      title: Ohne Dich (Schlaf' Ich Heut Nacht Nicht Ein)
+    - artist: Nena
+      title: 99 Luftballons
+    - artist: Nino De Angelo
+      title: Jenseits Von Eden
+    - artist: Opus
+      title: Live Is Life
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Trio Rio
+      title: New York, Rio, Tokyo
+    - artist: Westernhagen
+      title: Sexy
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53604
+  name: SingStar '80s
+  exe_date: '2005-09-26'
+  version: '2.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Germany
+  songs:
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: Cyndi Lauper
+      title: She Bop
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Europe
+      title: Final Countdown
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Geier Sturzflug
+      title: Bruttosozialprodukt
+    - artist: Hubert Kah
+      title: Sternenhimmel
+    - artist: IXI
+      title: Der Knutschfleck
+    - artist: Joachim Witt
+      title: Goldener Reiter
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Limahl
+      title: The NeverEnding Story
+    - artist: Marietta
+      title: Fire and Ice
+    - artist: Marillion
+      title: Kayleigh
+    - artist: Modern Talking
+      title: Cheri Cheri Lady
+    - artist: Münchener Freiheit
+      title: Ohne Dich (Schlaf' Ich Heut Nacht Nicht Ein)
+    - artist: Nena
+      title: 99 Luftballons
+    - artist: Nino De Angelo
+      title: Jenseits Von Eden
+    - artist: Opus
+      title: Live Is Life
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Trio Rio
+      title: New York, Rio, Tokyo
+    - artist: Westernhagen
+      title: Sexy
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53605
+  name: SingStar '80s
+  exe_date: '2005-10-07'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Italy
+  songs:
+    - artist: Belinda Carlisle
+      title: Heaven Is A Place On Earth
+    - artist: Blondie
+      title: Atomic
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: Donatella Rettore
+      title: Kobra
+    - artist: Duran Duran
+      title: Rio
+    - artist: Europe
+      title: Final Countdown
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Fausto Leali & Anna Oxa
+      title: Ti Lascerò
+    - artist: Giuni Russo
+      title: Un'Estate Al Mare
+    - artist: Grazia Di Michele
+      title: Le Ragazze Di Gauguin
+    - artist: Gruppo Italiano
+      title: Tropicana
+    - artist: Kate Bush
+      title: Running Up That Hill
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Litfiba
+      title: El Diablo
+    - artist: Loredana Bertè
+      title: Non Sono Una Signora
+    - artist: Madonna
+      title: Material Girl
+    - artist: Marcella Bella
+      title: Nell'aria
+    - artist: Pupo
+      title: Su Di Noi
+    - artist: Raf
+      title: Cosa Resterà Degli Anni 80
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Stadio
+      title: Chiedi Chi Erano I Beatles
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Tozzi, Morandi & Ruggeri
+      title: Si Può Dare Di Più
+    - artist: Umberto Balsamo
+      title: Balla
+    - artist: Umberto Tozzi
+      title: Gloria
+    - artist: Vasco Rossi
+      title: Vita Spericolata
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+    - artist: Zucchero
+      title: Donne
+- serial: SCES-53606
+  name: SingStar '80s
+  exe_date: '2005-10-06'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Spain
+  songs:
+    - artist: Alice Cooper
+      title: Poison
+    - artist: Belinda Carlisle
+      title: Heaven Is A Place On Earth
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: The Cure
+      title: Just Like Heaven
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Dolly Parton
+      title: 9 To 5
+    - artist: Duran Duran
+      title: Rio
+    - artist: Erasure
+      title: A Little Respect
+    - artist: Europe
+      title: Final Countdown
+    - artist: Fairground Attraction
+      title: Perfect
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Kate Bush
+      title: Running Up That Hill
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Madness
+      title: Our House
+    - artist: Madonna
+      title: Material Girl
+    - artist: Marillion
+      title: Kayleigh
+    - artist: Nena
+      title: 99 Red Balloons
+    - artist: Pretenders
+      title: Brass In Pocket
+    - artist: Run DMC
+      title: It's Tricky
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Vanilla Ice
+      title: Ice Ice Baby
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53607
+  name: SingStar '80s
+  exe_date: '2005-09-12'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Netherlands
+  songs:
+    - artist: Alice Cooper
+      title: Poison
+    - artist: Benny Neyman
+      title: Vrijgezel
+    - artist: Blondie
+      title: Atomic
+    - artist: Circus Custers
+      title: Verliefd
+    - artist: Clouseau
+      title: Anne
+    - artist: Clouseau
+      title: Daar Gaat Ze
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: De Kast
+      title: Morgen Wordt Het Beter
+    - artist: Dolly Dots
+      title: Do Wah Didy Diddy
+    - artist: Dolly Parton
+      title: 9 To 5
+    - artist: Drukwerk
+      title: Carolien
+    - artist: Erik Mesie
+      title: Zonder Jou
+    - artist: Europe
+      title: Final Countdown
+    - artist: Fairground Attraction
+      title: Perfect
+    - artist: Frank Boeijen
+      title: Kronenburg Park
+    - artist: Hans de Booy
+      title: Alle Vrouwen
+    - artist: Het Goede Doel
+      title: Belgie
+    - artist: Johan Verminnen
+      title: Mooie Dagen
+    - artist: Kadanz
+      title: Intimiteit
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Koos Alberts
+      title: Zijn Het Je Ogen
+    - artist: Madonna
+      title: Material Girl
+    - artist: Meneer Kaktus
+      title: Meneer Kaktus Lied
+    - artist: Rob de Nijs
+      title: Zondag
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tina Turner
+      title: The Best
+    - artist: Vanilla Ice
+      title: Ice Ice Baby
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53607
+  name: SingStar '80s
+  exe_date: '2005-09-27'
+  version: '2.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Netherlands
+  songs:
+    - artist: Alice Cooper
+      title: Poison
+    - artist: Benny Neyman
+      title: Vrijgezel
+    - artist: Blondie
+      title: Atomic
+    - artist: Circus Custers
+      title: Verliefd
+    - artist: Clouseau
+      title: Anne
+    - artist: Clouseau
+      title: Daar Gaat Ze
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: De Kast
+      title: Morgen Wordt Het Beter
+    - artist: Dolly Dots
+      title: Do Wah Didy Diddy
+    - artist: Dolly Parton
+      title: 9 To 5
+    - artist: Drukwerk
+      title: Carolien
+    - artist: Erik Mesie
+      title: Zonder Jou
+    - artist: Europe
+      title: Final Countdown
+    - artist: Fairground Attraction
+      title: Perfect
+    - artist: Frank Boeijen
+      title: Kronenburg Park
+    - artist: Hans de Booy
+      title: Alle Vrouwen
+    - artist: Het Goede Doel
+      title: Belgie
+    - artist: Johan Verminnen
+      title: Mooie Dagen
+    - artist: Kadanz
+      title: Intimiteit
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Koos Alberts
+      title: Zijn Het Je Ogen
+    - artist: Madonna
+      title: Material Girl
+    - artist: Meneer Kaktus
+      title: Meneer Kaktus Lied
+    - artist: Rob de Nijs
+      title: Zondag
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tina Turner
+      title: The Best
+    - artist: Vanilla Ice
+      title: Ice Ice Baby
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53609 # SCES-53608 doesn't exist, potentially a lost release?
+  name: SingStar '80s
+  exe_date: '2005-09-15'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Sweden
+  songs:
+    - artist: Alice Cooper
+      title: Poison
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Chattanooga
+      title: Hallå Hela Pressen
+    - artist: Christer Sandelin
+      title: Det Hon Vill Ha
+    - artist: The Creeps
+      title: Ooh I Like It!
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Di Leva
+      title: Vem Ska Jag Tro På?
+    - artist: Dolly Parton
+      title: 9 To 5
+    - artist: Duran Duran
+      title: Rio
+    - artist: Erasure
+      title: A Little Respect
+    - artist: Europe
+      title: Final Countdown
+    - artist: Factory
+      title: Efter Plugget
+    - artist: Fairground Attraction
+      title: Perfect
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Freestyle
+      title: Fantasi
+    - artist: Janne Lucas
+      title: Växeln Hallå
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Madonna
+      title: Material Girl
+    - artist: Pretenders
+      title: Brass In Pocket
+    - artist: Ratata And Frida
+      title: Så Länge Vi Har Varann
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53609
+  name: SingStar '80s
+  exe_date: '2005-09-29'
+  version: '2.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Sweden
+  songs:
+    - artist: Alice Cooper
+      title: Poison
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Blondie
+      title: Atomic
+    - artist: Chattanooga
+      title: Hallå Hela Pressen
+    - artist: Christer Sandelin
+      title: Det Hon Vill Ha
+    - artist: The Creeps
+      title: Ooh I Like It!
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Di Leva
+      title: Vem Ska Jag Tro På?
+    - artist: Dolly Parton
+      title: 9 To 5
+    - artist: Duran Duran
+      title: Rio
+    - artist: Erasure
+      title: A Little Respect
+    - artist: Europe
+      title: Final Countdown
+    - artist: Factory
+      title: Efter Plugget
+    - artist: Fairground Attraction
+      title: Perfect
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Freestyle
+      title: Fantasi
+    - artist: Janne Lucas
+      title: Växeln Hallå
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Madonna
+      title: Material Girl
+    - artist: Pretenders
+      title: Brass In Pocket
+    - artist: Ratata And Frida
+      title: Så Länge Vi Har Varann
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Tina Turner
+      title: The Best
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+- serial: SCES-53610
+  name: SingStar '80s
+  exe_date: '2005-10-17'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s
+  regions:
+    - Poland
+  songs:
+    - artist: Belinda Carlisle
+      title: Heaven Is A Place On Earth
+    - artist: Blondie
+      title: Atomic
+    - artist: Budka Suflera
+      title: Za Ostatni Grosz
+    - artist: Culture Club
+      title: Karma Chameleon
+    - artist: The Cure
+      title: Just Like Heaven
+    - artist: Duran Duran
+      title: Rio
+    - artist: Erasure
+      title: A Little Respect
+    - artist: Europe
+      title: Final Countdown
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Frankie Goes To Hollywood
+      title: The Power Of Love
+    - artist: Kapitan nemo
+      title: Twoja Lorelei
+    - artist: Katrina And The Waves
+      title: Walking On Sunshine
+    - artist: Klaus Mitffoch
+      title: Jezu jak się cieszę
+    - artist: Kobranocka
+      title: Kocham Cię Jak Irlandię
+    - artist: Lady Pank
+      title: Kryzysowa Narzeczona
+    - artist: Maanam
+      title: Kocham Cię, Kochanie Moje
+    - artist: Madonna
+      title: Material Girl
+    - artist: Majka Jeżowska
+      title: A ja wolę moją mamę
+    - artist: Ostrowska
+      title: Szklana Pogoda
+    - artist: Papa Dance
+      title: Nasz Disneyland
+    - artist: Rudi Schuberth
+      title: Córka Rybaka
+    - artist: Run DMC
+      title: It's Tricky
+    - artist: Seweryn Krajewski
+      title: Baw Mnie
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Tilt
+      title: Runął Już Ostatni Mur
+    - artist: Tina Turner
+      title: The Best
+    - artist: VOX
+      title: Bananowy Song
+    - artist: Vanilla Ice
+      title: Ice Ice Baby
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go
+    - artist: Zbigniew Wodecki
+      title: Chałupy Welcome To
+- serial: SCUS-97622 # PCSX2 reports this as SCUS-97616, which GameFAQs lists as the non-microphone bundled release
+  name: SingStar '80s
+  release_date: '2007-09-18'
+  exe_date: '2007-07-23'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '80s (USA)
+  regions:
+    - USA
+  songs:
+    - artist: Billy Joel
+      title: Uptown Girl
+    - artist: Billy Ocean
+      title: Caribbean Queen (No More Love On The Run)
+    - artist: Blondie
+      title: Heart Of Glass
+    - artist: Culture Club
+      title: Do You Really Want To Hurt Me
+    - artist: Cyndi Lauper
+      title: Time After Time
+    - artist: Dead or Alive
+      title: You Spin Me Round (Like A Record)
+    - artist: Dexy's Midnight Runners
+      title: Come On Eileen
+    - artist: Duran Duran
+      title: Rio
+    - artist: Erasure
+      title: A Little Respect
+    - artist: Europe
+      title: Final Countdown
+    - artist: A Flock Of Seagulls
+      title: I Ran (So Far Away)
+    - artist: Foreigner
+      title: I Want To Know What Love Is
+    - artist: Kim Wilde
+      title: Kids In America
+    - artist: Madness
+      title: Our House
+    - artist: Madonna
+      title: Material Girl
+    - artist: Men At Work
+      title: Who Can It Be Now
+    - artist: Nena
+      title: 99 Red Balloons
+    - artist: Pretenders
+      title: Brass In Pocket
+    - artist: R.E.M.
+      title: Stand
+    - artist: Run DMC
+      title: It's Tricky
+    - artist: Simple Minds
+      title: Don't You Forget About Me
+    - artist: Soft Cell
+      title: Tainted Love
+    - artist: Squeeze
+      title: Tempted
+    - artist: Starship
+      title: We Built This City
+    - artist: Survivor
+      title: Eye Of The Tiger
+    - artist: Tears For Fears
+      title: Everybody Wants To Rule The World
+    - artist: Thompson Twins
+      title: Hold Me Now
+    - artist: Tina Turner
+      title: The Best
+    - artist: Twisted Sister
+      title: We're Not Gonna Take It
+    - artist: Wham!
+      title: Wake Me Up Before You Go-go

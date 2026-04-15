@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55489
+  name: SingStar Mallorca Party
+  release_date: '2009-07-09'
+  exe_date: '2009-06-01'
+  version: '1.00' # There exists a 2.00 disc but I don't have access to it.
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Mallorca Party
+  regions:
+    - Germany
+  songs:
+    - artist: Almklausi
+      title: Ich Vermiss Dich (Wie Die Hölle) - Mallorca-Version
+    - artist: Almklausi
+      title: LoLoLos Geht's
+    - artist: Anna-Maria Zimmermann
+      title: Wer Ist Dieser DJ
+    - artist: Arsenium
+      title: Rumadai
+    - artist: Axel Fischer
+      title: Amsterdam
+    - artist: Chris Marlow
+      title: Santa Maria
+    - artist: Creme 21
+      title: Wann Wird's Mal Wieder Richtig Sommer?
+    - artist: Dieter De
+      title: Erna Kommt
+    - artist: DJ Abschleppdienst
+      title: Party, Palmen, Weiber Und'n Bier (Beach Mix)
+    - artist: DJ Ötzi
+      title: Hey Baby
+    - artist: DJ Ötzi
+      title: Noch In 100.000 Jahren
+    - artist: DJ Ötzi und Hermes House Band
+      title: Live Is Life
+    - artist: Hermes House Band
+      title: Those Were The Days
+    - artist: Jürgen
+      title: Immer Wenn Ich Traurig Bin
+    - artist: Jürgen Drews
+      title: König Von Mallorca
+    - artist: Krümel
+      title: Mädchen Mädchen
+    - artist: Marco Bandero
+      title: Herzfest
+    - artist: Michael Wendler
+      title: Nina
+    - artist: Michael Wendler
+      title: Sie Liebt Den DJ
+    - artist: Mickie Krause
+      title: Orange Trägt Nur Die Müllabfuhr
+    - artist: Nic
+      title: Ich Will Dich Für Immer
+    - artist: Peter Wackel
+      title: Joana
+    - artist: Peter Wackel
+      title: Manchmal Möchte Ich Schon Mit Dir
+    - artist: Right Said Fred
+      title: Stand Up (For The Champions)
+    - artist: Schäfer Heinrich
+      title: Das Schäferlied
+    - artist: Stefan Peters
+      title: Schwarze Natascha
+    - artist: Strandgeler
+      title: Hände Hoch
+    - artist: Tim Toupet
+      title: Ich bin Ein Döner
+    - artist: Tim Toupet
+      title: So A Schöner Tag (Der Flieger)
+    - artist: Zascha
+      title: Seit Mehr Als 1000 Jahren (Herz, Schmerz Und Dies Und Das)

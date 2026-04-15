@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55181
+  name: SingStar Italian Party 2
+  release_date: '2008-11'
+  exe_date: '2008-09-25'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Italian Party 2
+  regions:
+    - Italy
+  songs:
+    - artist: Articolo 31
+      title: Tranqui Funky
+    - artist: Biagio Antonacci
+      title: Sognami
+    - artist: Francesco Baccini e Ladri Di Biciclette
+      title: Sotto Questo Sole
+    - artist: Gianluca Grignani
+      title: La Mia Storia Tra Le Dita
+    - artist: Gigi D'Alessio
+      title: Mon Amour
+    - artist: Irene Grandi
+      title: Sono Come Tu Mi Vuoi
+    - artist: Jovanotti
+      title: L'Ombelico Del Mondo
+    - artist: Jovanotti
+      title: Un Raggio Di Sole Per Te
+    - artist: Laura Pausini
+      title: E Ritorno Da Te
+    - artist: Lu Colombo
+      title: Maracaibo
+    - artist: Luciano Ligabue
+      title: Certe Notti
+    - artist: Luciano Ligabue
+      title: Non È Tempo Per Noi
+    - artist: Max Gazzè
+      title: L'Amore Pensato
+    - artist: Max Gazzè
+      title: L'Uomo Più Furbo
+    - artist: Neffa
+      title: Cambierà
+    - artist: Povia
+      title: I Bambini Fanno Oh
+    - artist: Rino Gaetano
+      title: Gianna
+    - artist: Syria
+      title: Se T'Amo O No
+    - artist: Tiziano Ferro
+      title: E Fuori È Buio
+    - artist: Vasco Rossi
+      title: Una Canzone Per Te

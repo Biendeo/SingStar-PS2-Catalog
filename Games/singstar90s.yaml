@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54599
+  name: SingStar '90s
+  release_date: '2007-08-03'
+  exe_date: '2007-05-31'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar '90s
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: All Saints
+      title: Never Ever
+    - artist: Aqua
+      title: Barbie Girl
+    - artist: B-52's
+      title: Love Shack
+    - artist: Barenaked Ladies
+      title: One Week
+    - artist: Billy Ray Cyrus
+      title: Achy Breaky Heart
+    - artist: The Cardigans
+      title: Lovefool
+    - artist: The Cranberries
+      title: Zombie
+    - artist: Crash Test Dummies
+      title: MMM MMM MMM MMM
+    - artist: The Cure
+      title: Friday I'm In Love
+    - artist: Divinyls
+      title: I Touch Myself
+    - artist: EMF
+      title: Unbelievable
+    - artist: Gin Blossoms
+      title: Hey Jealousy
+    - artist: Lisa Loeb
+      title: Stay (I Missed You)
+    - artist: M-People
+      title: Movin' On Up
+    - artist: MC Hammer
+      title: U Can't Touch This
+    - artist: Meredith Brooks
+      title: Bitch
+    - artist: Natalie Imbruglia
+      title: Torn
+    - artist: New Kids On The Block
+      title: Step By Step
+    - artist: Nick Cave & The Bad Seeds and Kylie Minogue
+      title: Where The Wild Roses Grow
+    - artist: Poison
+      title: Unskinny Bop
+    - artist: R.E.M.
+      title: Everybody Hurts
+    - artist: Radiohead
+      title: Creep
+    - artist: Roachford
+      title: Only To Be With You
+    - artist: Savage Garden
+      title: I Want You
+    - artist: Seal
+      title: Kiss From A Rose
+    - artist: Sir Mix A Lot
+      title: Baby Got Back
+    - artist: Spice Girls
+      title: Wannabe
+    - artist: Spin Doctors
+      title: Two Princes
+    - artist: Technotronic feat. Felly
+      title: Pump Up The Jam
+    - artist: Wet Wet Wet
+      title: Love Is All Around
+- serial: SCES-54909
+  name: SingStar '90s
+  exe_date: '2007-07-24'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar '90s
+  regions:
+    - Spain
+  songs:
+    - artist: All Saints
+      title: Never Ever
+    - artist: Aqua
+      title: Barbie Girl
+    - artist: B-52's
+      title: Love Shack
+    - artist: Barenaked Ladies
+      title: One Week
+    - artist: Billy Ray Cyrus
+      title: Achy Breaky Heart
+    - artist: The Cardigans
+      title: Lovefool
+    - artist: The Cranberries
+      title: Zombie
+    - artist: Crash Test Dummies
+      title: MMM MMM MMM MMM
+    - artist: The Cure
+      title: Friday I'm In Love
+    - artist: Divinyls
+      title: I Touch Myself
+    - artist: EMF
+      title: Unbelievable
+    - artist: Gin Blossoms
+      title: Hey Jealousy
+    - artist: Lisa Loeb
+      title: Stay (I Missed You)
+    - artist: M-People
+      title: Movin' On Up
+    - artist: MC Hammer
+      title: U Can't Touch This
+    - artist: Meredith Brooks
+      title: Bitch
+    - artist: Natalie Imbruglia
+      title: Torn
+    - artist: New Kids On The Block
+      title: Step By Step
+    - artist: Nick Cave & The Bad Seeds and Kylie Minogue
+      title: Where The Wild Roses Grow
+    - artist: Poison
+      title: Unskinny Bop
+    - artist: R.E.M.
+      title: Everybody Hurts
+    - artist: Radiohead
+      title: Creep
+    - artist: Roachford
+      title: Only To Be With You
+    - artist: Savage Garden
+      title: I Want You
+    - artist: Seal
+      title: Kiss From A Rose
+    - artist: Sir Mix A Lot
+      title: Baby Got Back
+    - artist: Spice Girls
+      title: Wannabe
+    - artist: Spin Doctors
+      title: Two Princes
+    - artist: Technotronic feat. Felly
+      title: Pump Up The Jam
+    - artist: Wet Wet Wet
+      title: Love Is All Around
+- serial: SCUS-97626
+  name: SingStar '90s
+  release_date: '2008-03-18'
+  exe_date: '2008-01-14'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar '90s (USA)
+  regions:
+    - USA
+  songs:
+    - artist: Arrested Development
+      title: Tennessee
+    - artist: Boyz II Men
+      title: Motownphilly
+    - artist: Chumbawamba
+      title: Tubthumping
+    - artist: Color Me Badd
+      title: I Wanna Sex You Up
+    - artist: The Cranberries
+      title: Zombie
+    - artist: Divinyls
+      title: I Touch Myself
+    - artist: En Vogue
+      title: Free Your Mind
+    - artist: Extreme
+      title: More Than Words
+    - artist: Gin Blossoms
+      title: Hey Jealousy
+    - artist: Hootie And The Blowfish
+      title: Only Wanna Be With You
+    - artist: Jesus Jones
+      title: Right Here, Right Now
+    - artist: Len
+      title: Steal My Sunshine
+    - artist: MC Hammer
+      title: U Can't Touch This
+    - artist: Natalie Imbruglia
+      title: Torn
+    - artist: New Kids On The Block
+      title: Step By Step
+    - artist: Nirvana
+      title: Lithium
+    - artist: Paula Abdul
+      title: Opposites Attract
+    - artist: Poison
+      title: Unskinny Bop
+    - artist: R.E.M.
+      title: Everybody Hurts
+    - artist: Santana feat. Rob Thomas
+      title: Smooth
+    - artist: Savage Garden
+      title: I Want You
+    - artist: Seal
+      title: Kiss From A Rose
+    - artist: Sir Mix A Lot
+      title: Baby Got Back
+    - artist: Sixpence None The Richer
+      title: Kiss Me
+    - artist: Soundgarden
+      title: Black Hole Sun
+    - artist: Spin Doctors
+      title: Two Princes
+    - artist: Stone Temple Pilots
+      title: Plush
+    - artist: Technotronic feat. Felly
+      title: Pump Up The Jam
+    - artist: Vanilla Ice
+      title: Ice Ice Baby
+    - artist: Wilson Phillips
+      title: Hold On

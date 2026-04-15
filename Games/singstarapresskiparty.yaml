@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54601
+  name: SingStar Après-Ski Party
+  release_date: '2007-11-06'
+  exe_date: '2007-08-03'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Après-Ski Party
+  regions:
+    - Germany
+  songs:
+    - artist: Banaroo
+      title: Dubi Dam Dam
+    - artist: Bellamy Brothers
+      title: Let Your Love Flow
+    - artist: DJ Bobo
+      title: Chihuahua 2002
+    - artist: DJ Ötzi & Nik P.
+      title: Ein Stern (Der Deinen Namen Trägt)
+    - artist: E.A.V. (Erste Allgemeine Verunsicherung)
+      title: Ding Dong
+    - artist: Fritz & The Downhill Gang
+      title: Genie Auf Die Ski
+    - artist: Guildo Horn & Die Orthopädischen Strümpfe
+      title: Guildo Hat Euch Lieb
+    - artist: Hermes House Band
+      title: Country Roads
+    - artist: Höhner.
+      title: Viva Colonia (Da Simmer Dabei, Dat Is Prima!)
+    - artist: Höhner.
+      title: Wenn Nicht Jetzt, Wann Dann (Weltmeister Version)?
+    - artist: Jumpy & Mungo Jerry
+      title: In Der Winterzeit
+    - artist: K 2
+      title: Der Berg Ruft
+    - artist: Krümel
+      title: Zieh Dich Aus Wir Müssen Reden
+    - artist: Lollies
+      title: Wenn Du Denkst Du Denkst...
+    - artist: Mickie Krause
+      title: Finger Im Po Mexiko
+    - artist: Meckie Krause
+      title: Laudato Si
+    - artist: Nena
+      title: Irgendwie, Irgendwo, Irgendwann
+    - artist: Olaf Henning
+      title: Cowboy Und Indianer
+    - artist: Oliver Pocher
+      title: Schwarz Und Weiss
+    - artist: PS Alex
+      title: Eine Frau Die Mich Nach Hause Trägt
+    - artist: Peter Wackel
+      title: Wadioo
+    - artist: Peter Wackel
+      title: Ü 30
+    - artist: Rabaue
+      title: Was Kann Ich Denn Dafür ... (Dass Ich Schön Bin)
+    - artist: De Randfichten
+      title: Lebt Denn Dr Alte Holzmichl Noch...?
+    - artist: Rednex
+      title: Cotton Eye Joe
+    - artist: Die Rheinländer
+      title: Wir Alle Wollen Immer Nur Das Eine
+    - artist: Right Said Fred
+      title: You're My Mate
+    - artist: Rühmann's (Sch)erben
+      title: Ein Freund, Ein Guter Freund
+    - artist: Wolfgang Petry
+      title: Wahnsinn
+    - artist: Yoomiii
+      title: A Kiss Is All I Miss

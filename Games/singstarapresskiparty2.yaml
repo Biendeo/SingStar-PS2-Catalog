@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55641
+  name: SingStar Après-Ski Party 2
+  release_date: '2010-12-03'
+  exe_date: '2010-10-25'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Après-Ski Party 2
+  regions:
+    - Germany
+  songs:
+    - artist: Agnes
+      title: Release Me
+    - artist: Alexandra Burke Feat. Pitbull
+      title: All Night Long
+    - artist: Andreas Martin
+      title: Ich Fang Dir Den Mond
+    - artist: Anna-Maria Zimmermann
+      title: 1000 Träume Weit
+    - artist: Anna-Maria Zimmermann
+      title: Frei Sein
+    - artist: Chubby Checker
+      title: Let's Twist Again
+    - artist: Culcha Candela
+      title: Eiskalt
+    - artist: Daniela Katzenberger
+      title: Nothing's Gonna Stop Me Now
+    - artist: Diana Sorbello
+      title: Mamma Maria
+    - artist: Die Atzen Frauenarzt & Manny Marc
+      title: Atzin
+    - artist: DJ Ötzi
+      title: Der Anton Aus Tirol
+    - artist: Domstürmer
+      title: Oberaffengeil
+    - artist: Frauenarzt & Manny Marc feat. Alexander Marcus
+      title: Florida Lady
+    - artist: Gossip
+      title: Heavy Cross
+    - artist: Hermes House Band
+      title: I Will Survive
+    - artist: Höhner
+      title: Schenk Mir Dein Herz
+    - artist: Jäger DJ Alex
+      title: So Schön Ist Es Nur Beim Apres Ski
+    - artist: Jörg Und Dragan
+      title: Superhupen
+    - artist: Jürgen Drews
+      title: Ich bau dir ein Schloss
+    - artist: Lady Gaga
+      title: Bad Romance
+    - artist: Libero5
+      title: Der Ganze Bus Muss Pipi
+    - artist: Medina
+      title: You and I
+    - artist: Mickie Krause
+      title: Himbeereis Zum Frühstück
+    - artist: Mike Der Bademeister
+      title: Eskimo (Der Brrr-Song)
+    - artist: Nik P.
+      title: Der Mann Im Mond
+    - artist: Peter Wackel
+      title: Es Gibt Nur Ein Gas - Vollgas
+    - artist: Tim Toupet
+      title: Bobfahrerlied
+    - artist: Tim Toupet
+      title: Ein Diamant (Tim Toupet Partyfox-Mix)
+    - artist: Tom Kruse
+      title: Wunder Gibt Es Immer Wieder
+    - artist: Wanda Jackson
+      title: Let's Have A Party

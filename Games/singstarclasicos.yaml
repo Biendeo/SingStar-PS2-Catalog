@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55182
+  name: SingStar Clásicos
+  exe_date: '2008-10-27'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Clásicos
+  regions:
+    - Spain
+  songs:
+    - artist: Al Bano y Romina Power
+      title: Felicidad
+    - artist: Ana Belén y Víctor Manuel
+      title: La Puerta De Alcalá
+    - artist: Baccara
+      title: Sorry, I'm A Lady
+    - artist: Los Bravos
+      title: Black Is Black
+    - artist: Cecilia
+      title: Dama Dama
+    - artist: Los Chunguitos
+      title: ¡Ay! Que Dolor
+    - artist: Danny Daniel
+      title: Por El Amor De Una Mujer
+    - artist: Dúo Dinámico
+      title: Quisiera Ser
+    - artist: El Fary
+      title: El Toro Guapo
+    - artist: Francisco
+      title: Latino
+    - artist: Fórmula V
+      title: Cuéntame
+    - artist: Fórmula V
+      title: Eva María
+    - artist: Isabel Pantoja
+      title: Marinero De Luces
+    - artist: Jeanette
+      title: Soy Rebelde
+    - artist: Jose Luis Perales
+      title: Un Velero Llamado Libertad
+    - artist: Karina
+      title: El Baúl De Los Recuerdos
+    - artist: Karina
+      title: Las Flechas De Amor
+    - artist: Lola Flores
+      title: Pena, Penita, Pena
+    - artist: Manolo Escobar
+      title: Mi Carro
+    - artist: Massiel
+      title: La, La, La
+    - artist: Miguel Ríos
+      title: Santa Lucía
+    - artist: Mocedades
+      title: Eres Tú
+    - artist: Módulos
+      title: Todo Tiene Su Fin
+    - artist: Nino Bravo
+      title: Te Quiero, Te Quiero
+    - artist: Paloma San Basilio
+      title: Juntos
+    - artist: Los Payos
+      title: María Isabel
+    - artist: Pimpinella
+      title: Olvídame Y Pega La Vuelta
+    - artist: Raffaella Carrá
+      title: Que Dolor
+    - artist: Rocío Dúrcal
+      title: Me Gustas Mucho
+    - artist: Rocío Jurado
+      title: Como Una Ola

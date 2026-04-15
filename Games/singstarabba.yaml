@@ -1,0 +1,305 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55435
+  name: SingStar ABBA
+  release_date: '2008-11-14'
+  exe_date: '2008-10-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar ABBA
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: ABBA
+      title: Chiquitita
+    - artist: ABBA
+      title: Dancing Queen
+    - artist: ABBA
+      title: Does Your Mother Know
+    - artist: ABBA
+      title: Fernando
+    - artist: ABBA
+      title: Gimme! Gimme! Gimme! (A Man After Midnight)
+    - artist: ABBA
+      title: I Do, I Do, I Do, I Do, I Do
+    - artist: ABBA
+      title: Knowing Me, Knowing You
+    - artist: ABBA
+      title: Mamma Mia
+    - artist: ABBA
+      title: Money, Money, Money
+    - artist: ABBA
+      title: One Of Us
+    - artist: ABBA
+      title: Ring Ring
+    - artist: ABBA
+      title: SOS
+    - artist: ABBA
+      title: Summer Night City
+    - artist: ABBA
+      title: Super Trouper
+    - artist: ABBA
+      title: Take A Chance On Me
+    - artist: ABBA
+      title: Thank You For The Music
+    - artist: ABBA
+      title: The Name Of The Game
+    - artist: ABBA
+      title: The Winner Takes It All
+    - artist: ABBA
+      title: Voulez-Vous
+    - artist: ABBA
+      title: Waterloo
+- serial: SCES-55436
+  name: SingStar ABBA
+  exe_date: '2008-10-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar ABBA
+  regions:
+    - France
+  songs:
+    - artist: ABBA
+      title: Chiquitita
+    - artist: ABBA
+      title: Dancing Queen
+    - artist: ABBA
+      title: Does Your Mother Know
+    - artist: ABBA
+      title: Fernando
+    - artist: ABBA
+      title: Gimme! Gimme! Gimme! (A Man After Midnight)
+    - artist: ABBA
+      title: I Do, I Do, I Do, I Do, I Do
+    - artist: ABBA
+      title: Knowing Me, Knowing You
+    - artist: ABBA
+      title: Mamma Mia
+    - artist: ABBA
+      title: Money, Money, Money
+    - artist: ABBA
+      title: One Of Us
+    - artist: ABBA
+      title: Ring Ring
+    - artist: ABBA
+      title: SOS
+    - artist: ABBA
+      title: Summer Night City
+    - artist: ABBA
+      title: Super Trouper
+    - artist: ABBA
+      title: Take A Chance On Me
+    - artist: ABBA
+      title: Thank You For The Music
+    - artist: ABBA
+      title: The Name Of The Game
+    - artist: ABBA
+      title: The Winner Takes It All
+    - artist: ABBA
+      title: Voulez-Vous
+    - artist: ABBA
+      title: Waterloo
+- serial: SCES-55437
+  name: SingStar ABBA
+  exe_date: '2008-10-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar ABBA
+  regions:
+    - Germany
+  songs:
+    - artist: ABBA
+      title: Chiquitita
+    - artist: ABBA
+      title: Dancing Queen
+    - artist: ABBA
+      title: Does Your Mother Know
+    - artist: ABBA
+      title: Fernando
+    - artist: ABBA
+      title: Gimme! Gimme! Gimme! (A Man After Midnight)
+    - artist: ABBA
+      title: I Do, I Do, I Do, I Do, I Do
+    - artist: ABBA
+      title: Knowing Me, Knowing You
+    - artist: ABBA
+      title: Mamma Mia
+    - artist: ABBA
+      title: Money, Money, Money
+    - artist: ABBA
+      title: One Of Us
+    - artist: ABBA
+      title: Ring Ring
+    - artist: ABBA
+      title: SOS
+    - artist: ABBA
+      title: Summer Night City
+    - artist: ABBA
+      title: Super Trouper
+    - artist: ABBA
+      title: Take A Chance On Me
+    - artist: ABBA
+      title: Thank You For The Music
+    - artist: ABBA
+      title: The Name Of The Game
+    - artist: ABBA
+      title: The Winner Takes It All
+    - artist: ABBA
+      title: Voulez-Vous
+    - artist: ABBA
+      title: Waterloo
+- serial: SCES-55439
+  name: SingStar ABBA
+  exe_date: '2008-10-03'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar ABBA
+  regions:
+    - Italy
+  songs:
+    - artist: ABBA
+      title: Chiquitita
+    - artist: ABBA
+      title: Dancing Queen
+    - artist: ABBA
+      title: Does Your Mother Know
+    - artist: ABBA
+      title: Fernando
+    - artist: ABBA
+      title: Gimme! Gimme! Gimme! (A Man After Midnight)
+    - artist: ABBA
+      title: I Do, I Do, I Do, I Do, I Do
+    - artist: ABBA
+      title: Knowing Me, Knowing You
+    - artist: ABBA
+      title: Mamma Mia
+    - artist: ABBA
+      title: Money, Money, Money
+    - artist: ABBA
+      title: One Of Us
+    - artist: ABBA
+      title: Ring Ring
+    - artist: ABBA
+      title: SOS
+    - artist: ABBA
+      title: Summer Night City
+    - artist: ABBA
+      title: Super Trouper
+    - artist: ABBA
+      title: Take A Chance On Me
+    - artist: ABBA
+      title: Thank You For The Music
+    - artist: ABBA
+      title: The Name Of The Game
+    - artist: ABBA
+      title: The Winner Takes It All
+    - artist: ABBA
+      title: Voulez-Vous
+    - artist: ABBA
+      title: Waterloo
+- serial: SCES-55438
+  name: SingStar ABBA
+  exe_date: '2008-10-03'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar ABBA
+  regions:
+    - Spain
+  songs:
+    - artist: ABBA
+      title: Chiquitita
+    - artist: ABBA
+      title: Dancing Queen
+    - artist: ABBA
+      title: Does Your Mother Know
+    - artist: ABBA
+      title: Estoy Soñando
+    - artist: ABBA
+      title: Felicidad
+    - artist: ABBA
+      title: Fernando
+    - artist: ABBA
+      title: Gimme! Gimme! Gimme! (A Man After Midnight)
+    - artist: ABBA
+      title: Knowing Me, Knowing You
+    - artist: ABBA
+      title: Mamma Mia
+    - artist: ABBA
+      title: Money, Money, Money
+    - artist: ABBA
+      title: No Hay A Quien Culpar
+    - artist: ABBA
+      title: Ring Ring
+    - artist: ABBA
+      title: SOS
+    - artist: ABBA
+      title: Summer Night City
+    - artist: ABBA
+      title: Super Trouper
+    - artist: ABBA
+      title: Take A Chance On Me
+    - artist: ABBA
+      title: Thank You For The Music
+    - artist: ABBA
+      title: The Winner Takes It All
+    - artist: ABBA
+      title: Voulez-Vous
+    - artist: ABBA
+      title: Waterloo
+- serial: SCUS-97642
+  name: SingStar ABBA
+  release_date: '2008-12-02'
+  exe_date: '2008-10-09'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar ABBA
+  regions:
+    - USA
+  songs:
+    - artist: ABBA
+      title: Chiquitita
+    - artist: ABBA
+      title: Dancing Queen
+    - artist: ABBA
+      title: Does Your Mother Know
+    - artist: ABBA
+      title: Fernando
+    - artist: ABBA
+      title: Gimme! Gimme! Gimme! (A Man After Midnight)
+    - artist: ABBA
+      title: I Do, I Do, I Do, I Do, I Do
+    - artist: ABBA
+      title: Knowing Me, Knowing You
+    - artist: ABBA
+      title: Mamma Mia
+    - artist: ABBA
+      title: Money, Money, Money
+    - artist: ABBA
+      title: One Of Us
+    - artist: ABBA
+      title: Ring Ring
+    - artist: ABBA
+      title: SOS
+    - artist: ABBA
+      title: Summer Night City
+    - artist: ABBA
+      title: Super Trouper
+    - artist: ABBA
+      title: Take A Chance On Me
+    - artist: ABBA
+      title: Thank You For The Music
+    - artist: ABBA
+      title: The Name Of The Game
+    - artist: ABBA
+      title: The Winner Takes It All
+    - artist: ABBA
+      title: Voulez-Vous
+    - artist: ABBA
+      title: Waterloo

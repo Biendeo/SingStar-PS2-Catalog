@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55158
+  name: SingStar Pop Hits 4
+  release_date: '2008-11-05'
+  exe_date: '2008-09-15'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop Hits 4
+  regions:
+    - France
+  songs:
+    - artist: Alizée
+      title: Mademoiselle Juliette
+    - artist: Amel Bent
+      title: Tu n'es plus là
+    - artist: Anggun
+      title: Etre une femme
+    - artist: Bébé Lilly
+      title: Les cowboys
+    - artist: Christophe Maé
+      title: Belle demoiselle
+    - artist: Christophe Willem
+      title: Jacques a dit
+    - artist: Céline Dion et Garou
+      title: Sous le vent
+    - artist: Frédéric Lerner
+      title: On partira
+    - artist: Kyo
+      title: Je saigne encore
+    - artist: Leslie
+      title: Mise au point
+    - artist: Little
+      title: Je veux des violons
+    - artist: Lorie
+      title: Play
+    - artist: Luke
+      title: La sentinelle
+    - artist: Lââm
+      title: Pour être libre
+    - artist: Mademoiselle K
+      title: Ca me vexe
+    - artist: Mattafix
+      title: Things have changed
+    - artist: Soha
+      title: Tourbillon
+    - artist: Soprano - Blacko
+      title: Ferme les yeux et imagine toi
+    - artist: Tina Arena
+      title: Entends tu le monde ?
+    - artist: Viky
+      title: Viky le petit dauphin

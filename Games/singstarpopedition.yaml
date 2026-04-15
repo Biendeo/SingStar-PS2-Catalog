@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55527
+  name: SingStar Pop 2009 # This also has P!nk "So What"
+  exe_date: '2009-03-09'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop Edition # This is a PS3 title only in Europe but it's interesting they back-ported regional releases to the PS2.
+  regions:
+    - Spain
+  songs:
+    - artist: Amaia Montero
+      title: Quiero Ser
+    - artist: Amaral
+      title: Te Necesito
+    - artist: Amy Winehouse
+      title: Rehab
+    - artist: Angy
+      title: Sola En El Silencio
+    - artist: Beatriz Luengo
+      title: Pretendo Hablarte
+    - artist: Bon Jovi
+      title: Livin' On A Prayer
+    - artist: Bunbury
+      title: Hay Muy Poca Gente
+    - artist: Calle París
+      title: Te Esperaré
+    - artist: Celtas Cortos
+      title: Retales De Una Vida
+    - artist: Despistaos
+      title: Física o Química
+    - artist: El Arrebato
+      title: Dame Cariño
+    - artist: El Canto Del Loco
+      title: Peter Pan
+    - artist: Estopa
+      title: La Raja De Tu Falda
+    - artist: Fito & Fitipaldis
+      title: Siempre Estoy Soñando
+    - artist: La Fuga
+      title: Malos Pensamientos
+    - artist: Iguana Tango con Belén Arjona
+      title: Te Perdí
+    - artist: The Killers
+      title: Human
+    - artist: Manuel Carrasco
+      title: Sígueme
+    - artist: Merche
+      title: Ya No Me Digas Lo Siento
+    - artist: Nena Daconte
+      title: Tenía Tanto Que Darte
+    - artist: La Oreja de Van Gogh
+      title: El Último Vals
+    - artist: Los Piratas
+      title: Años 80
+    - artist: Robbie Williams
+      title: Angels
+    - artist: Rosario
+      title: No Dudaría
+    - artist: The Script
+      title: The Man Who Can't Be Moved
+    - artist: Los Sencillos
+      title: Bonito Es
+    - artist: Sidecars
+      title: Muy Bien
+    - artist: Sin Rumbo
+      title: Seré Feliz
+    - artist: Señor Trepador
+      title: Lo Que Quiero, Lo Que Soy
+    - artist: Taxi
+      title: Quiero Un Camino

@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54128
+  name: SingStar Deutsch Rock-Pop
+  release_date: '2006-09-12'
+  exe_date: '2006-06-30'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Deutsch Rock-Pop
+  regions:
+    - Germany
+  songs:
+    - artist: 2raumwohnung # Stylised as 2Raumwohnung
+      title: Wir Trafen Uns In Einem Garten
+    - artist: Annett Louisan
+      title: Das Gefühl
+    - artist: Ayman
+      title: Mein Stern
+    - artist: Buddy
+      title: Ab In Den Süden 2004
+    - artist: Christina Stürmer
+      title: Immer An Euch Geglaubt
+    - artist: Clueso
+      title: Kein Bock Zu Gehn
+    - artist: Echt
+      title: Weinst Du
+    - artist: Die Familie
+      title: Und Tschüss
+    - artist: Fraziska
+      title: Schau Mir Ins Gesicht
+    - artist: Glashaus
+      title: Haltet Die Welt An
+    - artist: Halogenpoeten
+      title: Die Ersten
+    - artist: Hund Am Strand
+      title: Jungen Mädchen
+    - artist: Ich + Ich
+      title: Du Erinnerst Mich An Liebe
+    - artist: Juli
+      title: Geilge Zeit
+    - artist: Juli
+      title: Regen Und Meer
+    - artist: Laith Al-Deen
+      title: Leb Den Tag
+    - artist: Luka Neuser
+      title: Zeit Für Helden
+    - artist: Maya Saban + Cosmo Klein
+      title: Das Alles Ändert Nichts Daran
+    - artist: Ohrbooten
+      title: An Alle Ladies
+    - artist: Olesoul
+      title: Was Kostet Die Welt
+    - artist: Revolverheld
+      title: Freunde Bleiben
+    - artist: Rosenstolz
+      title: Ich Bin Ich (Wir Sind Wir)
+    - artist: Söhne Mannheims
+      title: Und Wenn Ein Lied
+    - artist: Tokio Hotel
+      title: Durch Den Monsun
+    - artist: Die Toten Hosen
+      title: Alles aus Liebe
+    - artist: Die Toten Hosen
+      title: Hier Kommt Alex (Unplugged)
+    - artist: Wir Sind Helden
+      title: Nur Ein Wort
+    - artist: Wir Sind Helden
+      title: Von Hier An Blind
+    - artist: Xavier Naidoo
+      title: Dieser Weg
+    - artist: Yvonne Catterfeld
+      title: Sag Mir - Was Meinst Du?

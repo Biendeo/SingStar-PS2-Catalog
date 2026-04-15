@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54131
+  name: SingStar Anthems
+  release_date: '2006-07-27'
+  exe_date: '2006-06-08'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Anthems
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Bananarama
+      title: I Heard A Rumour
+    - artist: Bonnie Tyler
+      title: Total Eclipse Of The Heart
+    - artist: Bucks Fizz
+      title: Making Your Mind Up
+    - artist: Candi Saton
+      title: Young Hearts Run Free
+    - artist: Charlene
+      title: I've Never Been To Me
+    - artist: Charlotte Church
+      title: Crazy Chick
+    - artist: Cher
+      title: If I Could Turn Back Time
+    - artist: Dead or Alive
+      title: You Spin Me Round (Like A Record)
+    - artist: Girls Aloud
+      title: Biology
+    - artist: Gloria Gaynor
+      title: I Will Survive
+    - artist: Kim Wilde
+      title: Kids In America
+    - artist: LeAnn Rimes
+      title: Can't Fight The Moonlight
+    - artist: Pussycat Dolls
+      title: Don't Cha
+    - artist: Queen
+      title: Radio Ga Ga
+    - artist: Scissor Sisters
+      title: Laura
+    - artist: Steps
+      title: Deeper Shade Of Blue
+    - artist: Take That Featuring Lulu
+      title: Relight My Fire
+    - artist: Ultra Naté
+      title: Free
+    - artist: The Weather Girls
+      title: It's Raining Men
+    - artist: Whitney Houston
+      title: I Wanna Dance With Somebody

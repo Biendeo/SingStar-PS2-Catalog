@@ -1,0 +1,255 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55453
+  name: SingStar Queen
+  release_date: '2009-03-20'
+  exe_date: '2009-01-06'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Queen
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Queen
+      title: Another One Bites The Dust
+    - artist: Queen
+      title: Bicycle Race
+    - artist: Queen
+      title: Bohemian Rhapsody
+    - artist: Queen
+      title: Breakthru
+    - artist: Queen
+      title: Crazy Little Thing Called Love
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queen
+      title: Fat Bottomed Girls
+    - artist: Queen
+      title: I Want It All
+    - artist: Queen
+      title: I Want To Break Free
+    - artist: Queen
+      title: Innuendo
+    - artist: Queen
+      title: One Vision
+    - artist: Queen
+      title: Play The Game
+    - artist: Queen
+      title: Somebody To Love
+    - artist: Queen
+      title: These Are The Days Of Our Lives
+    - artist: Queen
+      title: Tie Your Mother Down
+    - artist: Queen
+      title: Under Pressure
+    - artist: Queen
+      title: We Are The Champions
+    - artist: Queen
+      title: We Will Rock You
+    - artist: Queen
+      title: Who Wants To Live Forever
+    - artist: Queen
+      title: You're My Best Friend
+- serial: SCES-55454
+  name: SingStar Queen
+  exe_date: '2009-01-06'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Queen
+  regions:
+    - Germany
+  songs:
+    - artist: Queen
+      title: Another One Bites The Dust
+    - artist: Queen
+      title: Bicycle Race
+    - artist: Queen
+      title: Bohemian Rhapsody
+    - artist: Queen
+      title: Breakthru
+    - artist: Queen
+      title: Crazy Little Thing Called Love
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queen
+      title: Fat Bottomed Girls
+    - artist: Queen
+      title: I Want It All
+    - artist: Queen
+      title: I Want To Break Free
+    - artist: Queen
+      title: Innuendo
+    - artist: Queen
+      title: One Vision
+    - artist: Queen
+      title: Play The Game
+    - artist: Queen
+      title: Somebody To Love
+    - artist: Queen
+      title: These Are The Days Of Our Lives
+    - artist: Queen
+      title: Tie Your Mother Down
+    - artist: Queen
+      title: Under Pressure
+    - artist: Queen
+      title: We Are The Champions
+    - artist: Queen
+      title: We Will Rock You
+    - artist: Queen
+      title: Who Wants To Live Forever
+    - artist: Queen
+      title: You're My Best Friend
+- serial: SCES-55455
+  name: SingStar Queen
+  exe_date: '2009-01-06'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Queen
+  regions:
+    - Spain
+  songs:
+    - artist: Queen
+      title: Another One Bites The Dust
+    - artist: Queen
+      title: Bicycle Race
+    - artist: Queen
+      title: Bohemian Rhapsody
+    - artist: Queen
+      title: Breakthru
+    - artist: Queen
+      title: Crazy Little Thing Called Love
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queen
+      title: Fat Bottomed Girls
+    - artist: Queen
+      title: I Want It All
+    - artist: Queen
+      title: I Want To Break Free
+    - artist: Queen
+      title: Innuendo
+    - artist: Queen
+      title: One Vision
+    - artist: Queen
+      title: Play The Game
+    - artist: Queen
+      title: Somebody To Love
+    - artist: Queen
+      title: These Are The Days Of Our Lives
+    - artist: Queen
+      title: Tie Your Mother Down
+    - artist: Queen
+      title: Under Pressure
+    - artist: Queen
+      title: We Are The Champions
+    - artist: Queen
+      title: We Will Rock You
+    - artist: Queen
+      title: Who Wants To Live Forever
+    - artist: Queen
+      title: You're My Best Friend
+- serial: SCES-55485
+  name: SingStar Queen
+  exe_date: '2009-01-06'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Queen
+  regions:
+    - Italy
+  songs:
+    - artist: Queen
+      title: Another One Bites The Dust
+    - artist: Queen
+      title: Bicycle Race
+    - artist: Queen
+      title: Bohemian Rhapsody
+    - artist: Queen
+      title: Breakthru
+    - artist: Queen
+      title: Crazy Little Thing Called Love
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queen
+      title: Fat Bottomed Girls
+    - artist: Queen
+      title: I Want It All
+    - artist: Queen
+      title: I Want To Break Free
+    - artist: Queen
+      title: Innuendo
+    - artist: Queen
+      title: One Vision
+    - artist: Queen
+      title: Play The Game
+    - artist: Queen
+      title: Somebody To Love
+    - artist: Queen
+      title: These Are The Days Of Our Lives
+    - artist: Queen
+      title: Tie Your Mother Down
+    - artist: Queen
+      title: Under Pressure
+    - artist: Queen
+      title: We Are The Champions
+    - artist: Queen
+      title: We Will Rock You
+    - artist: Queen
+      title: Who Wants To Live Forever
+    - artist: Queen
+      title: You're My Best Friend
+- serial: SCUS-97643
+  name: SingStar Queen
+  release_date: '2009-08-04'
+  exe_date: '2009-01-06'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Queen
+  regions:
+    - USA
+  songs:
+    - artist: Queen
+      title: Another One Bites The Dust
+    - artist: Queen
+      title: Bohemian Rhapsody
+    - artist: Queen
+      title: Breakthru
+    - artist: Queen
+      title: Crazy Little Thing Called Love
+    - artist: Queen
+      title: Don't Stop Me Now
+    - artist: Queen
+      title: Fat Bottomed Girls
+    - artist: Queen
+      title: I Want It All
+    - artist: Queen
+      title: I Want To Break Free
+    - artist: Queen
+      title: Innuendo
+    - artist: Queen
+      title: One Vision
+    - artist: Queen
+      title: Play The Game
+    - artist: Queen
+      title: Save Me
+    - artist: Queen
+      title: Somebody To Love
+    - artist: Queen
+      title: These Are The Days Of Our Lives
+    - artist: Queen
+      title: Tie Your Mother Down
+    - artist: Queen
+      title: Under Pressure
+    - artist: Queen
+      title: We Are The Champions
+    - artist: Queen
+      title: We Will Rock You
+    - artist: Queen
+      title: Who Wants To Live Forever
+    - artist: Queen
+      title: You're My Best Friend

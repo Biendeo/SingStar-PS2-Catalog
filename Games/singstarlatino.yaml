@@ -1,0 +1,194 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54768
+  name: SingStar Latino
+  release_date: '2007-11-21'
+  exe_date: '2007-10-01'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Latino
+  regions:
+    - Spain
+  songs:
+    - artist: Alejandro Sanz
+      title: Y, ¿si fuera ella?
+    - artist: Aleks Syntek Con Ana Torroja
+      title: Duele el amor
+    - artist: Andrés Calamaro
+      title: Flaca
+    - artist: Andy Y Lucas
+      title: Quiéreme
+    - artist: Café Quijano
+      title: Nada de ná
+    - artist: Carlos Baute
+      title: Mi medicina
+    - artist: Chenoa
+      title: Cuando tú vas
+    - artist: Conchita
+      title: Nada que perder
+    - artist: David Bisbal
+      title: Silencio
+    - artist: El sueño de Morfeo
+      title: Para toda la vida
+    - artist: Enrique Iglesias
+      title: Escapar
+    - artist: Gloria Estefan
+      title: Mi tierra
+    - artist: Jarabe de Palo
+      title: Bonito
+    - artist: Joaquin Sabina
+      title: \'Y Nos Dieron Las Di
+    - artist: Jon Secada
+      title: Otro día más sin verte
+    - artist: Juan Luis Guerra - 440
+      title: Burbujas de amor
+    - artist: Juanes
+      title: Volverte a ver
+    - artist: Julieta Venegas
+      title: Limón y sal
+    - artist: King Africa
+      title: La Bomba
+    - artist: M-Clan # Stylised as "M Clan"
+      title: Miedo
+    - artist: Marcela Morelo
+      title: Corazón Salvaje
+    - artist: Miguel Bosé
+      title: Morenamía
+    - artist: La Mosca Tsé Tsé
+      title: Para no verte más
+    - artist: La Oreja de Van Gogh
+      title: Muñeca de trapo
+    - artist: Orishas
+      title: ¿Qué pasa?
+    - artist: Patricia Manterola
+      title: Que el ritmo no pare
+    - artist: La Quinta Estación
+      title: Tu peor error
+    - artist: Thalía
+      title: Tú y yo
+    - artist: Zucchero
+      title: Baila Morena
+    - artist: Paulina Rubio
+      title: Y yo sigo aquí
+- serial: SCES-54769
+  name: SingStar Latino
+  exe_date: '2007-10-02'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Latino
+  regions:
+    - Portugal
+  songs:
+    - artist: 4 Taste
+      title: Só Tu Podes Alcançar (Hide)
+    - artist: Alejandro Sanz
+      title: Y, ¿si fuera ella?
+    - artist: André Sardet
+      title: Quando Eu Te Falei De Amor
+    - artist: Anjos
+      title: Sei Que Vou Mais Além
+    - artist: D'ZRT
+      title: Verão Azul
+    - artist: Docemania
+      title: Quente, Quente, Quente
+    - artist: EZ Special
+      title: Sei Que Sabes Que Sim
+    - artist: Enrique Iglesias
+      title: Escapar
+    - artist: Entre Aspas
+      title: Uma Pequena Flor
+    - artist: Los Hermanos
+      title: Anna Júlia
+    - artist: Jon Secada
+      title: Otro día más sin verte
+    - artist: João Pedro Pais
+      title: Mentira
+    - artist: Juan Luis Guerra - 440
+      title: Burbujas de amor
+    - artist: King Africa
+      title: La Bomba
+    - artist: Mickael Carreria
+      title: Baila P'ra Mim
+    - artist: Nelly Furtado
+      title: Força
+    - artist: Paulo Gonzo
+      title: Sei-te de Cor
+    - artist: Paulo Praça
+      title: (Diz) A Verdade
+    - artist: Santamaria
+      title: Eu sei, tu és
+    - artist: Skank
+      title: É Uma Partida De Futebol
+- serial: SCUS-94346
+  name: SingStar Latino
+  release_date: '2009-11-19'
+  exe_date: '2009-08-10'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Latino (USA)
+  regions:
+    - USA
+  songs:
+    - artist: Ana Torroja
+      title: Los amantes
+    - artist: Antonio Flores
+      title: No dudaría
+    - artist: Azúcar Moreno
+      title: Sólo Se Vive Una Vez # Stylised as "Sólo se vive una vez"
+    - artist: Camela
+      title: Cuando zarpa el amor
+    - artist: Carlos Baute
+      title: Mi medicina
+    - artist: Chambao
+      title: Pokito a poko
+    - artist: Chenoa
+      title: Cuando tú vas
+    - artist: Conchita
+      title: Nada que perder
+    - artist: Coti
+      title: Antes que ver el sol
+    - artist: David Bisbal
+      title: Ave María
+    - artist: David Bisbal
+      title: Bulería
+    - artist: El Arrebato
+      title: Búscate Un Hombre Que Te Quiera # Stylised as "Búscate un hombre que te quiera"
+    - artist: Guaraná
+      title: Noche En Vela # Stylised as "Noche en vela"
+    - artist: Héroes del Silencio
+      title: Maldito duende
+    - artist: Héroes del Silencio
+      title: Mar adentro
+    - artist: Jon Secada
+      title: Otro día más sin verte
+    - artist: Juan Luis Guerra - 440
+      title: Burbujas de amor
+    - artist: Malú
+      title: Toda
+    - artist: Marcela Morelo
+      title: Corazón salvaje
+    - artist: Marta Sànchez # Stylised as "Marta Sánchez"
+      title: Desesperada
+    - artist: Mecano
+      title: Un Año Más
+    - artist: Natalia Lafourcade
+      title: En El 2000 # Stylised as "En el 2000"
+    - artist: Olé Olé
+      title: No Controles
+    - artist: La Oreja de Van Gogh
+      title: 20 De Enero # Stylised as "20 de enero"
+    - artist: La Oreja de Van Gogh
+      title: Muñeca de trapo
+    - artist: Patricia Manterola
+      title: Que el ritmo no pare
+    - artist: Paulina Rubio
+      title: Y yo sigo aquí
+    - artist: Pereza
+      title: Como lo tienes tú
+    - artist: La Quinta Estación
+      title: Tu peor error
+    - artist: Toreros Muertos
+      title: Mi agüita amarilla

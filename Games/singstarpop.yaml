@@ -1,0 +1,728 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCED-53316
+  name: SingStar - Pop [Demo]
+  exe_date: '2005-02-28'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: true
+  primary_release: SingStar Pop
+  regions:
+    - Europe
+  songs:
+    - artist: The Hives
+      title: Main Offender
+    - artist: Ashlee Simpson
+      title: Pieces Of Me
+    - artist: Keane
+      title: Somewhere Only We Know
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+- serial: SCES-53178
+  name: SingStar - Pop
+  exe_date: '2005-03-31'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - Europe
+  songs:
+    - artist: Annie
+      title: Heartbeat
+    - artist: Ashlee Simpson
+      title: Pieces Of Me
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Black Eyed Peas
+      title: Shut Up
+    - artist: Blink-182
+      title: What's My Age Again?
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: The Dandy Warhols
+      title: Bohemian Like You
+    - artist: Eric B And Rakim
+      title: Paid In Full
+    - artist: Fountains of Wayne
+      title: Stacy's Mom
+    - artist: Girls Aloud
+      title: Love Machine
+    - artist: Good Charlotte
+      title: I Just Wanna Live
+    - artist: The Hives
+      title: Main Offender
+    - artist: Hoobastank
+      title: The Reason
+    - artist: Jamelia
+      title: Stop
+    - artist: Jay Sean featuring The Rishi Rich Project
+      title: Eyes On You
+    - artist: Joss Stone
+      title: Super Duper Love (Are You Diggin' On Me?) Pt. 1
+    - artist: Keane
+      title: Somewhere Only We Know
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Manfred Mann
+      title: Do Wah Diddy Diddy
+    - artist: Marilyn Manson
+      title: Personal Jesus
+    - artist: McFly
+      title: Obviously
+    - artist: Natasha Bedingfield
+      title: These Words
+    - artist: OutKast
+      title: Roses
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Robbie Williams and Kylie Minogue
+      title: Kids
+    - artist: Ronan Keating featuring Yusuf
+      title: Father And Son
+    - artist: Sister Sledge
+      title: We Are Family
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: Tom Jones
+      title: It's Not Unusual
+- serial: SCES-53179
+  name: SingStar - Pop
+  exe_date: '2005-08-04'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - France
+  songs:
+    - artist: Annie
+      title: Heartbeat
+    - artist: Ashlee Simpson
+      title: Pieces Of Me
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Black Eyed Peas
+      title: Shut Up
+    - artist: Blink-182
+      title: What's My Age Again?
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: The Dandy Warhols
+      title: Bohemian Like You
+    - artist: Eric B And Rakim
+      title: Paid In Full
+    - artist: Fountains of Wayne
+      title: Stacy's Mom
+    - artist: Girls Aloud
+      title: Love Machine
+    - artist: The Hives
+      title: Main Offender
+    - artist: Hoobastank
+      title: The Reason
+    - artist: Jamelia
+      title: Stop
+    - artist: Jay Sean featuring The Rishi Rich Project
+      title: Eyes On You
+    - artist: Joss Stone
+      title: Super Duper Love (Are You Diggin' On Me?) Pt. 1
+    - artist: Keane
+      title: Somewhere Only We Know
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Manfred Mann
+      title: Do Wah Diddy Diddy
+    - artist: Marilyn Manson
+      title: Personal Jesus
+    - artist: McFly
+      title: Obviously
+    - artist: Natasha Bedingfield
+      title: These Words
+    - artist: OutKast
+      title: Roses
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Robbie Williams and Kylie Minogue
+      title: Kids
+    - artist: Ronan Keating featuring Yusuf
+      title: Father And Son
+    - artist: Sister Sledge
+      title: We Are Family
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: Tom Jones
+      title: It's Not Unusual
+    - artist: Good Charlotte # Kinda weird it's at the bottom but it's the same song as the Europe release
+      title: I Just Wanna Live
+- serial: SCES-53180
+  name: SingStar - The Dome
+  release_date: '2005-06-01'
+  exe_date: '2005-04-07'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - Germany
+  songs:
+    - artist: Annett Louisan
+      title: Das Spiel
+    - artist: Ashlee Simpson
+      title: Pieces Of Me
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Black Eyed Peas
+      title: Shut Up
+    - artist: Blink-182
+      title: What's My Age Again?
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: The Dandy Warhols
+      title: Bohemian Like You
+    - artist: Die Fantastischen Vier
+      title: Geboren
+    - artist: Good Charlotte
+      title: I Just Wanna Live
+    - artist: Hoobastank
+      title: The Reason
+    - artist: Jamelia
+      title: Stop
+    - artist: Joss Stone
+      title: Super Duper Love (Are You Diggin' On Me?) Pt. 1
+    - artist: Keane
+      title: Somewhere Only We Know
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Laith Al-Deen
+      title: Alles An Dir
+    - artist: McFly
+      title: Obviously
+    - artist: Manfred Mann
+      title: Do Wah Diddy Diddy
+    - artist: Martin Kesici
+      title: Angel Of Berlin
+    - artist: Natasha Bedingfield
+      title: These Words
+    - artist: OutKast
+      title: Roses
+    - artist: Pur
+      title: Abenteuerland
+    - artist: Reamonn
+      title: Supergirl
+    - artist: Robbie Williams and Kylie Minogue
+      title: Kids
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Ronan Keating featuring Yusuf
+      title: Father And Son
+    - artist: Rosenstolz
+      title: Willkommen
+    - artist: Sister Sledge
+      title: We Are Family
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: Tom Jones
+      title: It's Not Unusual
+- serial: SCES-53181
+  name: SingStar - Radio 105
+  release_date: '2005-05-13'
+  exe_date: '2005-05-12'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - Italy
+  songs:
+    - artist: Aeroplanitaliani
+      title: Canzone D'Amore
+    - artist: Afterhours
+      title: Non È Per Sempre
+    - artist: Alex Britti
+      title: Oggi Sono Io
+    - artist: Alexia
+      title: Da Grande
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Biagio Antonacci
+      title: Convivendo
+    - artist: Black Eyed Peas
+      title: Shut Up
+    - artist: Blink-182
+      title: What's My Age Again?
+    - artist: The Clash
+      title: Bohemian Like You
+    - artist: La Differenza
+      title: Che Farò
+    - artist: Elisa
+      title: Luce
+    - artist: Francesco Renga
+      title: Meravigliosa
+    - artist: Good Charlotte
+      title: I Just Wanna Live
+    - artist: Hoobastank
+      title: The Reason
+    - artist: Joss Stone
+      title: Super Duper Love (Are You Diggin' On Me?) Pt. 1
+    - artist: Keane
+      title: Somewhere Only We Know
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Neffa
+      title: Le Ore Piccole
+    - artist: Negrita
+      title: Magnolia
+    - artist: OutKast
+      title: Roses
+    - artist: Paola & Chiara
+      title: A Modo Mio
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Robbie Williams and Kylie Minogue
+      title: Kids
+    - artist: Ronan Keating featuring Yusuf
+      title: Father And Son
+    - artist: Subsonica
+      title: Tutti I Miei Sbagli
+    - artist: Tiziano Ferro
+      title: Sere Nere
+    - artist: Velvet
+      title: Funzioni Primarie
+    - artist: Zucchero
+      title: Baila
+    - artist: Zucchero & Mousse T
+      title: Il Grande Baboomba
+- serial: SCES-53182
+  name: SingStar - Pop
+  exe_date: '2005-07-06'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - Spain
+  songs:
+    - artist: Amaral
+      title: El Universo Sobre Mi
+    - artist: Amaral
+      title: Sin Ti No Soy Nada
+    - artist: Amistades Peligrosas
+      title: Estoy Por Ti
+    - artist: Camela
+      title: Cuando Zarpa El Amor
+    - artist: David Bisbal
+      title: Bulería
+    - artist: David Bisbal
+      title: Camina Y Ven
+    - artist: El Arrebato
+      title: Búscate Un Hombre Que Te Quiera
+    - artist: El Arrebato
+      title: Una Noche Con Arte
+    - artist: Elefantes
+      title: Que yo no lo Sabía
+    - artist: Ella Baila Sola
+      title: Cuando Los Sapos Bailen Flamenco
+    - artist: Ella Baila Sola
+      title: Lo Echamos A Suertes
+    - artist: Gabinete Caligari
+      title: La Culpa Fue Del Cha-Cha-Chá
+    - artist: Héroes del Silencio
+      title: Iberia Sumergida
+    - artist: Héroes del Silencio
+      title: Mar adentro
+    - artist: Iguana Tango
+      title: Te perdí
+    - artist: Jarabe De Palo
+      title: La Flaca
+    - artist: Loquillo Y Trogloditas
+      title: Cadillac Solitario
+    - artist: Melendi
+      title: Caminando Por La Vida
+    - artist: Melendi
+      title: Con La Luna Llena
+    - artist: Melendi
+      title: Hablando En Plata
+    - artist: Navajita Plateá
+      title: Frío Sin Ti
+    - artist: Navajita Plateá
+      title: Noches de Bohemia
+    - artist: Las Niñas
+      title: Ojú
+    - artist: Pastora Soler
+      title: Dámelo Ya
+    - artist: Queco
+      title: Tengo
+    - artist: Los Ronaldos
+      title: Idiota
+    - artist: La Sonrisa De Julia
+      title: Llevo Tu Voz
+    - artist: Las Supremas de Móstoles
+      title: Eres Un Enfermo
+    - artist: Tom Jones
+      title: It's Not Unusual
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+- serial: SCES-53183
+  name: SingStar - Pop
+  exe_date: '2005-05-12'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - Australia
+  songs:
+    - artist: Ashlee Simpson
+      title: Pieces Of Me
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Black Eyed Peas
+      title: Shut Up
+    - artist: Blink-182
+      title: What's My Age Again?
+    - artist: Bic Runga
+      title: Sway
+    - artist: Delta Goodrem
+      title: Born To Try
+    - artist: Eric B And Rakim
+      title: Paid In Full
+    - artist: Evermore
+      title: It's Too Late
+    - artist: Fountains of Wayne
+      title: Stacy's Mom
+    - artist: Good Charlotte
+      title: I Just Wanna Live
+    - artist: Hoobastank
+      title: The Reason
+    - artist: INXS
+      title: New Sensation
+    - artist: Jamelia
+      title: Stop
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Manfred Mann
+      title: Do Wah Diddy Diddy
+    - artist: Missy Higgins
+      title: Scar
+    - artist: Natasha Bedingfield
+      title: These Words
+    - artist: OutKast
+      title: Roses
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Robbie Williams and Kylie Minogue
+      title: Kids
+    - artist: Ronan Keating featuring Yusuf
+      title: Father And Son
+    - artist: Savage Garden
+      title: To The Moon And Back
+    - artist: Shannon Noll
+      title: What About Me
+    - artist: Sister Sledge
+      title: We Are Family
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: The Dandy Warhols
+      title: Bohemian Like You
+    - artist: The Spazzys
+      title: My Boyfriend's Back
+    - artist: Tom Jones
+      title: It's Not Unusual
+- serial: SCES-53184
+  name: SingStar - Norske Hits
+  release_date: '2005-06-29'
+  exe_date: '2005-04-25'
+  version: '1.01'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - Norway
+  songs:
+    - artist: A-ha
+      title: The Sun Always Shines On TV
+    - artist: Annie
+      title: Heartbeat
+    - artist: Arne Schau-Knudsen
+      title: Gal av lengsel
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Bigbang
+      title: Girl In Oslo
+    - artist: David
+      title: Wild At Heart
+    - artist: Dollie
+      title: Lenge Leve Livet
+    - artist: Dumdum Boys
+      title: Splitter pine
+    - artist: Hoobastank
+      title: The Reason
+    - artist: Jan Eggum
+      title: På'an igjen
+    - artist: Joss Stone
+      title: Super Duper Love (Are You Diggin' On Me?) Pt. 1
+    - artist: Kaptein Sabeltann
+      title: Vi seiler vår egen sjø
+    - artist: Kine
+      title: In The Air Tonight
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Manfred Mann
+      title: Do Wah Diddy Diddy
+    - artist: Maria Mena
+      title: My Lullaby
+    - artist: Opus X
+      title: Loving You Girl
+    - artist: Philip & Sandra
+      title: Sommerflørt
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Rune Rudberg
+      title: Ut Mot Havet
+    - artist: Sister Sledge
+      title: We Are Family
+    - artist: Sputnik
+      title: Lukk opp din hjertedør
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: The Kids
+      title: Forelska i lærer'n
+    - artist: The Monroes
+      title: Sunday People
+    - artist: The September When
+      title: Cries Like A Baby
+    - artist: Tine
+      title: Vil ha deg
+    - artist: Tom Jones
+      title: It's Not Unusual
+- serial: SCES-53185
+  name: SingStar - Svenska Hits
+  release_date: '2005-08-03'
+  exe_date: '2005-05-25'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - Sweden
+  songs:
+    - artist: Afro-Dite
+      title: Never Let It Go
+    - artist: Anna Book
+      title: ABC
+    - artist: Arvingarna
+      title: Eloise
+    - artist: Attack
+      title: Ooa hela natten
+    - artist: Barbados
+      title: Kom hem
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Blink-182
+      title: What's My Age Again?
+    - artist: Carola
+      title: Fångad av en stormvind
+    - artist: Christian Walz
+      title: Never Be Afraid Again
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: Daniel Lindström
+      title: Coming True
+    - artist: Darin
+      title: Money For Nothing
+    - artist: Friends
+      title: Listen To Your Heartbeat
+    - artist: Good Charlotte
+      title: I Just Wanna Live
+    - artist: The Hives
+      title: Main Offender
+    - artist: Jimmy Jansson
+      title: Vi kan gunga
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Lena Philipsson
+      title: Det gör ont
+    - artist: Lisa Nilsson
+      title: Himlen runt hörnet
+    - artist: Magnus Uggla
+      title: Värsta grymma tjejen
+    - artist: Manfred Mann
+      title: Do Wah Diddy Diddy
+    - artist: Mauro Scocco
+      title: Sarah
+    - artist: OutKast
+      title: Roses
+    - artist: Patrik Isaksson
+      title: Hos dig är jag underbar
+    - artist: Robbie Williams and Kylie Minogue # Uses "&" instead of "and"
+      title: Kids
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Robyn
+      title: Show Me Love
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: Tom Jones
+      title: It's Not Unusual
+    - artist: Uno Svenningsson
+      title: Under ytan
+- serial: SCES-53323
+  name: SingStar - Popworld
+  release_date: '2005-05-13'
+  exe_date: '2005-03-30'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop
+  regions:
+    - UK # A weird release with either two TV or radio personalties introducing it but otherwise it's the same
+  songs:
+    - artist: Annie
+      title: Heartbeat
+    - artist: Ashlee Simpson
+      title: Pieces Of Me
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Beyoncé
+      title: Crazy In Love
+    - artist: Black Eyed Peas
+      title: Shut Up
+    - artist: Blink-182
+      title: What's My Age Again?
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: The Dandy Warhols
+      title: Bohemian Like You
+    - artist: Eric B And Rakim
+      title: Paid In Full
+    - artist: Fountains of Wayne
+      title: Stacy's Mom
+    - artist: Girls Aloud
+      title: Love Machine
+    - artist: Good Charlotte
+      title: I Just Wanna Live
+    - artist: The Hives
+      title: Main Offender
+    - artist: Hoobastank
+      title: The Reason
+    - artist: Jamelia
+      title: Stop
+    - artist: Jay Sean featuring The Rishi Rich Project
+      title: Eyes On You
+    - artist: Joss Stone
+      title: Super Duper Love (Are You Diggin' On Me?) Pt. 1
+    - artist: Keane
+      title: Somewhere Only We Know
+    - artist: Kylie Minogue
+      title: In Your Eyes
+    - artist: Manfred Mann
+      title: Do Wah Diddy Diddy
+    - artist: Marilyn Manson
+      title: Personal Jesus
+    - artist: McFly
+      title: Obviously
+    - artist: Natasha Bedingfield
+      title: These Words
+    - artist: OutKast
+      title: Roses
+    - artist: Robbie Williams
+      title: Let Me Entertain You
+    - artist: Robbie Williams and Kylie Minogue
+      title: Kids
+    - artist: Ronan Keating featuring Yusuf
+      title: Father And Son
+    - artist: Sister Sledge
+      title: We Are Family
+    - artist: Steppenwolf
+      title: Born To Be Wild
+    - artist: Tom Jones
+      title: It's Not Unusual
+- serial: SCUS-97580
+  name: SingStar - Pop
+  release_date: '2007-04-03'
+  exe_date: '2007-01-23' # This should highlight that it's not the same game, it has a different intro cutscene (although it still plays These Words) and different UI
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop (USA)
+  regions:
+    - USA
+  songs:
+    - artist: 3 Doors Down
+      title: Kryptonite
+    - artist: A-ha
+      title: Take On Me
+    - artist: Alicia Keys
+      title: Fallin'
+    - artist: The All-American Rejects
+      title: Move Along
+    - artist: Ashlee Simpson
+      title: Invisible
+    - artist: Avril Lavigne
+      title: Sk8er Boi
+    - artist: Blue October
+      title: Hate Me
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: Cartel
+      title: Honestly
+    - artist: The Clash
+      title: Should I Stay Or Should I Go
+    - artist: Cyndi Laupder
+      title: Girls Just Wanna Have Fun
+    - artist: Daniel Powter
+      title: Bad Day
+    - artist: Destiny's Child
+      title: Survivor
+    - artist: Franz Ferdinand
+      title: Take Me Out
+    - artist: The Fray
+      title: Over My Head (Cable Car)
+    - artist: Gorillaz
+      title: Feel Good, Inc.
+    - artist: Hinder
+      title: Lips Of An Angel
+    - artist: Hoobastank
+      title: The Reason
+    - artist: James Blunt
+      title: You're Beautiful
+    - artist: Jesse McCartney
+      title: Beautiful Soul
+    - artist: Lifehouse
+      title: Hanging By A Moment
+    - artist: My Chemical Romance
+      title: Helena
+    - artist: Natasha Bedingfield
+      title: These Words
+    - artist: Panic! At The Disco
+      title: I Write Sins Not Tragedies
+    - artist: The Raconteurs
+      title: Steady, As She Goes
+    - artist: Rihana
+      title: S.O.S.
+    - artist: Ryan Cabrera
+      title: On The Way Down
+    - artist: Snow Patrol
+      title: Chasing Cars
+    - artist: U2
+      title: Vertigo
+    - artist: Whitney Houston
+      title: I Wanna Dance With Somebody

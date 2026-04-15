@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55616
+  name: SingStar Polskie Hity 2
+  exe_date: '2010-07-30'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Polskie Hity 2
+  regions:
+    - Poland
+  songs:
+    - artist: Ania Wyszkoń
+      title: Z Ciszą Pośród Czterech Ścian
+    - artist: Blue Café
+      title: Czas Nie Będzie Czekał
+    - artist: Blue Café
+      title: Niewiele Mam
+    - artist: Candy Girl
+      title: Yeach (Wersja Polska)
+    - artist: Doda
+      title: Katharsis
+    - artist: Doda
+      title: Nie Daj Się
+    - artist: Ewa Farna
+      title: Tam Gdzie Nie Ma Dróg
+    - artist: Gosia Andrzejewicz
+      title: Słowa
+    - artist: Gosia Andrzejewicz
+      title: Zabierz Mnie
+    - artist: Goya
+      title: Tyiko Mnie Kochaj
+    - artist: Liber & Doniu
+      title: Skarby
+    - artist: Łukasz Zagrobelny
+      title: Jeszcze O Nas
+    - artist: Łukasz Zagrobelny
+      title: Mówisz i Masz
+    - artist: Łukasz Zagrobelny
+      title: Życie Na Czekanie
+    - artist: Mrozu
+      title: Miliony Monet
+    - artist: Natalia Lesz
+      title: Coś Za Coś
+    - artist: Paulla
+      title: Od Dziś
+    - artist: Pectus
+      title: Życie Na Dystans
+    - artist: RH+
+      title: Po Prostu Miłość
+    - artist: Sara May
+      title: 7 Minut

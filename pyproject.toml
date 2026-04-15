@@ -1,0 +1,23 @@
+[project]
+name = "singstar-ps2-catalog"
+version = "0.1.0"
+description = "A catalog of every song available in every PS2 release of SingStar"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dataclasses-json>=0.6.7",
+    "matplotlib>=3.10.8",
+    "networkx>=3.6.1",
+    "pyvis>=0.3.2",
+    "pyyaml>=6.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "singstar-ps2-catalog",
+]

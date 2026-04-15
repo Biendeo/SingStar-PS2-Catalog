@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55478
+  name: SingStar Afrikaanse Treffers
+  release_date: '2011'
+  exe_date: '2011-02-14'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Afrikaanse Treffers
+  regions:
+    - South Africa
+  songs:
+    - artist: Blackie Swart
+      title: Liewe Lulu
+    - artist: Bobby van Jaarsveld
+      title: Spieeltjie
+    - artist: Bok Van Blerk & Robbie Wessels
+      title: Ons Vir Jou Suid Afrika
+    - artist: Die Campbells
+      title: Rooi Rok Bokkie
+    - artist: David Fourie
+      title: Jy Soen Soos 'n Engel
+    - artist: Dozi
+      title: Jan Asseblief Tog Squeeze My
+    - artist: Gerhard Steyn
+      title: Diamante Vir Jou
+    - artist: Gé Korsten
+      title: Liefling
+    - artist: Heinz Winckler
+      title: Ek Kan Weer In Liefde Glo
+    - artist: Jack Parow
+      title: Cooler as Ekke
+    - artist: Jakkie Louw
+      title: Drie Pikkewyne
+    - artist: Juanita du Plessis
+      title: Lepellê
+    - artist: Juanita du Plessis
+      title: Ska-Rumba
+    - artist: Karen Zoid
+      title: Afrikaners Is Plesierig
+    - artist: Kurt Darren
+      title: Loslappie
+    - artist: Kurt Darren
+      title: Meisie Meisie
+    - artist: Liani May
+      title: Jy Soen My Nie Meer Nie
+    - artist: Nádine
+      title: Kaapse Draai
+    - artist: Pieter Koen
+      title: 3 Suster Van Drie Susters
+    - artist: Ray Dylan
+      title: Jessica
+    - artist: Robbie Wessels
+      title: Leeuloop
+    - artist: Romanz
+      title: My Hele Hart
+    - artist: Snotkop
+      title: Parapapa
+    - artist: Steve Hofmeyr
+      title: Pampoen
+    - artist: Theuns Jordaan
+      title: Soos Bloed

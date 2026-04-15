@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55567
+  name: SingStar The Wiggles
+  release_date: '2010-05-27'
+  exe_date: '2010-04-13'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar The Wiggles
+  regions:
+    - Australia
+  songs:
+    - artist: The Wiggles
+      title: Can You (Point Your Finger And Do The Twist?)
+    - artist: The Wiggles
+      title: Dr Knickerbocker
+    - artist: The Wiggles
+      title: Fruit Salad
+    - artist: The Wiggles
+      title: Get Ready To Wiggle
+    - artist: The Wiggles
+      title: Getting Strong!
+    - artist: The Wiggles
+      title: Hot Poppin' Popcorn
+    - artist: The Wiggles
+      title: Hot Potato
+    - artist: The Wiggles
+      title: I'm Dorothy The Dinosaur!
+    - artist: The Wiggles
+      title: Lights, Camera, Action, Wiggles!
+    - artist: The Wiggles
+      title: Move Your Arms Like Henry
+    - artist: The Wiggles
+      title: Play Your Guitar With Murray
+    - artist: The Wiggles
+      title: Quack Quack
+    - artist: The Wiggles
+      title: Rock-A-Bye Your Bear
+    - artist: The Wiggles
+      title: The Monkey Dance
+    - artist: The Wiggles
+      title: The Shimmie Shake!
+    - artist: The Wiggles
+      title: To Have A Tea Party
+    - artist: The Wiggles
+      title: Toot Toot, Chugga Chugga, Big Red Car
+    - artist: The Wiggles
+      title: Twinkle, Twinkle Little Star
+    - artist: The Wiggles
+      title: Wags The Dog Is Chasing His Tail
+    - artist: The Wiggles
+      title: Wake Up Jeff!

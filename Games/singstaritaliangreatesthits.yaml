@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55059 # This released right in the middle of Summer Party, but it's entirely songs from other SingStar releases, how odd.
+  name: SingStar Italian Greatest Hits
+  exe_date: '2008-04-24'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Italian Greatest Hits
+  regions:
+    - Italy
+  songs:
+    - artist: '883'
+      title: Come Mai
+    - artist: '883'
+      title: Una Canzone D'Amore
+    - artist: Anna Oxa
+      title: Senza Pietà
+    - artist: Biagio Antonacci
+      title: Convivendo
+    - artist: Donatella Rettore
+      title: Kobra
+    - artist: Fausto Leali & Anna Oxa
+      title: Ti Lascerò
+    - artist: Francesco Renga
+      title: Meravigliosa # Stylised as Meravigliosa (Laluna)
+    - artist: Gruppo Italiano
+      title: Tropicana
+    - artist: Irene Grandi
+      title: Bambine Cattive
+    - artist: Jovanotti
+      title: Ragazzo Fortunato
+    - artist: Ligabue
+      title: A Che Ora È La Fine Del Mondo
+    - artist: Luca Di Risio
+      title: Calma E Sangue Freddo
+    - artist: Paola & Chiara
+      title: Vamos A Bailar # Stylised as Vamos A Bailar (Esta Vida Nueva)
+    - artist: Pupo
+      title: Su Di Noi
+    - artist: Simone Cristicchi
+      title: Vorrei Cantare Come Biagio
+    - artist: Subsonica
+      title: Nuova Ossessione
+    - artist: Tiziano Ferro
+      title: Sere Nere
+    - artist: Umberto Balsamo
+      title: Balla
+    - artist: Vasco Rossi
+      title: Vita Spericolata
+    - artist: Zucchero
+      title: Donne

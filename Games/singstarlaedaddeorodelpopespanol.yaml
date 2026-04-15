@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54129
+  name: SingStar La Edad de Oro del Pop Español
+  release_date: '2006-11-15'
+  exe_date: '2006-06-23'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar La Edad de Oro del Pop Español
+  regions:
+    - Spain
+  songs:
+    - artist: Aerolíneas Federales
+      title: No Me Beses En Los Labios
+    - artist: Alaska Y Dinarama
+      title: A Quién Le Importa
+    - artist: Alaska Y Los Pegamoides
+      title: Bailando
+    - artist: Antonio Flores
+      title: No Dudaría
+    - artist: Burning
+      title: ¿Qué Hace Una Chica Como Tú..?
+    - artist: Danza Invisible
+      title: Sabor de amor
+    - artist: Dinamita Pa Los Pollos
+      title: Purita Dinamita
+    - artist: Duncan Dhu
+      title: Cien Gaviotas
+    - artist: Ejecutivo Agresivos
+      title: Mari Pili
+    - artist: La Frontera
+      title: El Límite
+    - artist: Gabinete Caligari
+      title: El Calor Del Amor En Un Bar
+    - artist: La Guardia
+      title: Cuando Brille El Sol
+    - artist: Hombres G
+      title: Devuélveme A Mi Chica
+    - artist: Loquillo Y Trogloditas
+      title: El Rompeolas
+    - artist: Mecano
+      title: Un Año Más
+    - artist: Modestia Aparte
+      title: Es Por Tu Amor
+    - artist: Nacha Pop
+      title: Vístete
+    - artist: Los Nikis
+      title: El Imperio Contraataca
+    - artist: Olé Olé
+      title: No Controles
+    - artist: Polansky Y El Ardor
+      title: Ataque Preventivo De La URSS
+    - artist: Los Rebeldes
+      title: Mediterráneo
+    - artist: The Refrescos
+      title: Aquí No Hay Playa
+    - artist: Los Romeos
+      title: Mi Vida Rosa
+    - artist: Los Ronaldos
+      title: Adiós Papá
+    - artist: Rosendo
+      title: Loco Por Incordiar
+    - artist: Los Secretos
+      title: Déjame
+    - artist: Tam Tam Go
+      title: Manuel Raquel
+    - artist: Tino Casal
+      title: Embrujada
+    - artist: Toreros Muertos
+      title: Mi Agüitar Amarilla
+    - artist: Zombies
+      title: Groenlandia

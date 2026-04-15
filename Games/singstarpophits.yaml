@@ -1,0 +1,636 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54570
+  name: SingStar Pop Hits
+  release_date: '2007-06-13'
+  exe_date: '2007-03-08'
+  version: '1.01'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - Europe
+  songs:
+    - artist: Akon
+      title: Lonely
+    - artist: All Saints
+      title: Black Coffee
+    - artist: Ashlee Simpson
+      title: Boyfriend
+    - artist: Avril Lavigne
+      title: My Happy Ending
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: Cascada
+      title: Everytime We Touch
+    - artist: Corinne Bailey Rae
+      title: Put Your Records On
+    - artist: Daniel Powter
+      title: Bad Day
+    - artist: Dannii Minogue
+      title: I Begin To Wonder
+    - artist: Evanescence
+      title: Bring Me To Life
+    - artist: Fall Out Boy
+      title: Dance. Dance
+    - artist: Girls Aloud
+      title: No Good Advice
+    - artist: Goldfrapp
+      title: Ooh La La
+    - artist: Jamelia
+      title: Beware Of The Dog
+    - artist: James Morrison
+      title: You Give Me Something
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Jojo
+      title: Leave (Get Out)
+    - artist: Lemar
+      title: It's Not That Easy
+    - artist: Lily Allen
+      title: Littlest Things
+    - artist: My Chemical Romance
+      title: Helena
+    - artist: Nelly Furtado
+      title: Promiscuous
+    - artist: Norah Jones
+      title: Don't Know Why
+    - artist: Orson
+      title: Bright Idea
+    - artist: Razorlight
+      title: Golden Touch
+    - artist: Rihanna
+      title: S.O.S.
+    - artist: Scissor Sisters
+      title: I Don't Feel Like Dancin'
+    - artist: Sugababes
+      title: Push The Button
+    - artist: Travis
+      title: Sing
+    - artist: U2
+      title: Beautiful Day
+    - artist: Will Young
+      title: Switch It On
+- serial: SCES-54571
+  name: SingStar Pop Hits
+  exe_date: '2007-03-08'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - Germany
+  songs:
+    - artist: All Saints
+      title: Black Coffee
+    - artist: Avril Lavigne
+      title: My Happy Ending
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: Cascada
+      title: Everytime We Touch
+    - artist: Corinne Bailey Rae
+      title: Put Your Records On
+    - artist: Daniel Powter
+      title: Bad Day
+    - artist: Evanescence
+      title: Bring Me To Life
+    - artist: Girls Aloud
+      title: No Good Advice
+    - artist: Goldfrapp
+      title: Ooh La La
+    - artist: James Morrison
+      title: You Give Me Something
+    - artist: Jan Delay
+      title: Für Immer Und Dich
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Lemar
+      title: It's Not That Easy
+    - artist: MIA.
+      title: Tanz Der Moleküle
+    - artist: Nelly Furtado
+      title: Promiscuous
+    - artist: Norah Jones
+      title: Don't Know Why
+    - artist: Orson
+      title: Bright Idea
+    - artist: Revolverheld
+      title: Mit Dir Chilln
+    - artist: Rihanna
+      title: S.O.S.
+    - artist: Rosenstolz
+      title: Ich Geh In Flammen Auf
+    - artist: Scissor Sisters
+      title: I Don't Feel Like Dancin'
+    - artist: Sebastian Hämer
+      title: Sommer Unseres Lebens
+    - artist: Sugababes
+      title: Push The Button
+    - artist: Sunrise Ave
+      title: Fairytale Gone Bad
+    - artist: Tobias Regner
+      title: I Still Burn
+    - artist: Travis
+      title: Sing
+    - artist: U2
+      title: Beautiful Day
+    - artist: US5
+      title: Mama
+    - artist: Wir Sind Helden
+      title: Aurélie
+    - artist: Xavier Naidoo
+      title: Zeilen Aus Gold
+- serial: SCES-54572
+  name: 'SingStar Pop Hits: 40 Principales' # There's still only 30 songs in this game
+  exe_date: '2007-03-14'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - Spain
+  songs:
+    - artist: Alejandro Sanz
+      title: A la primera persona
+    - artist: Ana Torroja
+      title: Los Amantes
+    - artist: Antonio Orozco
+      title: Devuélveme la vida
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: La Caja de Pandora
+      title: Acuérdate bien de mi cara
+    - artist: Carlos Baute
+      title: Te regalo
+    - artist: Chenoa
+      title: Rutinas
+    - artist: Coti
+      title: Antes que ver el sol
+    - artist: David Bisbal
+      title: Quién me iba a decir
+    - artist: David Bustamante
+      title: Devuélveme la vida
+    - artist: David DeMaria
+      title: Despertaré cuando te vayas
+    - artist: Diego Martín con Raquel del Rosario
+      title: Déjame verte
+    - artist: Dover
+      title: Let me out
+    - artist: Edurne
+      title: Amores dormidos
+    - artist: Efecto Mariposa
+      title: No me crees
+    - artist: El Arrebato
+      title: Duele
+    - artist: El canto del loco
+      title: Volverá
+    - artist: El sueño de Morfeo
+      title: Nunca volverá
+    - artist: Fangoria
+      title: Criticar por crtiticar
+    - artist: Fito y Fitipaldis
+      title: Por la boca vive el pez
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Malú
+      title: Toda
+    - artist: Melendi
+      title: Kisiera yo saber
+    - artist: Merche
+      title: Bombón
+    - artist: Nena Daconte
+      title: En Qué Estrella Estará
+    - artist: La Oreja de Van Gogh
+      title: Dulce Locura
+    - artist: Pereza
+      title: Como lo tienes tú
+    - artist: Pignoise
+      title: Te entiendo
+    - artist: Sr. Trepador
+      title: La noche me rebala
+    - artist: U2
+      title: Beautiful Day
+- serial: SCES-54573
+  name: SingStar Pop Hits
+  release_date: '2007-05-02'
+  exe_date: '2007-03-15'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - Scandinavia
+  songs:
+    - artist: Ace of Base
+      title: Life Is A Flower
+    - artist: All Saints
+      title: Black Coffee
+    - artist: Andreas Johnson
+      title: Glorious
+    - artist: Aqua
+      title: Cartoon Heroes
+    - artist: Basshunter
+      title: Boten Anna
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: The Cardigans
+      title: Erase And Rewind
+    - artist: Christian Walz
+      title: Wonderchild
+    - artist: Daniel Powter
+      title: Bad Day
+    - artist: Drömhus
+      title: Vill Ha Dig
+    - artist: Eagle Eye Cherry
+      title: Save Tonight
+    - artist: Goldfrapp
+      title: Ooh La La
+    - artist: Infernal
+      title: I Won't Be Crying
+    - artist: Jamelia
+      title: Beware Of The Dog
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Johnny Deluxe
+      title: Drenge Som Mig
+    - artist: Junior Senior
+      title: Take My Time
+    - artist: Lily Allen
+      title: Littlest Things
+    - artist: Maria Mena
+      title: You're The Only One
+    - artist: Nelly Furtado
+      title: Promiscuous
+    - artist: Orson
+      title: Bright Idea
+    - artist: Razorlight
+      title: Golden Touch
+    - artist: Rihanna
+      title: S.O.S.
+    - artist: Roxette
+      title: Wish I Could Fly
+    - artist: Safri Duo
+      title: Sweet Freedom
+    - artist: Sanne Salomonsen
+      title: You've Never Been Loved Before
+    - artist: Scissor Sisters
+      title: I Don't Feel Like Dancin'
+    - artist: Sugababes
+      title: Push The Button
+    - artist: Titiyo
+      title: Come Along
+    - artist: U2
+      title: Beautiful Day
+- serial: SCES-54574
+  name: SingStar Pop Hits
+  exe_date: '2007-04-13'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - France
+  songs:
+    - artist: Akon
+      title: Lonely
+    - artist: Anaïs
+      title: Mon cœur mon amour
+    - artist: Bratisla Boys
+      title: Stach stach
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: Corneille
+      title: Les marchands de rêves
+    - artist: Diam's
+      title: DJ
+    - artist: Diam's
+      title: Jeune demoiselle
+    - artist: Fatal Bazooka
+      title: Fous ta cagoule
+    - artist: Jane Fostin en duo avec Medhy Custos
+      title: Pas de glace
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: K-Maro
+      title: Histoires de luv
+    - artist: Kaolin
+      title: Partons vite
+    - artist: Katerine
+      title: Louxor j'adore
+    - artist: Leslie
+      title: Et j'attends
+    - artist: Lynnsha feat. D. Dy
+      title: Hommes...femmes
+    - artist: Lââm
+      title: Petite sœur
+    - artist: M. Pokora
+      title: De retour
+    - artist: Medhy Custos
+      title: Elles demandent
+    - artist: Najoua Belyzel
+      title: Gabriel
+    - artist: Nâdiya
+      title: Amies ennemies
+    - artist: Nâdiya
+      title: Roc
+    - artist: Olivia Ruiz
+      title: J'traîne des pieds
+    - artist: Olivia Ruiz
+      title: La femme chocolat
+    - artist: Perle Lama
+      title: Emmène-moi avec toi
+    - artist: Shy'm
+      title: Femme de couleur
+    - artist: Shy'm
+      title: Victoire
+    - artist: Sinclair
+      title: A chaque seconde
+    - artist: Sinik feat. Vitaa
+      title: Ne dis jamais
+    - artist: Superbus
+      title: Butterfly
+    - artist: Vitaa
+      title: A fleur de toi
+- serial: SCES-54575
+  name: SingStar Pop Hits
+  exe_date: '2007-04-02'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - Portugal
+  songs:
+    - artist: 4 Taste
+      title: Sempre que te vejo
+    - artist: Adriana Partimpim
+      title: Fico assim sem você
+    - artist: Amarguinhas
+      title: Just Girls
+    - artist: André Sardet
+      title: Foi feitiço
+    - artist: Ashlee Simpson
+      title: Boyfriend
+    - artist: Avril Lavigne
+      title: My Happy Ending
+    - artist: Boss AC
+      title: Hip-hop (sou eu e és tu)
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: Clã
+      title: Dançar na corda bamba
+    - artist: Corinne Bailey Rae
+      title: Put Your Records On
+    - artist: D'ZRT
+      title: Para mim tanto faz
+    - artist: Daniel Powter
+      title: Bad Day
+    - artist: David Fonseca
+      title: The 80s
+    - artist: Evanescence
+      title: Bring Me To Life
+    - artist: The Gift
+      title: Fácil de Entender
+    - artist: Goldfrapp
+      title: Ooh La La
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Jojo
+      title: Leave (Get Out)
+    - artist: João Pedro Pais
+      title: Louco (por ti)
+    - artist: Mesa c/ Rui Reininho
+      title: Luz Vaga
+    - artist: Nelly Furtado
+      title: Promiscuous
+    - artist: Norah Jones
+      title: Don't Know Why
+    - artist: Paulo Gonzo c/ Olavo Bilac
+      title: Jardins Proibidos
+    - artist: Rihanna
+      title: S.O.S.
+    - artist: Scissor Sisters
+      title: I Don't Feel Like Dancin'
+    - artist: Sugababes
+      title: Push The Button
+    - artist: Toranja
+      title: Carta
+    - artist: Travis
+      title: Sing
+    - artist: U2
+      title: Beautiful Day
+    - artist: Xutos e Pontapés
+      title: Ai Se Ele Cai
+- serial: SCES-54576
+  name: 'SingStar ESKA: Hity na Czasie'
+  exe_date: '2007-04-12'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - Poland
+  songs:
+    - artist: Akon
+      title: Lonely
+    - artist: Ania
+      title: Trudno mi się przyznać
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: Cascada
+      title: Everytime We Touch
+    - artist: Corinne Bailey Rae
+      title: Put Your Records On
+    - artist: Evanescence
+      title: Bring Me To Life
+    - artist: Ewa Sonnet
+      title: i RNB
+    - artist: Gosia Andrzejkewicz
+      title: Pozwól żyć
+    - artist: Goya
+      title: Smak Słów
+    - artist: Hey
+      title: A Ty?
+    - artist: Hey
+      title: Mimo wszystko
+    - artist: Jeden Osiem L
+      title: Jak zapomnieć
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Kasia Cerekwicka
+      title: Na kolana
+    - artist: Kasia Cerekwicka
+      title: Potrafię kochać
+    - artist: Kasia Klich
+      title: Toksyczna miłość
+    - artist: Kayah
+      title: Testosteron
+    - artist: Krzysztof Kiljański rfeat. Kayah
+      title: Prócz Ciebie nic
+    - artist: Lerek feat. Nowator
+      title: Moja Panienka
+    - artist: Mezo / Tabb / Kasia Wilk
+      title: Sacrum
+    - artist: Monika Brodka
+      title: Znam Cię na pamięć
+    - artist: Nelly Furtado
+      title: Promiscuous
+    - artist: Norah Jones
+      title: Don't Know Why
+    - artist: Rihanna
+      title: S.O.S.
+    - artist: Scissor Sisters
+      title: I Don't Feel Like Dancin'
+    - artist: Sistars
+      title: Na dwa
+    - artist: Sugababes
+      title: Push The Button
+    - artist: Sylwia Wiśniewska
+      title: 12 Łez
+    - artist: U2
+      title: Beautiful Day
+    - artist: Łzy
+      title: Oczy szeroko zamknięte
+- serial: SCES-54773
+  name: SingStar Pop Hits
+  release_date: '2007'
+  exe_date: '2007-04-26'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits
+  regions:
+    - Australia
+  songs:
+    - artist: Akon
+      title: Lonely
+    - artist: All Saints
+      title: Black Coffee
+    - artist: Ashlee Simpson
+      title: Boyfriend
+    - artist: Avril Lavigne
+      title: My Happy Ending
+    - artist: Britney Spears
+      title: Baby One More Time
+    - artist: Cascada
+      title: Everytime We Touch
+    - artist: Corinne Bailey Rae
+      title: Put Your Records On
+    - artist: Daniel Powter
+      title: Bad Day
+    - artist: Dannii Minogue
+      title: I Begin To Wonder
+    - artist: Evanescence
+      title: Bring Me To Life
+    - artist: Fall Out Boy
+      title: Dance. Dance
+    - artist: Girls Aloud
+      title: No Good Advice
+    - artist: Goldfrapp
+      title: Ooh La La
+    - artist: Jamelia
+      title: Beware Of The Dog
+    - artist: James Morrison
+      title: You Give Me Something
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Jojo
+      title: Leave (Get Out)
+    - artist: Keane
+      title: Crystal Ball
+    - artist: Lily Allen
+      title: Littlest Things
+    - artist: My Chemical Romance
+      title: Helena
+    - artist: Ne-Yo
+      title: Sexy Love
+    - artist: Nelly Furtado
+      title: Promiscuous
+    - artist: Norah Jones
+      title: Don't Know Why
+    - artist: Pussycat Dolls
+      title: Beep
+    - artist: Rihanna
+      title: S.O.S.
+    - artist: Scissor Sisters
+      title: I Don't Feel Like Dancin'
+    - artist: Sugababes
+      title: Push The Button
+    - artist: Travis
+      title: Sing
+    - artist: U2
+      title: Beautiful Day
+    - artist: Will Young
+      title: Switch It On
+- serial: SCUS-97627
+  name: SingStar Pop Vol. 2 # This isn't really Pop Hits but it's got a bit of an overlap
+  release_date: '2008-09-23'
+  exe_date: '2008-03-10'
+  version: '1.00'
+  is_primary_hash: false
+  is_demo: false
+  primary_release: SingStar Pop Hits (USA)
+  regions:
+    - USA
+  songs:
+    - artist: 3 Doors Down
+      title: When I'm Gone
+    - artist: Ashlee Simpson
+      title: Boyfriend
+    - artist: Avril Lavigne
+      title: My Happy Ending
+    - artist: Boys Like Girls
+      title: The Great Escape
+    - artist: Cartel
+      title: Lose It
+    - artist: Colbie Caillat
+      title: Bubbly
+    - artist: Dixie Chicks
+      title: Not Ready To Make Nice
+    - artist: Duran Duran
+      title: Ordinary World
+    - artist: Evanescence
+      title: Bring Me To Life
+    - artist: Fall Out Boy
+      title: Thnks Fr Th Mmrs
+    - artist: Fergie
+      title: Big Girls Don't Cry
+    - artist: Gwen Stefani feat. Akon
+      title: The Sweet Escape
+    - artist: The Hives
+      title: Tick Tick Boom
+    - artist: Jennifer Lopez
+      title: Jenny From The Block
+    - artist: Lifehouse
+      title: First Time
+    - artist: Lily Allen
+      title: Littlest Things
+    - artist: Lloyd
+      title: Get It Shawty
+    - artist: Maroon 5
+      title: Makes Me Wonder
+    - artist: Matchbox Twenty
+      title: How Far We've Come
+    - artist: Michelle Branch
+      title: Breathe
+    - artist: Nelly Furtado
+      title: Promiscuous
+    - artist: Norah Jones
+      title: Don't Know Why
+    - artist: The Outfield
+      title: Your Love
+    - artist: Pink # Stylised as P!nk
+      title: Who Knew
+    - artist: Peter Bjorn And John
+      title: Young Folks
+    - artist: Plain White T's
+      title: Hey There Delilah
+    - artist: Rihanna
+      title: Umbrella
+    - artist: Santana feat. Chad Kroeger
+      title: Into The Night
+    - artist: Steriogram
+      title: Walkie Talkie Man
+    - artist: Sum 41
+      title: Fat Lip

@@ -1,0 +1,303 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55549
+  name: SingStar Motown
+  release_date: '2009-09-18'
+  exe_date: '2009-07-30'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Motown
+  regions:
+    - Europe
+  songs:
+    - artist: David Ruffin
+      title: Put A Little Love In Your Heart
+    - artist: Diana Ross & The Supremes
+      title: Reflections
+    - artist: Jimmy Ruffin
+      title: What Becomes Of The Broken Hearted
+    - artist: Lionel Richie
+      title: My Destiny
+    - artist: Martha Reeves & The Vandellas
+      title: Jimmy Mack
+    - artist: Martha Reeves & The Vandellas
+      title: Nowhere To Run
+    - artist: Marvin Gaye
+      title: Let's Get It On
+    - artist: Marvin Gaye
+      title: What's Going On?
+    - artist: Marvin Gaye & Kim Weston
+      title: It Takes Two
+    - artist: Mary Wells
+      title: My Guy
+    - artist: Rick James
+      title: Super Freak
+    - artist: Smokey Robinson
+      title: Being With You
+    - artist: Smokey Robinson And The Miracles
+      title: The Tracks Of My Tears
+    - artist: Stevie Wonder
+      title: For Once In My Life
+    - artist: The Commodores
+      title: Brick House
+    - artist: The Commodores
+      title: Easy
+    - artist: The Contours
+      title: Do You Love Me
+    - artist: The Four Tops
+      title: Reach Out I'll Be There
+    - artist: The Isley Brothers
+      title: This Old Heart Of Mind (Is Weak For You)
+    - artist: The Jackson 5
+      title: ABC
+    - artist: The Miracles
+      title: Love Machine
+    - artist: The Supremes
+      title: You Can't Hurry Love
+    - artist: The Temptations
+      title: Get Ready
+    - artist: The Temptations
+      title: Papa Was A Rollin' Stone
+    - artist: The Velvelettes
+      title: Needle In A Haystack
+- serial: SCES-55550
+  name: SingStar Motown
+  exe_date: '2009-08-05'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Motown
+  regions:
+    - France
+  songs:
+    - artist: David Ruffin
+      title: Put A Little Love In Your Heart
+    - artist: Diana Ross & The Supremes
+      title: Reflections
+    - artist: Jimmy Ruffin
+      title: What Becomes Of The Broken Hearted
+    - artist: Lionel Richie
+      title: My Destiny
+    - artist: Martha Reeves & The Vandellas
+      title: Jimmy Mack
+    - artist: Martha Reeves & The Vandellas
+      title: Nowhere To Run
+    - artist: Marvin Gaye
+      title: Let's Get It On
+    - artist: Marvin Gaye
+      title: What's Going On?
+    - artist: Marvin Gaye & Kim Weston
+      title: It Takes Two
+    - artist: Mary Wells
+      title: My Guy
+    - artist: Rick James
+      title: Super Freak
+    - artist: Smokey Robinson
+      title: Being With You
+    - artist: Smokey Robinson And The Miracles
+      title: The Tracks Of My Tears
+    - artist: Stevie Wonder
+      title: For Once In My Life
+    - artist: The Temptations
+      title: Get Ready
+    - artist: The Temptations
+      title: Papa Was A Rollin' Stone
+    - artist: The Commodores
+      title: Brick House
+    - artist: The Commodores
+      title: Easy
+    - artist: The Contours
+      title: Do You Love Me
+    - artist: The Four Tops
+      title: Reach Out I'll Be There
+    - artist: The Isley Brothers
+      title: This Old Heart Of Mind (Is Weak For You)
+    - artist: The Jackson 5
+      title: ABC
+    - artist: The Miracles
+      title: Love Machine
+    - artist: The Supremes
+      title: You Can't Hurry Love
+    - artist: The Velvelettes
+      title: Needle In A Haystack
+- serial: SCES-55551
+  name: SingStar Motown
+  exe_date: '2009-08-05'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Motown
+  regions:
+    - Italy
+  songs:
+    - artist: David Ruffin
+      title: Put A Little Love In Your Heart
+    - artist: Diana Ross & The Supremes
+      title: Reflections
+    - artist: Jimmy Ruffin
+      title: What Becomes Of The Broken Hearted
+    - artist: Lionel Richie
+      title: My Destiny
+    - artist: Martha Reeves & The Vandellas
+      title: Jimmy Mack
+    - artist: Martha Reeves & The Vandellas
+      title: Nowhere To Run
+    - artist: Marvin Gaye
+      title: Let's Get It On
+    - artist: Marvin Gaye
+      title: What's Going On?
+    - artist: Marvin Gaye & Kim Weston
+      title: It Takes Two
+    - artist: Mary Wells
+      title: My Guy
+    - artist: Rick James
+      title: Super Freak
+    - artist: Smokey Robinson
+      title: Being With You
+    - artist: Smokey Robinson And The Miracles
+      title: The Tracks Of My Tears
+    - artist: Stevie Wonder
+      title: For Once In My Life
+    - artist: The Commodores
+      title: Brick House
+    - artist: The Commodores
+      title: Easy
+    - artist: The Contours
+      title: Do You Love Me
+    - artist: The Four Tops
+      title: Reach Out I'll Be There
+    - artist: The Isley Brothers
+      title: This Old Heart Of Mind (Is Weak For You)
+    - artist: The Jackson 5
+      title: ABC
+    - artist: The Miracles
+      title: Love Machine
+    - artist: The Supremes
+      title: You Can't Hurry Love
+    - artist: The Temptations
+      title: Get Ready
+    - artist: The Temptations
+      title: Papa Was A Rollin' Stone
+    - artist: The Velvelettes
+      title: Needle In A Haystack
+- serial: SCES-55552
+  name: SingStar Motown
+  exe_date: '2009-08-05'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Motown
+  regions:
+    - Germany
+  songs:
+    - artist: David Ruffin
+      title: Put A Little Love In Your Heart
+    - artist: Diana Ross & The Supremes
+      title: Reflections
+    - artist: Jimmy Ruffin
+      title: What Becomes Of The Broken Hearted
+    - artist: Lionel Richie
+      title: My Destiny
+    - artist: Martha Reeves & The Vandellas
+      title: Jimmy Mack
+    - artist: Martha Reeves & The Vandellas
+      title: Nowhere To Run
+    - artist: Marvin Gaye
+      title: Let's Get It On
+    - artist: Marvin Gaye
+      title: What's Going On?
+    - artist: Marvin Gaye & Kim Weston
+      title: It Takes Two
+    - artist: Mary Wells
+      title: My Guy
+    - artist: Rick James
+      title: Super Freak
+    - artist: Smokey Robinson
+      title: Being With You
+    - artist: Smokey Robinson And The Miracles
+      title: The Tracks Of My Tears
+    - artist: Stevie Wonder
+      title: For Once In My Life
+    - artist: The Commodores
+      title: Brick House
+    - artist: The Commodores
+      title: Easy
+    - artist: The Contours
+      title: Do You Love Me
+    - artist: The Four Tops
+      title: Reach Out I'll Be There
+    - artist: The Isley Brothers
+      title: This Old Heart Of Mind (Is Weak For You)
+    - artist: The Jackson 5
+      title: ABC
+    - artist: The Miracles
+      title: Love Machine
+    - artist: The Supremes
+      title: You Can't Hurry Love
+    - artist: The Temptations
+      title: Get Ready
+    - artist: The Temptations
+      title: Papa Was A Rollin' Stone
+    - artist: The Velvelettes
+      title: Needle In A Haystack
+- serial: SCES-55553
+  name: SingStar Motown
+  exe_date: '2009-08-05'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Motown
+  regions:
+    - Netherlands
+  songs:
+    - artist: David Ruffin
+      title: Put A Little Love In Your Heart
+    - artist: Diana Ross & The Supremes
+      title: Reflections
+    - artist: Jimmy Ruffin
+      title: What Becomes Of The Broken Hearted
+    - artist: Lionel Richie
+      title: My Destiny
+    - artist: Martha Reeves & The Vandellas
+      title: Jimmy Mack
+    - artist: Martha Reeves & The Vandellas
+      title: Nowhere To Run
+    - artist: Marvin Gaye
+      title: Let's Get It On
+    - artist: Marvin Gaye
+      title: What's Going On?
+    - artist: Marvin Gaye & Kim Weston
+      title: It Takes Two
+    - artist: Mary Wells
+      title: My Guy
+    - artist: Rick James
+      title: Super Freak
+    - artist: Smokey Robinson
+      title: Being With You
+    - artist: Smokey Robinson And The Miracles
+      title: The Tracks Of My Tears
+    - artist: Stevie Wonder
+      title: For Once In My Life
+    - artist: The Commodores
+      title: Brick House
+    - artist: The Commodores
+      title: Easy
+    - artist: The Contours
+      title: Do You Love Me
+    - artist: The Four Tops
+      title: Reach Out I'll Be There
+    - artist: The Isley Brothers
+      title: This Old Heart Of Mind (Is Weak For You)
+    - artist: The Jackson 5
+      title: ABC
+    - artist: The Miracles
+      title: Love Machine
+    - artist: The Supremes
+      title: You Can't Hurry Love
+    - artist: The Temptations
+      title: Get Ready
+    - artist: The Temptations
+      title: Papa Was A Rollin' Stone
+    - artist: The Velvelettes
+      title: Needle In A Haystack

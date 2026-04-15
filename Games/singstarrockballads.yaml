@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-54597
+  name: SingStar Rock Ballads
+  release_date: '2007-09-21'
+  exe_date: '2007-07-31'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Rock Ballads
+  regions:
+    - Europe
+    - Australia
+  songs:
+    - artist: Air Supply
+      title: All Out Of Love
+    - artist: Alannah Myles
+      title: Black Velvet
+    - artist: Anastacia
+      title: Left Outside Alone
+    - artist: Avril Lavigne
+      title: I'm With You
+    - artist: Boston
+      title: More Than A Feeling
+    - artist: Boy Meets Girl
+      title: Waiting For A Star To Fall
+    - artist: The Calling
+      title: Wherever You Will Go
+    - artist: Cutting Crew
+      title: (I Just) Died In Your Arms
+    - artist: Cyndi Lauper
+      title: Time After Time
+    - artist: Duran Duran
+      title: Ordinary World
+    - artist: Europe
+      title: Carrie
+    - artist: Heart
+      title: Alone
+    - artist: Jon Secada
+      title: Just Another Day (Without You)
+    - artist: Lone Star
+      title: Amazed
+    - artist: Marc Cohn
+      title: Walking In Memphis
+    - artist: Meat Loaf
+      title: I'd Do Anything For Love (But I Won't Do That)
+    - artist: Mr Big
+      title: To Be With You
+    - artist: Mr Mister
+      title: Broken Wings
+    - artist: Mr Mister
+      title: Kyrie
+    - artist: Nickelback
+      title: How You Remind Me
+    - artist: Nilsson
+      title: Without You
+    - artist: Poison
+      title: Every Rose Has Its Thorn
+    - artist: Queen
+      title: The Show Must Go On
+    - artist: Roxette
+      title: It Must Have Been Love
+    - artist: Roxette
+      title: Listen To Your Heart
+    - artist: Starship
+      title: Nothing's Gonna Stop Us Now
+    - artist: Sugababes
+      title: Too Lost In You
+    - artist: T'Pau
+      title: China In Your Hand
+    - artist: Tina Arena
+      title: Chains
+    - artist: Toto
+      title: Africa
+- serial: SCES-54910
+  name: SingStar Rock Ballads
+  exe_date: '2007-08-02'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Rock Ballads
+  regions:
+    - Spain
+  songs:
+    - artist: Air Supply
+      title: All Out Of Love
+    - artist: Alannah Myles
+      title: Black Velvet
+    - artist: Anastacia
+      title: Left Outside Alone
+    - artist: Avril Lavigne
+      title: I'm With You
+    - artist: Boston
+      title: More Than A Feeling
+    - artist: Boy Meets Girl
+      title: Waiting For A Star To Fall
+    - artist: The Calling
+      title: Wherever You Will Go
+    - artist: Cutting Crew
+      title: (I Just) Died In Your Arms
+    - artist: Cyndi Lauper
+      title: Time After Time
+    - artist: Duran Duran
+      title: Ordinary World
+    - artist: Europe
+      title: Carrie
+    - artist: Heart
+      title: Alone
+    - artist: Jon Secada
+      title: Just Another Day (Without You)
+    - artist: Lone Star
+      title: Amazed
+    - artist: Marc Cohn
+      title: Walking In Memphis
+    - artist: Meat Loaf
+      title: I'd Do Anything For Love (But I Won't Do That)
+    - artist: Mr Big
+      title: To Be With You
+    - artist: Mr Mister
+      title: Broken Wings
+    - artist: Mr Mister
+      title: Kyrie
+    - artist: Nickelback
+      title: How You Remind Me
+    - artist: Nilsson
+      title: Without You
+    - artist: Poison
+      title: Every Rose Has Its Thorn
+    - artist: Queen
+      title: The Show Must Go On
+    - artist: Roxette
+      title: It Must Have Been Love
+    - artist: Roxette
+      title: Listen To Your Heart
+    - artist: Starship
+      title: Nothing's Gonna Stop Us Now
+    - artist: Sugababes
+      title: Too Lost In You
+    - artist: T'Pau
+      title: China In Your Hand
+    - artist: Tina Arena
+      title: Chains
+    - artist: Toto
+      title: Africa

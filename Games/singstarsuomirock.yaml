@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55177
+  name: SingStar SuomiRock
+  exe_date: '2008-06-26'
+  version: '1.00'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar SuomiRock
+  regions:
+    - Finland
+  songs:
+    - artist: Apulanta
+      title: Pahempi Toistaan
+    - artist: Apulanta
+      title: Viisaus Ei Asu Meissä
+    - artist: Ari Koivunen
+      title: Hear My Call
+    - artist: CMX
+      title: Ruoste
+    - artist: Don Huonot
+      title: Hyvää Yötä Ja Huomenta
+    - artist: Egotrippi
+      title: Matkustaja
+    - artist: Eppu Normaali
+      title: Vuonna '85
+    - artist: Hanna Pakarinen
+      title: Leave Me Alone
+    - artist: Indica
+      title: Linnansa Vanki
+    - artist: Irina
+      title: Kymmenen Kirosanaa
+    - artist: Kotiteollisuus
+      title: Helvetistä Itään
+    - artist: Kotiteollisuus
+      title: Tämän Taivaan Alla
+    - artist: Leevi And The Leavings
+      title: Laura Jenna Ellinoora Alexandra Camilla Jurvanen
+    - artist: Leevi And The Leavings
+      title: Pohjois-Karjala
+    - artist: Lovex
+      title: Guardian Angel
+    - artist: Maija Vikkumaa
+      title: Ingalsin Laura
+    - artist: Neljä Baritonia
+      title: Popmusiikkia
+    - artist: Neljä Ruusua
+      title: Hunningolla
+    - artist: Neljä Ruusua
+      title: Valuva Taivas
+    - artist: PMMP
+      title: Rusketusraidat
+    - artist: PMMP
+      title: Tässä Elämä On
+    - artist: Paula Koivuniemi
+      title: Kuuntelen Tomppaa
+    - artist: Popeda
+      title: Tahdotko Mut Tosiaan
+    - artist: Stella
+      title: Aamun Kuiskaus
+    - artist: Stella
+      title: Korkokengät
+    - artist: Tiktak
+      title: Heilutaan
+    - artist: Tiktak
+      title: Lopeta
+    - artist: Uniklubi
+      title: Huomenna
+    - artist: Von Hertzen Brothers
+      title: Let Thy Will Be Done
+    - artist: Yö
+      title: Rakkaus On Lumivalkoinen

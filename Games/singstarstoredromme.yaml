@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../game-schema.json
+
+- serial: SCES-55590
+  name: SingStar Store Drømme
+  exe_date: '2009-10-13'
+  version: '1.01'
+  is_primary_hash: true
+  is_demo: false
+  primary_release: SingStar Store Drømme
+  regions:
+    - Denmark
+  songs:
+    - artist: Anna David
+      title: Et Andet Liv
+    - artist: Anna David
+      title: Mit Øjeblik
+    - artist: Anna David
+      title: Tæt På
+    - artist: Anna David & Maria Lucia
+      title: 100%
+    - artist: Anna David & Simon Mathew
+      title: Sætter Dig Fri
+    - artist: Anna David, Maria Lucia, Simon Mathew & Mathias Arvidsen
+      title: Mine Øjne De Skal Se
+    - artist: Celine Ree
+      title: Kortslutning
+    - artist: Frank Thiel
+      title: Kom Lad Os Dele
+    - artist: Joey Moe
+      title: My Last Serenade
+    - artist: Johhny Deluxe feat. Szhirley
+      title: Aldrig
+    - artist: Maria Lucia
+      title: (Ku' vi) Falde For Hinanden Igen
+    - artist: Maria Lucia & Morten Hemmingsen
+      title: Nu Og Her
+    - artist: Maria Lucia & Simon Mathew
+      title: Store Drømme
+    - artist: Morten Hemmingsen
+      title: Al Magt Til Dig
+    - artist: Morten Hemmingsen
+      title: Følg Dine Drømme
+    - artist: Morten Hemmingsen
+      title: Min Skyld
+    - artist: Morten Hemmingsen & Maria Lucia
+      title: Ingen Anden Drøm
+    - artist: Simon Mathew
+      title: All Night Long
+    - artist: Simon Mathew & Maria Lucia
+      title: Uovervindelige
+    - artist: Store Drømme
+      title: Bang Bang Kiss Kiss
